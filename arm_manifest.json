@@ -15,8 +15,15 @@
       "examples/demo-case/output/graph.svg"
     ]
   },
-  "entrypoint": "src/reproduce.py",
-  "entrypoint_args": [],
+  "entrypoint": "scripts/run_all.py",
+  "entrypoint_args": [
+    "--input",
+    "/input",
+    "--work",
+    "/app/work",
+    "--out",
+    "/app/output"
+  ],
   "environment": {
     "python_version": "3.11",
     "docker_image": "python:3.11-slim",
@@ -64,7 +71,7 @@
   },
   "expected_outputs": [
     {
-      "name": "graph.json",
+      "name": "result.json",
       "type": "data",
       "produced_by": [
         "ex-result"

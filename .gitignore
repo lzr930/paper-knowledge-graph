@@ -6,3 +6,5 @@ __pycache__/
 .work*/
 .out*/
 results/skill_manifest.json
+playground-arm.zip
+*.zip
