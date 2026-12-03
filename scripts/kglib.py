@@ -197,10 +197,21 @@ def sentence_index_for(text, offset):
 
 
 def find_anchor(text, anchor):
-    """All case-insensitive occurrences of `anchor`, tolerating whitespace runs."""
+    """All case-insensitive occurrences of `anchor`, tolerating whitespace runs.
+
+    Word edges are enforced when the anchor starts or ends with a letter or
+    digit: without that, the alias "EC" matches inside "electrolyte" and "pH"
+    inside "graph", which is how a lexicon starts inventing entities that the
+    paper never mentions. CJK anchors keep substring matching, because Chinese
+    does not put spaces around terms.
+    """
     if not anchor:
         return []
     pattern = r"\s+".join(re.escape(part) for part in anchor.split())
+    if re.match(r"[A-Za-z0-9]", anchor[0]):
+        pattern = r"(?<![A-Za-z0-9])" + pattern
+    if re.match(r"[A-Za-z0-9]", anchor[-1]):
+        pattern = pattern + r"(?![A-Za-z0-9])"
     hits = []
     for match in re.finditer(pattern, text, flags=re.IGNORECASE):
         hits.append((match.start(), match.end()))

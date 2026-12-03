@@ -46,3 +46,6 @@
 | 跨篇比较被放过 | 比较边两侧来自不同论文却通过 | 用节点自身证据（不是 `source_ids`）判断，`CROSS_PAPER_COMPARISON` 拒收 |
 | 无 DOI 被判身份冲突 | 两篇都没 DOI 时 `SOURCE_IDENTITY` 报错 | 只对**共享**的元数据报错，缺失交给 intake 告警 |
 | 边界值当点估计 | `exceeding 90%` 记成 90.0 | `literal.comparator: ">"`，`quantity: lower_bound_efficiency`，`q2` 原样呈现 |
+| 别名在别的单词内部被匹配 | 一段钠离子电池正文里冒出 `Cd retention`、`specific surface area`（`EC` 命中 `el-EC-trolyte`） | `find_anchor` 对字母数字开头/结尾的锚点加词边界；`retention`、`removal efficiency` 这类过泛别名从词典删除 |
+| 「查过但没有」被记成没答 | 稀疏图上 q1/q3 判 `unanswerable`，`QUERY_COVERAGE` 报错 → `status: failed` | q1/q3 在图非空时给负向回答（空列表 + 原因），仍记 `answered` |
+| 指标名残留整句 | `Coulombic efficiency was 99.2% over` 成了节点名 | 尾部候选含数字或 was/were/reached 即丢弃，并循环剥离 while/the/and 等前导词 |

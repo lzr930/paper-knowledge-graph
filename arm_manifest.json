@@ -44,7 +44,7 @@
         "path": "examples/demo-case/output/result.json",
         "format": "json",
         "type": "data",
-        "checksum_sha256": "82663e0c48e30f765d69d97296b115c6695c23603dd8e8905d71a1f5f65b44d1"
+        "checksum_sha256": "26ddcd6c2fc9c642a01976fceedfb1bc6d0bc6981a7dea3e33108e403c48d0da"
       },
       {
         "id": "ex-graph-svg",
@@ -58,14 +58,14 @@
         "path": "trace/trace.jsonl",
         "format": "txt",
         "type": "data",
-        "checksum_sha256": "fe8b5427142a593f6c888be4b6d53bff3b72eb4420d01d007944a97656c459f3"
+        "checksum_sha256": "d578e5f770f6c9237d6c581de66bea430fe9af96e4a0613a9a3e60961a98a006"
       },
       {
         "id": "run-log",
         "path": "results/run.log",
         "format": "txt",
         "type": "log",
-        "checksum_sha256": "4e4bcfa2e06ad7b6c7a955fe4ac551011d8def34230ebe741c637e43d5eff903"
+        "checksum_sha256": "d3e3910c4cee7533749956c87006579a6ab72a322201f2c832e490ac7ad12635"
       }
     ]
   },
@@ -144,7 +144,7 @@
     "files": [
       "trace/trace.jsonl"
     ],
-    "step_count": 44
+    "step_count": 47
   },
   "characterization": {
     "path": "characterization.json"

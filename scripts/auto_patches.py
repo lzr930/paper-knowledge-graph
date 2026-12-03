@@ -210,7 +210,8 @@ def main():
         # is what the node is called — "EC" quotes, "electrical conductivity" node.
         label, matched, key, canonical, best = None, None, None, None, 0
         for surface, entry in metric_surfaces:
-            if surface.lower() in quote.lower() and len(surface) > best:
+            # Boundary-aware: "EC" must not match inside "electrolyte".
+            if kglib.find_anchor(quote, surface) and len(surface) > best:
                 label, canonical, matched = entry["surface"], entry, surface
                 key, best = "%s:metric:%s" % (candidate["source_id"], entry["surface"]), len(surface)
         if key is None:
@@ -218,7 +219,7 @@ def main():
             tail = ""
             for word in reversed([w for w in re.split(r"\s+", phrase) if w]):
                 trial = (word + " " + tail).strip()
-                if trial.lower() in quote.lower() and len(tail.split()) < 5:
+                if kglib.find_anchor(quote, trial) and len(tail.split()) < 5:
                     tail = trial
                 else:
                     break
@@ -226,9 +227,23 @@ def main():
             # window cut ("D1) sets a maximum ..."), and refuse a label that is
             # not about a measurable quantity at all.
             tail = re.sub(r"^(?:[A-Z]?\d+\)|\(?[a-z]\)|\d+[.)])\s*", "", tail).strip(" ,;:(.")
+            # "while the room-temperature retention" -> "room-temperature retention":
+            # strip connective/determiner openers until none is left.
+            for _ in range(4):
+                stripped = re.sub(
+                    r"^(?:while|whereas|and|but|although|which|that|the|a|an|of|in|at|for|"
+                    r"to|by|with|after|before|during)\b[\s,]*", "", tail,
+                    flags=re.IGNORECASE).strip(" ,;:(.")
+                if stripped == tail:
+                    break
+                tail = stripped
             tail = re.sub(r"\s+(?:of|in|at|for|to|by|with|and|the|a|an|was|were|is|are)$", "",
                           tail, flags=re.IGNORECASE).strip(" ,;:(.")
             if len(tail) < 4 or len(tail.split()) > 5:
+                continue
+            # A numeric or verbal tail is a sentence fragment, not a metric name.
+            if re.search(r"\d", tail) or re.search(
+                    r"\b(was|were|is|are|reached|reaches|had|has|remained)\b", tail, re.IGNORECASE):
                 continue
             if not re.search(r"(efficiency|capacity|content|concentration|retention|removal|"
                              r"reduction|increase|decrease|surface area|temperature|yield|ratio|"

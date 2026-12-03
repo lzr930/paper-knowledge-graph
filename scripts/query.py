@@ -81,9 +81,16 @@ def q_shared_concepts(graph, nodes, edges, params):
     ids = {row["node_id"] for row in rows}
     touched = [e["id"] for e in graph["edges"]
                if e["subject"] in ids or e["object"] in ids]
+    # "No shared class" is a finding, not a failure to answer: the graph was
+    # searched and nothing is attested in both papers. Saying so is more useful
+    # than returning an empty list labelled "unanswerable".
+    negative = None
+    if not rows:
+        negative = ("no class node is attested in both papers; the corpus produced "
+                    "per-paper instances only, so nothing here can be bridged by instance_of")
     return {
-        "status": "answered" if rows else "unanswerable",
-        "answer": {"shared_classes": rows},
+        "status": "answered" if rows or graph["nodes"] else "unanswerable",
+        "answer": {"shared_classes": rows, "reason": negative},
         "subgraph": {"nodes": sorted(ids), "edges": sorted(set(touched))},
         "undetermined": [
             "A shared class means the two papers name the same kind, not that they "
@@ -184,9 +191,13 @@ def q_conflicts(graph, nodes, edges, params):
             "reason": conflict["reason"],
             "claims": members,
         })
+    negative = None
+    if not rows:
+        negative = ("no conflict is recorded; an empty list means the graph found none "
+                    "under its own evidence rules, not that none exists in the literature")
     return {
-        "status": "answered" if rows else "unanswerable",
-        "answer": {"conflicts": rows},
+        "status": "answered" if rows or graph["nodes"] else "unanswerable",
+        "answer": {"conflicts": rows, "reason": negative},
         "subgraph": {"nodes": sorted({c["edge_id"] for row in rows for c in row["claims"]}),
                      "edges": sorted({c["edge_id"] for row in rows for c in row["claims"]})},
         "undetermined": [

@@ -196,7 +196,7 @@ environment/resources.yaml  平台资源入口
 
 ## 扩展
 
-- **加词**：`assets/lexicon.json` 是 `{type, label, aliases}` 的数组，加进去即可被 `extract.py` 命中；同义词写进 `aliases`，`label_key` 会自动做单位剥离与大小写折叠。
+- **加词**：`assets/lexicon.json` 的 `entries` 是 `{type, scope, surface, aliases}` 的数组，加进去即可被 `extract.py` 命中；同义词写进 `aliases`，`label_key` 会自动做单位剥离与大小写折叠。
 - **加关系类型**：`assets/relation-types.json` 新增一条，必须给 `domain`（允许的主语类型）与 `range`（宾语类型或 `literal`），否则 `build_graph.py` 会以 `PREDICATE_UNKNOWN` 拒收。
 - **加查询**：`assets/query-templates.json` 声明 + `scripts/query.py` 里加一个执行器，返回 `answer/subgraph/evidence/undetermined/status` 五件套。
 - **换语言**：句切分与 hedge/转述线索在 `kglib.split_sentences` 与 `build_graph.py` 的词表里，中英文都已覆盖，其他语言需要补缩略语表。

@@ -2,48 +2,353 @@
   "version": "1.0.0",
   "note": "Seed lexicon for candidate extraction. It is intentionally small and conservative: it names kinds, not this study's objects. Anything not listed can still surface as a candidate through the pattern rules in extract.py, but at lower confidence. Aliases are surface variants only; they do not by themselves authorise a cross-paper merge.",
   "entries": [
-    {"surface": "biochar", "type": "material", "scope": "class", "aliases": ["biochars"], "kind": "pyrogenic carbon"},
-    {"surface": "cadmium", "type": "material", "scope": "class", "aliases": ["Cd", "Cd2+", "cadmium (Cd)"], "kind": "heavy metal"},
-    {"surface": "rice husk biochar", "type": "material", "scope": "instance", "aliases": ["RHB", "rice husk-derived biochar"], "kind": "feedstock-specific"},
-    {"surface": "sewage sludge biochar", "type": "material", "scope": "instance", "aliases": ["SSB"], "kind": "feedstock-specific"},
-    {"surface": "rice husk", "type": "material", "scope": "instance", "aliases": ["rice husks", "RH"], "kind": "feedstock"},
-    {"surface": "sewage sludge", "type": "material", "scope": "instance", "aliases": ["sludge"], "kind": "feedstock"},
-    {"surface": "soil", "type": "material", "scope": "class", "aliases": ["soils"], "kind": "environmental matrix"},
-    {"surface": "activated carbon", "type": "material", "scope": "class", "aliases": ["active carbon"], "kind": "adsorbent"},
-    {"surface": "kaolin", "type": "material", "scope": "class", "aliases": [], "kind": "clay mineral"},
-    {"surface": "Trichoderma harzianum", "type": "organism", "scope": "instance", "aliases": ["T. harzianum"], "kind": "fungus"},
-    {"surface": "Pseudomonas sp.", "type": "organism", "scope": "instance", "aliases": ["Pseudomonas"], "kind": "bacterium"},
-    {"surface": "Chlorella sp.", "type": "organism", "scope": "instance", "aliases": ["Chlorella"], "kind": "microalga"},
-    {"surface": "Langmuir isotherm", "type": "method", "scope": "class", "aliases": ["Langmuir model", "Langmuir"], "kind": "equilibrium model"},
-    {"surface": "Freundlich isotherm", "type": "method", "scope": "class", "aliases": ["Freundlich model", "Freundlich"], "kind": "empirical model"},
-    {"surface": "batch adsorption", "type": "method", "scope": "class", "aliases": ["batch adsorption experiments", "batch experiments"], "kind": "experiment"},
-    {"surface": "FTIR-ATR", "type": "method", "scope": "class", "aliases": ["Fourier Transform Infrared Spectroscopy with Attenuated Total Reflectance", "FTIR"], "kind": "spectroscopy"},
-    {"surface": "scanning electron microscopy", "type": "method", "scope": "class", "aliases": ["SEM"], "kind": "microscopy"},
-    {"surface": "X-ray diffraction", "type": "method", "scope": "class", "aliases": ["XRD"], "kind": "diffraction"},
-    {"surface": "two-way analysis of variance", "type": "method", "scope": "class", "aliases": ["two-way ANOVA", "ANOVA"], "kind": "statistics"},
-    {"surface": "factor analysis", "type": "method", "scope": "class", "aliases": ["PCA", "principal component analysis"], "kind": "statistics"},
-    {"surface": "pyrolysis", "type": "method", "scope": "class", "aliases": ["slow pyrolysis", "fast pyrolysis"], "kind": "thermal conversion"},
-    {"surface": "H2O2 oxidation", "type": "method", "scope": "instance", "aliases": ["aging with H2O2", "H2O2"], "kind": "artificial aging"},
-    {"surface": "bioretention", "type": "task", "scope": "class", "aliases": ["bioretention system", "biofilter", "biofiltration"], "kind": "treatment system"},
-    {"surface": "Cd adsorption", "type": "task", "scope": "class", "aliases": ["cadmium adsorption", "Cd sorption"], "kind": "process"},
-    {"surface": "Cd removal efficiency", "type": "metric", "scope": "class", "aliases": ["removal efficiency", "Cd removal efficiency (%)"], "kind": "performance"},
-    {"surface": "Cd retention", "type": "metric", "scope": "class", "aliases": ["Cd retention (%)", "retention"], "kind": "performance"},
-    {"surface": "adsorption capacity", "type": "metric", "scope": "class", "aliases": ["adsorption maxima", "Qmax", "qmax"], "kind": "capacity"},
-    {"surface": "cation exchange capacity", "type": "metric", "scope": "class", "aliases": ["CEC"], "kind": "soil chemistry"},
-    {"surface": "specific surface area", "type": "metric", "scope": "class", "aliases": ["surface area", "BET surface area"], "kind": "physical property"},
-    {"surface": "pH", "type": "metric", "scope": "class", "aliases": ["pH value"], "kind": "chemistry"},
-    {"surface": "electrical conductivity", "type": "metric", "scope": "class", "aliases": ["EC"], "kind": "chemistry"},
-    {"surface": "ash content", "type": "metric", "scope": "class", "aliases": ["ash"], "kind": "composition"},
-    {"surface": "pore volume", "type": "metric", "scope": "class", "aliases": ["total pore volume"], "kind": "physical property"}
+    {
+      "surface": "biochar",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "biochars"
+      ],
+      "kind": "pyrogenic carbon"
+    },
+    {
+      "surface": "cadmium",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "Cd",
+        "Cd2+",
+        "cadmium (Cd)"
+      ],
+      "kind": "heavy metal"
+    },
+    {
+      "surface": "rice husk biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "RHB",
+        "rice husk-derived biochar"
+      ],
+      "kind": "feedstock-specific"
+    },
+    {
+      "surface": "sewage sludge biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "SSB"
+      ],
+      "kind": "feedstock-specific"
+    },
+    {
+      "surface": "rice husk",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "rice husks",
+        "RH"
+      ],
+      "kind": "feedstock"
+    },
+    {
+      "surface": "sewage sludge",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "sludge"
+      ],
+      "kind": "feedstock"
+    },
+    {
+      "surface": "soil",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "soils"
+      ],
+      "kind": "environmental matrix"
+    },
+    {
+      "surface": "activated carbon",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "active carbon"
+      ],
+      "kind": "adsorbent"
+    },
+    {
+      "surface": "kaolin",
+      "type": "material",
+      "scope": "class",
+      "aliases": [],
+      "kind": "clay mineral"
+    },
+    {
+      "surface": "Trichoderma harzianum",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "T. harzianum"
+      ],
+      "kind": "fungus"
+    },
+    {
+      "surface": "Pseudomonas sp.",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "Pseudomonas"
+      ],
+      "kind": "bacterium"
+    },
+    {
+      "surface": "Chlorella sp.",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "Chlorella"
+      ],
+      "kind": "microalga"
+    },
+    {
+      "surface": "Langmuir isotherm",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Langmuir model",
+        "Langmuir"
+      ],
+      "kind": "equilibrium model"
+    },
+    {
+      "surface": "Freundlich isotherm",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Freundlich model",
+        "Freundlich"
+      ],
+      "kind": "empirical model"
+    },
+    {
+      "surface": "batch adsorption",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "batch adsorption experiments",
+        "batch experiments"
+      ],
+      "kind": "experiment"
+    },
+    {
+      "surface": "FTIR-ATR",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Fourier Transform Infrared Spectroscopy with Attenuated Total Reflectance",
+        "FTIR"
+      ],
+      "kind": "spectroscopy"
+    },
+    {
+      "surface": "scanning electron microscopy",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "SEM"
+      ],
+      "kind": "microscopy"
+    },
+    {
+      "surface": "X-ray diffraction",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "XRD"
+      ],
+      "kind": "diffraction"
+    },
+    {
+      "surface": "two-way analysis of variance",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "two-way ANOVA",
+        "ANOVA"
+      ],
+      "kind": "statistics"
+    },
+    {
+      "surface": "factor analysis",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "PCA",
+        "principal component analysis"
+      ],
+      "kind": "statistics"
+    },
+    {
+      "surface": "pyrolysis",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "slow pyrolysis",
+        "fast pyrolysis"
+      ],
+      "kind": "thermal conversion"
+    },
+    {
+      "surface": "H2O2 oxidation",
+      "type": "method",
+      "scope": "instance",
+      "aliases": [
+        "aging with H2O2",
+        "H2O2"
+      ],
+      "kind": "artificial aging"
+    },
+    {
+      "surface": "bioretention",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "bioretention system",
+        "biofilter",
+        "biofiltration"
+      ],
+      "kind": "treatment system"
+    },
+    {
+      "surface": "Cd adsorption",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "cadmium adsorption",
+        "Cd sorption"
+      ],
+      "kind": "process"
+    },
+    {
+      "surface": "Cd removal efficiency",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "Cd removal efficiency (%)"
+      ],
+      "kind": "performance"
+    },
+    {
+      "surface": "Cd retention",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "Cd retention (%)"
+      ],
+      "kind": "performance"
+    },
+    {
+      "surface": "adsorption capacity",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "adsorption maxima",
+        "Qmax",
+        "qmax"
+      ],
+      "kind": "capacity"
+    },
+    {
+      "surface": "cation exchange capacity",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "CEC"
+      ],
+      "kind": "soil chemistry"
+    },
+    {
+      "surface": "specific surface area",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "surface area",
+        "BET surface area"
+      ],
+      "kind": "physical property"
+    },
+    {
+      "surface": "pH",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "pH value"
+      ],
+      "kind": "chemistry"
+    },
+    {
+      "surface": "electrical conductivity",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "EC"
+      ],
+      "kind": "chemistry"
+    },
+    {
+      "surface": "ash content",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "ash"
+      ],
+      "kind": "composition"
+    },
+    {
+      "surface": "pore volume",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "total pore volume"
+      ],
+      "kind": "physical property"
+    }
   ],
   "never_merge": [
-    {"group": "feedstock_instances", "members": ["rice husk biochar", "sewage sludge biochar"],
-     "reason": "Different feedstocks and production runs. A shared class (biochar) does not make them the same sample."},
-    {"group": "organisms", "members": ["Trichoderma harzianum", "Pseudomonas sp.", "Chlorella sp."],
-     "reason": "Different taxa. Genus-level co-mention is not identity."},
-    {"group": "performance_metrics", "members": ["Cd removal efficiency", "Cd retention"],
-     "reason": "Conceptually adjacent but measured in different systems (mesocosm effluent vs batch isotherm); values are not comparable."},
-    {"group": "models", "members": ["Langmuir isotherm", "Freundlich isotherm"],
-     "reason": "Two competing models fitted to the same data are not aliases."}
+    {
+      "group": "feedstock_instances",
+      "members": [
+        "rice husk biochar",
+        "sewage sludge biochar"
+      ],
+      "reason": "Different feedstocks and production runs. A shared class (biochar) does not make them the same sample."
+    },
+    {
+      "group": "organisms",
+      "members": [
+        "Trichoderma harzianum",
+        "Pseudomonas sp.",
+        "Chlorella sp."
+      ],
+      "reason": "Different taxa. Genus-level co-mention is not identity."
+    },
+    {
+      "group": "performance_metrics",
+      "members": [
+        "Cd removal efficiency",
+        "Cd retention"
+      ],
+      "reason": "Conceptually adjacent but measured in different systems (mesocosm effluent vs batch isotherm); values are not comparable."
+    },
+    {
+      "group": "models",
+      "members": [
+        "Langmuir isotherm",
+        "Freundlich isotherm"
+      ],
+      "reason": "Two competing models fitted to the same data are not aliases."
+    }
   ]
 }

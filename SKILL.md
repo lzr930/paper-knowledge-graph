@@ -1,6 +1,6 @@
 ---
 name: paper-knowledge-graph
-description: 把一批论文正文转成一个带证据的文献知识图谱：类型化实体与关系，每个节点/边都锚定到 source_id + paragraph_id + 原文逐字短引，跨篇别名合并要有依据、不能合并的冲突要留痕，内置 6 个图谱查询和 25 项审计。Build one evidence-bound literature knowledge graph from paper texts. Use when the task asks to 构建文献知识图谱 / 抽取实体与关系并回到原文 / 跨篇实体对齐与别名归一 / 回答关于论文的问题且要给出证据位置. Input is case.json plus material text (JSON/JSONL/Markdown); output is result.json, graph.json, graph.graphml, graph.svg, queries.json and qa-report.json.
+description: 把一批论文正文转成一个带证据的文献知识图谱：类型化实体与关系，每个节点/边都锚定到 source_id + paragraph_id + 原文逐字短引，跨篇别名合并要有依据、不能合并的冲突要留痕，内置 6 个图谱查询和 25 项审计。Build one evidence-bound literature knowledge graph from paper texts. Use when the task asks to 构建文献知识图谱 / 抽取实体与关系并回到原文 / 跨篇实体对齐与别名归一 / 回答关于论文的问题且要给出证据位置. Input is case.json plus material text in JSON (documents[].source_id + paragraphs[].paragraph_id/.text); output is result.json, graph.json, graph.graphml, graph.svg, queries.json and qa-report.json.
 ---
 
 # paper-knowledge-graph
@@ -15,7 +15,7 @@ description: 把一批论文正文转成一个带证据的文献知识图谱：�
 
 ## 什么时候用
 
-触发：构建/更新文献知识图谱；从论文抽实体、关系、指标数值并要证据；跨篇别名对齐；"这篇论文说了什么，依据在哪"；把 2–10 篇论文合到一张图里做查询。
+触发：构建/更新文献知识图谱；从论文抽实体、关系、指标数值并要证据；跨篇别名对齐；"这篇论文说了什么，依据在哪"；把一批论文（1–10 篇，已在 1 篇与 2 篇上验证）合到一张图里做查询。
 
 不触发：只需要摘要或翻译；只需要检索相关文献；材料是一张没有文本层的扫描图片（此时本 Skill 会在 intake 阶段以退出码 3 明确失败，不要硬跑）。
 

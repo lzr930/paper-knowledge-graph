@@ -147,6 +147,21 @@ ROWS = [
      "修法：锚点用原文里真正出现的那个 surface，节点名仍用规范名，别名补上原文写法。"
      "这一步之后 auto 的 error 从 6 降到 0。", {}),
 
+    ("error", None, 0, "换一个主题就露馅：'EC' 在 'electrolyte' 里被当成短路电流法",
+     "拿一段钠离子电池的正文试跑，图谱里冒出了 Cd retention、specific surface area——全是别名在别的单词内部"
+     "被匹配到的结果（EC in el-EC-trolyte，retention in capacity retention）。"
+     "修法：find_anchor 在锚点以字母数字开头/结尾时加词边界；同时把 'retention'、'removal efficiency' "
+     "这类过于通用的别名从词典删掉。词边界是词典法能不能用的分水岭。", {}),
+
+    ("error", None, 0, "稀疏图上 q1/q3 判 unanswerable，反而把审计拖成 error",
+     "四段离题文本只出 4 个节点，q1 找不到共享类、q3 没有冲突，于是 answered 只有 2 条，"
+     "QUERY_COVERAGE 直接 error → status failed。「查过但没有」是一个结论，不是没答。"
+     "修法：q1/q3 在图非空时给出负向回答（shared_classes 为空 + 原因），状态仍记为 answered。", {}),
+
+    ("error", None, 0, "尾部标签把整句残留带进节点名",
+     "'Coulombic efficiency was 99.2% over' 成了指标名。修法：尾部候选含数字或 was/were/reached 等动词即丢弃；"
+     "再循环剥离 while/the/and 这类前导词。节点名是要被人读的，不是从窗口里切到哪算哪。", {}),
+
     ("tool_call", "t12", 60, "确认示例语料是两篇真实论文而不是同篇两种格式",
      "python examples/demo-case/tools/jats_to_case.py（Europe PMC JATS → case 输入）", {}),
     ("tool_result", "t12", 0, "109 段 / 85486 字符，两篇独立 CC BY",

@@ -333,7 +333,7 @@
     "path": "uncertainty.json",
     "undetermined_items": 10,
     "known_limits": [
-      "Recall is bounded by the reviewed patch set: 56 edges from 92 extracted candidates. An absent relation may be missing coverage, not absence in the paper.",
+      "Recall is bounded by the reviewed patch set: 56 edges from 87 extracted candidates. An absent relation may be missing coverage, not absence in the paper.",
       "Paragraph ids are document-order ids assigned at intake; they are not PDF pages and not JATS anchors unless the source provided one.",
       "Inline formulas were linearised upstream; paragraphs flagged with inline_markup_risk are never used as numeric evidence.",
       "Cross-paper class sharing is a statement about vocabulary, not about shared samples, datasets or conditions."
@@ -346,7 +346,7 @@
     },
     {
       "step": "extract",
-      "what": "proposed 92 entity and 26 measurement candidates"
+      "what": "proposed 87 entity and 26 measurement candidates"
     },
     {
       "step": "build",

@@ -4,7 +4,7 @@ version=1.0.0 challenge=product-arena-10-760d1a0b
 python=3.13.14
 inventory: 44 required paths, 0 missing
 frontmatter: name/description ok
-budget: 48 text files, 635126 bytes total, largest examples/demo-case/input/material.json (104452 bytes)
+budget: 48 text files, 641412 bytes total, largest examples/demo-case/input/material.json (104452 bytes)
 syntax: 15 python files, 0 failed
   SELFCHECK: 42 checks, 42 passed, 0 failed
   RESULT: PASS
@@ -17,4 +17,4 @@ reproduce: examples/demo-case/output/result.json matches this run
 reproduce: examples/demo-case/output/graph.svg matches this run
 problems: none
 RESULT: PASS
-manifest: results/skill_manifest.json (48 files, 635126 bytes, 48 text)
+manifest: results/skill_manifest.json (48 files, 641412 bytes, 48 text)
