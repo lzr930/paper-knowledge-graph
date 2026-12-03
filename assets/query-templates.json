@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "note": "Queries are executed against the built graph, not answered from prose. Each result carries the subgraph it touched, the evidence rows it relied on, and an explicit `undetermined` list. The first three are the required minimum; the rest exist because they are the questions a reviewer asks next.",
+  "queries": [
+    {
+      "id": "q1-shared-concepts",
+      "question": "两篇论文共同涉及哪些概念类节点？各自的实例节点是什么？",
+      "type": "shared_concepts",
+      "params": {"min_sources": 2},
+      "answer_shape": "class node -> instance nodes per paper",
+      "undetermined": "A class shared by label is not evidence that the two papers studied the same object."
+    },
+    {
+      "id": "q2-metric-across-papers",
+      "question": "Cd 去除/滞留这一指标，两篇论文各自报告了什么数值与条件，可以横向比较吗？",
+      "type": "metric_values",
+      "params": {"metric_group": ["Cd removal efficiency", "Cd retention"]},
+      "answer_shape": "metric class -> rows of (paper, value, condition, evidence)",
+      "undetermined": "If units, system or baseline differ, the answer must say not comparable instead of ranking."
+    },
+    {
+      "id": "q3-conflicts",
+      "question": "图谱里哪些关系或结论彼此冲突？各自如何处置？",
+      "type": "conflicts",
+      "params": {},
+      "answer_shape": "conflict id -> edges, type, handling, reason",
+      "undetermined": "An unresolved tension stays unresolved; it is not averaged into a single verdict."
+    },
+    {
+      "id": "q4-single-source",
+      "question": "哪些实体或关系只出现在一篇论文中，因此不支持跨篇合并？",
+      "type": "single_source",
+      "params": {},
+      "answer_shape": "entity/edge -> the one paper it comes from",
+      "undetermined": "Absence in the other paper is not a contradiction, only missing coverage."
+    },
+    {
+      "id": "q5-neighbours",
+      "question": "以 biochar 为中心，一跳邻域有哪些节点和边，证据是什么？",
+      "type": "neighbours",
+      "params": {"label": "biochar", "depth": 1},
+      "answer_shape": "subgraph with evidence per edge",
+      "undetermined": "Neighbourhood size depends on the extraction recall, which is reported."
+    },
+    {
+      "id": "q6-evidence-for",
+      "question": "给定一条边，能否回到原文段落与字符偏移？",
+      "type": "evidence_for",
+      "params": {"edge_id": null},
+      "answer_shape": "edge -> quote + locator + source",
+      "undetermined": "If the locator is a synthetic paragraph id, the answer says so instead of implying a PDF page."
+    }
+  ]
+}

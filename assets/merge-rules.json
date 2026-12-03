@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "policy": "Merging is the risky operation, so it is separated from extraction and every decision is written down. A merge is allowed only when a rule fires; a blocked candidate is kept, with its reason, so a reviewer can see that the alias was considered and refused.",
+  "rules": [
+    {
+      "id": "same_folded_label_same_type",
+      "priority": 10,
+      "when": "fold(label_a) == fold(label_b) and type_a == type_b and scope_a == scope_b",
+      "action": "merge",
+      "basis": "identical normalised label and identical type and scope",
+      "applies_across_papers": true
+    },
+    {
+      "id": "explicit_abbreviation_definition",
+      "priority": 20,
+      "when": "one label is an abbreviation introduced in the same paper as 'Full Name (ABBR)' or 'ABBR (Full Name)'",
+      "action": "merge",
+      "basis": "abbreviation defined in the source text",
+      "applies_across_papers": false,
+      "note": "Within one paper only. The same abbreviation in another paper is a candidate, not a definition."
+    },
+    {
+      "id": "shared_class_bridge",
+      "priority": 30,
+      "when": "both nodes are scope=class and the labels denote the same generic kind",
+      "action": "merge",
+      "basis": "shared generic class, not a shared object",
+      "applies_across_papers": true
+    },
+    {
+      "id": "instance_requires_equivalence_statement",
+      "priority": 40,
+      "when": "both nodes are scope=instance and no sentence states that they are the same object",
+      "action": "block",
+      "basis": "two instances of the same class are not the same object",
+      "applies_across_papers": true
+    },
+    {
+      "id": "never_merge_group",
+      "priority": 45,
+      "when": "the pair appears in a never_merge group of the lexicon",
+      "action": "block",
+      "basis": "listed as distinct in the domain vocabulary",
+      "applies_across_papers": true
+    },
+    {
+      "id": "numeric_and_condition_isolation",
+      "priority": 50,
+      "when": "the pair would put two papers' values, units, doses or temperatures on one node or edge",
+      "action": "block",
+      "basis": "measurements are conditions of one experiment, not attributes of a class",
+      "applies_across_papers": true
+    }
+  ],
+  "decisions_logged": [
+    "candidate_a", "candidate_b", "rule", "action", "basis", "sources", "evidence"
+  ]
+}

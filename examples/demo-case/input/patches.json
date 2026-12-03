@@ -1,0 +1,1541 @@
+{
+  "reviewed_by": "agent:workbuddy/deepseek-v4.1-flash",
+  "reviewed_at": "2026-12-04T02:10:00Z",
+  "policy_note": "Every entry below was read against the quoted paragraph. `anchors` are literal strings from that paragraph; build_graph.py expands them to the shortest whole-sentence span and refuses the entry if an anchor is absent. No value was carried over from one paper to the other, and no page number is claimed.",
+  "nodes": [
+    {
+      "key": "biochar",
+      "label": "biochar",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "biochars"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0035",
+          "anchors": [
+            "Biochar is a carbon (C) rich porous material produced"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "biochar, a carbonaceous material produced through the pyrolysis"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cadmium",
+      "label": "cadmium",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "Cd"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0025",
+          "anchors": [
+            "Cadmium (Cd) is a highly toxic heavy metal"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0001",
+          "anchors": [
+            "Cadmium (Cd) is a non-essential and highly toxic heavy metal"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "soil",
+      "label": "soil",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "soils"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0025",
+          "anchors": [
+            "reduce the availability of Cd in soils"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sewage_sludge_biochar",
+      "label": "sewage sludge biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "SSB"
+      ],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0060",
+          "anchors": [
+            "two biochars were made from sewage sludge"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wsb900",
+      "label": "WSB 900",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0255",
+          "anchors": [
+            "WSB 900 (one of the most aromatic biochars"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ssb700",
+      "label": "SSB 700",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0255",
+          "anchors": [
+            "SSB 700, which is also highly aromatic"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rice_husk_biochar",
+      "label": "rice husk biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [
+        "RHB"
+      ],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0009",
+          "anchors": [
+            "A homogeneous mixture of rice husk biochar (RHB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trichoderma",
+      "label": "Trichoderma harzianum",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "T. harzianum"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0009",
+          "anchors": [
+            "Trichoderma harzianum, Pseudomonas sp., and Chlorella sp."
+          ]
+        }
+      ],
+      "instance_of": "microorganism"
+    },
+    {
+      "key": "pseudomonas",
+      "label": "Pseudomonas sp.",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "Pseudomonas"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0009",
+          "anchors": [
+            "Trichoderma harzianum, Pseudomonas sp., and Chlorella sp."
+          ]
+        }
+      ],
+      "instance_of": "microorganism"
+    },
+    {
+      "key": "chlorella",
+      "label": "Chlorella sp.",
+      "type": "organism",
+      "scope": "instance",
+      "aliases": [
+        "Chlorella"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0009",
+          "anchors": [
+            "Trichoderma harzianum, Pseudomonas sp., and Chlorella sp."
+          ]
+        }
+      ],
+      "instance_of": "microorganism"
+    },
+    {
+      "key": "pyrolysis",
+      "label": "pyrolysis",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "slow pyrolysis",
+        "fast pyrolysis"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0115",
+          "anchors": [
+            "Eight biochars were produced by slow pyrolysis"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0008",
+          "anchors": [
+            "Biochar was produced from the pyrolysis of rice husks"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "langmuir_isotherm",
+      "label": "Langmuir isotherm",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Langmuir"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0095",
+          "anchors": [
+            "two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich",
+            "Langmuir"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "langmuir_model",
+      "label": "Langmuir model",
+      "type": "method",
+      "scope": "class",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0095",
+          "anchors": [
+            "two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich",
+            "Langmuir"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "freundlich_isotherm",
+      "label": "Freundlich isotherm",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Freundlich"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0095",
+          "anchors": [
+            "two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich",
+            "Freundlich"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "batch_adsorption",
+      "label": "batch adsorption",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "batch adsorption experiments"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0080",
+          "anchors": [
+            "Batch adsorption experiments were carried out"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "h2o2_aging",
+      "label": "H2O2 aging",
+      "type": "method",
+      "scope": "instance",
+      "aliases": [
+        "aging with H2O2"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0075",
+          "anchors": [
+            "1L plastic bottle",
+            "H2O2 (30%)"
+          ]
+        }
+      ],
+      "instance_of": "aging"
+    },
+    {
+      "key": "ftir_atr",
+      "label": "FTIR-ATR",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Fourier Transform Infrared Spectroscopy",
+        "FTIR"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0011",
+          "anchors": [
+            "Functional groups were identified by Fourier Transform Infrared Spectroscopy"
+          ]
+        },
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0205",
+          "anchors": [
+            "Fourier transform infrared spectrometry (FTIR"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cec_method",
+      "label": "formaldehyde method",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "formaldehyde method for CEC"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0011",
+          "anchors": [
+            "cation exchange capacity (CEC) was determined using the formaldehyde method"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_adsorption",
+      "label": "Cd adsorption",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "cadmium adsorption",
+        "Cd sorption"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0095",
+          "anchors": [
+            "biochar-Cd adsorption mechanism"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "high adsorption capacity"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bioretention",
+      "label": "bioretention",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "bioretention system",
+        "biofilter"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0007",
+          "anchors": [
+            "bioretention system (M0: biochar"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "microbial_colonization",
+      "label": "microbial colonization",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "microbial inoculation",
+        "microbial colonisation"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0033",
+          "anchors": [
+            "microbial colonization does not uniformly compromise"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_removal_performance",
+      "label": "Cd removal performance",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0200",
+          "anchors": [
+            "predicting Cd retention (%)"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0020",
+          "anchors": [
+            "Cd removal efficiency (%) was significantly affected"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_retention",
+      "label": "Cd retention (%)",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "Cd retention",
+        "retention"
+      ],
+      "instance_of": "cd_removal_performance",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0200",
+          "anchors": [
+            "predicting Cd retention (%)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_removal_eff",
+      "label": "Cd removal efficiency (%)",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "Cd removal efficiency"
+      ],
+      "instance_of": "cd_removal_performance",
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0020",
+          "anchors": [
+            "Cd removal efficiency (%) was significantly affected"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cec",
+      "label": "cation exchange capacity",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "CEC"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0145",
+          "anchors": [
+            "higher CEC content were WSB 900"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0019",
+          "anchors": [
+            "reduced the cation exchange capacity (CEC)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cec_A",
+      "label": "CEC content",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "CEC"
+      ],
+      "instance_of": "cec",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0145",
+          "anchors": [
+            "higher CEC content were WSB 900"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cec_B",
+      "label": "CEC of the biofilter system",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "CEC"
+      ],
+      "instance_of": "cec",
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0019",
+          "anchors": [
+            "reduced the cation exchange capacity (CEC)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "surface_area",
+      "label": "specific surface area",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "surface area"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0205",
+          "anchors": [
+            "surface area and pore volume also did not play a significant role"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0019",
+          "anchors": [
+            "increased the specific surface area"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ph",
+      "label": "pH",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0120",
+          "anchors": [
+            "pH of 6.88 and 6.47"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0021",
+          "anchors": [
+            "exhibited the following pH and EC values"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_a_ash",
+      "label": "ash, S and N dominate Cd retention",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "note": "Label is a summary of the claim; the evidence is the verbatim sentence with the component loadings.",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0205",
+          "anchors": [
+            "ash (0.910)",
+            "-0.911"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_a_no_surface",
+      "label": "surface area and pore volume did not play a significant role",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0205",
+          "anchors": [
+            "surface area and pore volume also did not play a significant role"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_a_aging",
+      "label": "H2O2 aging did not uniformly change Cd retention",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0260",
+          "anchors": [
+            "the increase in retention was not significant for the majority"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_a_temperature",
+      "label": "feedstock type matters more than production temperature",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0285",
+          "anchors": [
+            "slight positive relationship between production temperature",
+            "feedstock type seems to play a much more important role"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_b_microbial",
+      "label": "microbial colonization does not uniformly compromise Cd adsorption",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0033",
+          "anchors": [
+            "microbial colonization does not uniformly compromise"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "c_b_surface",
+      "label": "adsorption capacity attributed to porous structure and surface area",
+      "type": "conclusion",
+      "scope": "instance",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "attributed to its porous structure, large specific surface area"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ph_A",
+      "label": "pH",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "ph",
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0120",
+          "anchors": [
+            "pH of 6.88 and 6.47"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ph_B",
+      "label": "pH",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "ph",
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0021",
+          "anchors": [
+            "exhibited the following pH and EC values"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "functional_groups",
+      "label": "surface functional groups",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [
+        "functional groups",
+        "oxygenated functional groups"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0055",
+          "anchors": [
+            "surface functional groups, surface area, ash, and CEC on Cd adsorption"
+          ]
+        },
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0011",
+          "anchors": [
+            "Functional groups were identified by Fourier Transform Infrared Spectroscopy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "microorganism",
+      "label": "microorganism",
+      "type": "organism",
+      "scope": "class",
+      "aliases": [
+        "microorganisms"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2026-fmicb",
+          "paragraph_id": "p-0009",
+          "anchors": [
+            "immobilization of three microorganisms of agricultural relevance"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aging",
+      "label": "aging",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "artificial aging",
+        "H2O2 oxidation"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0075",
+          "anchors": [
+            "To investigate aging effects on biochar capacity for retaining Cd"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "production_temperature",
+      "label": "production temperature",
+      "type": "condition",
+      "scope": "class",
+      "aliases": [
+        "pyrolysis temperature"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-2021-heliyon",
+          "paragraph_id": "p0220",
+          "anchors": [
+            "Biochar production temperature has been shown to affect Cd retention"
+          ]
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "key": "e01",
+      "subject": "sewage_sludge_biochar",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0060",
+      "anchors": [
+        "two biochars were made from sewage sludge"
+      ]
+    },
+    {
+      "key": "e02",
+      "subject": "wsb900",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0255",
+      "anchors": [
+        "WSB 900 (one of the most aromatic biochars"
+      ]
+    },
+    {
+      "key": "e03",
+      "subject": "ssb700",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0255",
+      "anchors": [
+        "SSB 700, which is also highly aromatic"
+      ]
+    },
+    {
+      "key": "e04",
+      "subject": "rice_husk_biochar",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0009",
+      "anchors": [
+        "A homogeneous mixture of rice husk biochar (RHB)"
+      ]
+    },
+    {
+      "key": "e05",
+      "subject": "cd_retention",
+      "predicate": "instance_of",
+      "object": "cd_removal_performance",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0200",
+      "anchors": [
+        "predicting Cd retention (%)"
+      ]
+    },
+    {
+      "key": "e06",
+      "subject": "cd_removal_eff",
+      "predicate": "instance_of",
+      "object": "cd_removal_performance",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0020",
+      "anchors": [
+        "Cd removal efficiency (%) was significantly affected"
+      ]
+    },
+    {
+      "key": "e07",
+      "subject": "cec_A",
+      "predicate": "instance_of",
+      "object": "cec",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0145",
+      "anchors": [
+        "higher CEC content were WSB 900"
+      ]
+    },
+    {
+      "key": "e08",
+      "subject": "cec_B",
+      "predicate": "instance_of",
+      "object": "cec",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0019",
+      "anchors": [
+        "reduced the cation exchange capacity (CEC)"
+      ]
+    },
+    {
+      "key": "e09",
+      "subject": "batch_adsorption",
+      "predicate": "uses",
+      "object": "langmuir_isotherm",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0095",
+      "anchors": [
+        "two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich",
+        "Langmuir"
+      ]
+    },
+    {
+      "key": "e10",
+      "subject": "batch_adsorption",
+      "predicate": "uses",
+      "object": "freundlich_isotherm",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0095",
+      "anchors": [
+        "two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich",
+        "Freundlich"
+      ]
+    },
+    {
+      "key": "e11",
+      "subject": "cd_adsorption",
+      "predicate": "measured_by",
+      "object": "batch_adsorption",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0080",
+      "anchors": [
+        "Batch adsorption experiments were carried out"
+      ],
+      "note": "The subject is the section-level task; the quoted sentence names the method."
+    },
+    {
+      "key": "e12",
+      "subject": "cec",
+      "predicate": "measured_by",
+      "object": "cec_method",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0011",
+      "anchors": [
+        "cation exchange capacity (CEC) was determined using the formaldehyde method"
+      ]
+    },
+    {
+      "key": "e13",
+      "subject": "h2o2_aging",
+      "predicate": "applied_to",
+      "object": "biochar",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0075",
+      "anchors": [
+        "1L plastic bottle",
+        "H2O2 (30%)"
+      ],
+      "qualifiers": [
+        {
+          "type": "method",
+          "text": "30% H2O2, 2 h on an orbital shaker"
+        }
+      ]
+    },
+    {
+      "key": "e14",
+      "subject": "cd_retention",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 10.96,
+        "unit": "%",
+        "raw": "10.96%",
+        "quantity": "change_after_aging"
+      },
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0255",
+      "anchors": [
+        "WSB 900",
+        "10.96%"
+      ],
+      "qualifiers": [
+        {
+          "type": "material",
+          "text": "WSB 900"
+        },
+        {
+          "type": "condition",
+          "text": "after the H2O2 aging treatment",
+          "basis": "p0250"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e15",
+      "subject": "cd_retention",
+      "predicate": "reports_value",
+      "literal": {
+        "value": -9.62,
+        "unit": "%",
+        "raw": "9.62%",
+        "quantity": "change_after_aging"
+      },
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0255",
+      "anchors": [
+        "SSB 700",
+        "9.62%"
+      ],
+      "qualifiers": [
+        {
+          "type": "material",
+          "text": "SSB 700"
+        },
+        {
+          "type": "condition",
+          "text": "after the H2O2 aging treatment",
+          "basis": "p0250"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e17",
+      "subject": "production_temperature",
+      "predicate": "affects",
+      "object": "cd_retention",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0220",
+      "anchors": [
+        "Biochar production temperature has been shown to affect Cd retention"
+      ],
+      "direction": "positive",
+      "polarity": "asserted",
+      "evidence_strength": "literature_report",
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "for biochars made with the same feedstock",
+          "basis": "p0220"
+        }
+      ],
+      "conflict_group": "cf-temperature"
+    },
+    {
+      "key": "e18",
+      "subject": "production_temperature",
+      "predicate": "no_effect_on",
+      "object": "cd_retention",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0235",
+      "anchors": [
+        "no clear correlation between pyrolysis temperature and Cd retention"
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment",
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "among different feedstocks and production methods"
+        }
+      ],
+      "conflict_group": "cf-temperature"
+    },
+    {
+      "key": "e20",
+      "subject": "cd_retention",
+      "predicate": "supports",
+      "object": "c_a_ash",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0205",
+      "anchors": [
+        "ash (0.910)",
+        "-0.911"
+      ]
+    },
+    {
+      "key": "e21",
+      "subject": "cd_retention",
+      "predicate": "supports",
+      "object": "c_a_aging",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0260",
+      "anchors": [
+        "the increase in retention was not significant for the majority"
+      ]
+    },
+    {
+      "key": "e22",
+      "subject": "cd_retention",
+      "predicate": "supports",
+      "object": "c_a_temperature",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0285",
+      "anchors": [
+        "slight positive relationship between production temperature",
+        "feedstock type seems to play a much more important role"
+      ]
+    },
+    {
+      "key": "e23",
+      "subject": "bioretention",
+      "predicate": "uses",
+      "object": "rice_husk_biochar",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0007",
+      "anchors": [
+        "bioretention system (M0: biochar"
+      ]
+    },
+    {
+      "key": "e24",
+      "subject": "trichoderma",
+      "predicate": "applied_to",
+      "object": "rice_husk_biochar",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0009",
+      "anchors": [
+        "support material for the immobilization",
+        "Trichoderma harzianum"
+      ]
+    },
+    {
+      "key": "e25",
+      "subject": "pseudomonas",
+      "predicate": "applied_to",
+      "object": "rice_husk_biochar",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0009",
+      "anchors": [
+        "support material for the immobilization",
+        "Pseudomonas sp."
+      ]
+    },
+    {
+      "key": "e26",
+      "subject": "chlorella",
+      "predicate": "applied_to",
+      "object": "rice_husk_biochar",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0009",
+      "anchors": [
+        "support material for the immobilization",
+        "Chlorella sp."
+      ]
+    },
+    {
+      "key": "e27",
+      "subject": "cec_B",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 12.0,
+        "unit": "cmolc·kg-1",
+        "raw": "12.00 cmolc·kg-1",
+        "quantity": "medium_cec"
+      },
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0019",
+      "anchors": [
+        "non-inoculated biochar (M0; 12.00 cmolc"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "M0, non-inoculated biochar"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e28",
+      "subject": "cd_removal_eff",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 90.0,
+        "unit": "%",
+        "raw": "exceeding 90%",
+        "quantity": "lower_bound_efficiency",
+        "comparator": ">",
+        "note": "\"exceeding 90%\" is a lower bound, not a point estimate"
+      },
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0020",
+      "anchors": [
+        "exceeding 90%"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "M0 and M1, mean removal efficiency"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e29",
+      "subject": "cd_removal_eff",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 80.0,
+        "unit": "%",
+        "raw": "approximately 80%",
+        "quantity": "mean_efficiency"
+      },
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0020",
+      "anchors": [
+        "approximately 80%"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "M2 and M3, mean removal efficiency"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e30",
+      "subject": "ph_B",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 8.71,
+        "unit": "pH",
+        "raw": "M1, 8.71",
+        "quantity": "medium_ph"
+      },
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0021",
+      "anchors": [
+        "M1, 8.71"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "M1 after the immobilization period"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e31",
+      "subject": "ph_B",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 5.7,
+        "unit": "pH",
+        "raw": "pH ≈ 5.7",
+        "quantity": "medium_ph"
+      },
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0027",
+      "anchors": [
+        "pH ≈ 5.7"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "M2 Pseudomonas"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e32",
+      "subject": "pseudomonas",
+      "predicate": "affects",
+      "object": "ph",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0027",
+      "anchors": [
+        "induced pronounced acidification"
+      ],
+      "direction": "negative",
+      "polarity": "asserted",
+      "evidence_strength": "author_claim"
+    },
+    {
+      "key": "e33",
+      "subject": "microbial_colonization",
+      "predicate": "affects",
+      "object": "cd_adsorption",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0033",
+      "anchors": [
+        "does not uniformly compromise the Cd adsorption capacity"
+      ],
+      "direction": "none",
+      "polarity": "asserted",
+      "evidence_strength": "author_claim"
+    },
+    {
+      "key": "e34",
+      "subject": "surface_area",
+      "predicate": "affects",
+      "object": "cd_adsorption",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "attributed to its porous structure, large specific surface area"
+      ],
+      "direction": "positive",
+      "polarity": "reported_by_others",
+      "evidence_strength": "literature_report",
+      "conflict_group": "cf-surface-area"
+    },
+    {
+      "key": "e35",
+      "subject": "microbial_colonization",
+      "predicate": "supports",
+      "object": "c_b_microbial",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0033",
+      "anchors": [
+        "does not uniformly compromise the Cd adsorption capacity"
+      ]
+    },
+    {
+      "key": "e36",
+      "subject": "surface_area",
+      "predicate": "supports",
+      "object": "c_b_surface",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "attributed to its porous structure, large specific surface area"
+      ]
+    },
+    {
+      "key": "e37",
+      "subject": "c_b_surface",
+      "predicate": "tension_with",
+      "object": "c_a_no_surface",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "attributed to its porous structure, large specific surface area"
+      ],
+      "conflict_group": "cf-surface-area",
+      "note": "The object claim is carried by its own evidence in the other paper; the tension is recorded, not resolved."
+    },
+    {
+      "key": "e38",
+      "subject": "ph_A",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 6.47,
+        "unit": "pH",
+        "raw": "pH of 6.47",
+        "quantity": "biochar_ph"
+      },
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0120",
+      "anchors": [
+        "SSB 450",
+        "6.47"
+      ],
+      "qualifiers": [
+        {
+          "type": "material",
+          "text": "SSB 450"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e39",
+      "subject": "cec_A",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 203.57,
+        "unit": "cmolc kg-1",
+        "raw": "203.57 cmolc kg-1",
+        "quantity": "biochar_cec"
+      },
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0145",
+      "anchors": [
+        "203.57"
+      ],
+      "qualifiers": [
+        {
+          "type": "material",
+          "text": "WSB 900"
+        },
+        {
+          "type": "condition",
+          "text": "highest CEC group of the 16 biochars"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e40",
+      "subject": "cd_adsorption",
+      "predicate": "uses",
+      "object": "cadmium",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0095",
+      "anchors": [
+        "biochar-Cd adsorption mechanism"
+      ]
+    },
+    {
+      "key": "e41",
+      "subject": "biochar",
+      "predicate": "applied_to",
+      "object": "soil",
+      "source_id": "src-2021-heliyon",
+      "paragraph_id": "p0260",
+      "anchors": [
+        "biochar will need to be reapplied",
+        "soils"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "biochar reapplied to soils"
+        }
+      ],
+      "note": "The sentence states re-application to soils; it does not claim a dose."
+    },
+    {
+      "key": "e42",
+      "subject": "ftir_atr",
+      "predicate": "characterises",
+      "object": "functional_groups",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0011",
+      "anchors": [
+        "Functional groups were identified by Fourier Transform Infrared Spectroscopy"
+      ]
+    },
+    {
+      "key": "e44",
+      "subject": "biochar",
+      "predicate": "uses",
+      "object": "pyrolysis",
+      "source_id": "src-2026-fmicb",
+      "paragraph_id": "p-0008",
+      "anchors": [
+        "Biochar was produced from the pyrolysis of rice husks"
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "keep": "langmuir_isotherm",
+      "absorb": [
+        "langmuir_model"
+      ],
+      "rule": "explicit_patch_merge",
+      "basis": "One sentence names the two equilibrium models; 'Langmuir model' is the shorthand used later for the same object."
+    }
+  ],
+  "merge_candidates": [
+    {
+      "a": "rice_husk_biochar",
+      "b": "sewage_sludge_biochar",
+      "decision": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "basis": "Both are biochars, but different feedstocks, different production runs and different papers. A shared class is not a shared sample."
+    },
+    {
+      "a": "cd_retention",
+      "b": "cd_removal_eff",
+      "decision": "block",
+      "rule": "never_merge_group",
+      "basis": "Batch-isotherm retention versus mesocosm effluent removal efficiency: different systems, so the percentages are not the same quantity."
+    },
+    {
+      "a": "langmuir_isotherm",
+      "b": "freundlich_isotherm",
+      "decision": "block",
+      "rule": "never_merge_group",
+      "basis": "Two competing isotherm models fitted to the same data; one is not an alias of the other."
+    },
+    {
+      "a": "pseudomonas",
+      "b": "trichoderma",
+      "decision": "block",
+      "rule": "never_merge_group",
+      "basis": "Different taxa. Co-inoculation in the same experiment does not make them one organism."
+    },
+    {
+      "a": "cec_A",
+      "b": "cec_B",
+      "decision": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "basis": "CEC of the 16-biochar set versus CEC of the biofilter medium; same metric class, different measured objects."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "cf-temperature",
+      "type": "scope_resolved_apparent_conflict",
+      "handling": "resolved_by_scope",
+      "edges": [
+        "e17",
+        "e18"
+      ],
+      "reason": "The positive effect is reported for thermosequences within one feedstock; the null result is the authors' own comparison across different feedstocks and production methods. Both are kept with their scope, and neither is generalised to the other."
+    },
+    {
+      "id": "cf-surface-area",
+      "type": "cross_paper_tension",
+      "handling": "unresolved_keep_both",
+      "edges": [
+        "e34",
+        "e37"
+      ],
+      "reason": "Paper A's own correlation finds no significant role for surface area, and its null result is node c_a_no_surface with its own quote; paper B attributes rice husk biochar capacity to surface area as literature framing. Different materials, systems and evidence strength, so this is a tension, not a refutation."
+    },
+    {
+      "id": "cf-aging-direction",
+      "type": "within_paper_direction_split",
+      "handling": "resolved_by_scope",
+      "edges": [
+        "e14",
+        "e15"
+      ],
+      "reason": "Opposite directions for two different biochars after the same treatment. The paper's claim is precisely that the effect is not uniform, so the two values are not in conflict."
+    }
+  ]
+}

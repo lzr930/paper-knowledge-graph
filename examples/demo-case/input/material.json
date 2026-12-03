@@ -1,0 +1,678 @@
+{
+  "case_id": "demo-kg-01",
+  "documents": [
+    {
+      "source_id": "src-2021-heliyon",
+      "doi": "10.1016/j.heliyon.2021.e08476",
+      "title": "Biochar-cadmium retention and its effects after aging with Hydrogen Peroxide (H2O2)",
+      "paragraph_count": 67,
+      "ids_synthetic": true,
+      "paragraphs": [
+        {
+          "paragraph_id": "p0025",
+          "section": "Introduction",
+          "text": "Cadmium (Cd) is a highly toxic heavy metal that can be released to the environment from natural sources such as volcanic activity, weathering of Cd-containing rocks, and sea spray or from anthropogenic activities including manure and phosphorus fertilizer application, mining, smelting, refining and electroplating activities (Roberts 2014). When present in water and soil, plants can accumulate Cd in their tissues (Kim et al., 2019) and when consumed by humans it can cause health issues such as renal dysfunction, osteoporosis and cancer (Bashir et al., 2014). Therefore, it is imperative to find ways to reduce the availability of Cd in soils, preventing its uptake by plants and their subsequent consumption by humans and animals.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0030",
+          "section": "Introduction",
+          "text": "Cadmium behavior in the soil solution depends on the degree of acid “hardness” or “softness”, as defined by Pearson (1963). This concept can be utilized to distinguish Cd from nutritive cations that would otherwise compete for surface functional groups. Explicitly, Cd is a soft acid, i.e., an electron acceptor atom of low positive charge and large size and has several easily excited outer electrons. A soft acid is polarizable and covalently binds to soft bases. Soft sites are N- and S-containing sites (amine, amide and thione), whereas hard base sites are attributed to oxygenated functional groups (Sparks 2003). This behavior can be explained by π-bonding theory and electron correlation theory. Hard acids have tightly held outer electrons, but there are also empty orbitals at low available energy levels. Atoms such as O and F could form π-bonds by donating electrons from the ligand to the empty orbitals of the metal. In contrast, Cd exhibits a repulsive interaction between the two sets of filled orbitals on the metal and O and F ligands (Pearson 1963). Many methods have been used to remove Cd from the aqueous phase, such as treatment of potable water, including chemical precipitation, coagulation-flocculation, flotation, ion exchange, membrane separation (Kurniawan et al., 2006) and adsorption (Liu et al., 2019). Among these methods, adsorption using low-cost materials has received much attention recently due to their cost effectiveness, ability to reuse materials that might otherwise be discarded, and the potential for these materials to sorb a wide range of pollutants (Park et al., 2017). Examples of low-cost sorbents include clay minerals (Wang et al., 2020a), biomass, agricultural wastes, activated carbon, and biochar (Ulmanu et al., 2003). The use of biochar has been gaining interest because it can be produced using clean technologies and can serve as a waste management solution (Jeffery et al., 2015; Tan et al., 2015).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0035",
+          "section": "Introduction",
+          "text": "Biochar is a carbon (C) rich porous material produced by thermochemical break down of organic materials in a low oxygen or anoxic environment, thus preventing combustion (Lehmann and Joseph 2009). Common production methods are gasification, pyrolysis, hydrothermal (Kwapinski 2019) and thermal carbonization (López et al., 2020). All methods require heating of the biomass feedstock. The difference between methods is the quantity of oxygen allowed in the system, temperature ranges, water content, and pressure (Pecchi and Baratieri 2019). Depending on the production conditions and feedstock, the physical and chemical characteristics of biochars can vary widely, resulting in biochars with different types and quantities of surface functional groups, surface area, pH, and chemical composition (Harsono et al., 2013; Laird et al., 2009). Due to their surface characteristics, including a porous structure, high surface area, and carbonized and non-carbonized domains, biochar is capable of adsorbing heavy metals (Inyang et al., 2016; Mohan et al., 2014) and a variety of organic pollutants in the aqueous phase (Dai et al., 2019; Huang et al., 2019).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0040",
+          "section": "Introduction",
+          "text": "The vast literature on biochar-metal retention has confirmed four mechanisms for Cd sorption on biochars: (i) cation exchange (e.g., Ca2+, Mg2+, K+, Na+) with Cd2+; (ii) surface precipitation with anions (e.g., PO43-, CO32- and SiO32-); (iii) surface complexation between Cd2+ and polar functional groups (e.g., –OH, C=O, C–O) and (iv) physical sorption by Cd+2 coordination with electrons on the biochar graphene-like structure (e.g. C=C, C≡C) (πLi et al., 2017a, Li et al., 2017b; Tan et al., 2015). Understanding the role of each of these mechanisms is important to predict biochar's potential for Cd removal.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0045",
+          "section": "Introduction",
+          "text": "Additionally, even though biochar is known for being highly recalcitrant (Ahmad et al., 2014), as an organic material, once placed in the soil it will be susceptible to natural aging (Wang et al., 2016), which can affect its ability to immobilize Cd in soil (Nagodavithane et al., 2014; Xu et al., 2018). Common changes are: 1) oxidation due to microbial attack of the labile domain, plant acidic exudates, and chemical weathering; and 2) physical breakdown due to wetting-drying and freezing-thawing cycles that it may undergo (Mia et al., 2017a; Xu et al., 2018). The reported results show that when biochar ages it usually becomes more acidic (Cheng and Lehmann 2009; Zhao et al., 2015), increasing the CEC and number of oxygenated surface functional groups (e.g. carboxylic acids) (Yao et al., 2010), while lowering surface area and aliphatic C (Ghaffar et al., 2015; Wang et al., 2017).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0050",
+          "section": "Introduction",
+          "text": "Research methods for studying aging effects on biochars include: composting (Wiedner et al., 2015), incubations (Mukome et al., 2014; Singh et al., 2016), field (Khorram et al., 2017; Mukherjee et al., 2014; Ren et al., 2018), application of dry-wet and freeze-thaw cycles (Xu et al., 2018), application of hot air (Wang et al., 2017), acid leaching with HNO3/H2SO4 (Hadjittofi et al., 2014; Lu et al., 2015; Qian et al., 2015), and alkaline leaching with KOH (Goswami et al., 2016; Jin et al., 2014; Petrović et al., 2016), NaOH (Pietrzak et al., 2014) or H2O2 (Huff and Lee 2016; Lawrinenko et al., 2016; Mia et al., 2017b; Xue et al., 2012; Zuo et al., 2016). We only found one research paper with the specific focus on evaluating how Cd adsorption changes after aging with H2O2. Frišták et al. (2015) aged biochars made from garden green waste residues with H2O2 and noticed an increased Cd retention; however, it is not yet fully understood how biochar-Cd retention would change after oxidation. We believe this research also innovates with utilization of H2O2 as an aging proxy for assessing how Cd retention would change over time.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0055",
+          "section": "Introduction",
+          "text": "The objectives of this research were to: (i) understand the role of biochar surface functional groups, surface area, ash, and CEC on Cd adsorption rates by elucidating specific retention mechanisms, and (ii) evaluate how biochar adsorption rates of Cd change after aging biochar with H2O2. We hypothesize: (i) biochars with greater soft bases (S + N) functional group content will bind Cd more effectively than biochars that have higher O-containing functional groups; (ii) for biochars poor in S and N functional, carbon content will play a bigger role in Cd retention than surface area and CEC; (iii) aging biochars will increase their Cd retention. Information from this study may help to predict Cd retention and help design biochars with increased sorption capacity.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0060",
+          "section": "Biochar acquisition",
+          "text": "Fourteen commercial biochars were donated by six different companies and two biochars were made from sewage sludge at the Biomass Laboratory at UC Davis (Table 1). Companies were identified by letters to prevent their exposition.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0065",
+          "section": "Biochar acquisition",
+          "text": "Each biochar sample was mixed, air dried to constant mass, manually ground with mortar and pestle, and passed through a 2 mm sieve for subsequent analysis.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0070",
+          "section": "Biochar characterization",
+          "text": "Electric conductivity and pH were determined by a dilution of 1:20 biochar with reverse osmosis (RO) H2O (w:v) and equilibration for 90 min on a vertical shaker, according to Rajkovich et al. (2012), and following IBI recommendation (IBI 2015). Total C, N, O, H and S analysis were conducted with a dry combustion-elemental analyzer Costech ECS 4010 instrument. Moisture, volatile matter (VM), and ash were determined following ASTM D1762-84 Standard Test Method for Chemical Analysis of Wood Charcoal (ASTM 2013). Dissolved organic carbon (DOC) was determined after column RO water extractions and measured with a Shimadzu Total Organic Carbon Analyzer (TOC-V CSH). Cation exchange capacity (CEC) was determined with a method adapted from Mukome et al. (2013) using a first extraction with 1 mol L−1 sodium acetate (pH 8.2), following by 2-propanol washes and 1 mol L−1 ammonium acetate (pH 7) extractions. The sodium (Na) content in the leachate was measured with Atomic Absorption Spectrophotometer PerkinElmer 4100ZL. Total pore area and volume were determined with CO2 gas adsorption with a degasification step under 120 °C, following recommendations of Sigmund et al. (2017), calculated by Density Functional Theory (DFT) pore size theory, and provided by Micromeritics® Analytical Laboratory following ISO (2010). For particle size distribution samples were measured by a laser diffraction method according to Eshel et al. (2004) using a Coulter LS-230 Particle Size Analyzer. Samples were milled and oven dried for the determination of functional groups using a Thermo Scientific Nicolet 6700 spectrometer to obtain diffuse reflectance infrared spectra (DRIFTS).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0075",
+          "section": "Biochar aging (oxidation)",
+          "text": "To investigate aging effects on biochar capacity for retaining Cd, 30 g of biochars were placed in a 1L plastic bottle with 600mL of H2O2 (30%). The bottles were left open overnight, then they were closed and placed on an orbital shaker for 2 h at room temperature (120 rpm). After that, biochar solutions were separated by vacuum filtration, washed with 600 mL of RO water and air dried at room temperature. For practical reasons, this experiment was conducted only with the seven biochars that retained the most Cd.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0080",
+          "section": "Biochar-Cd adsorption experiments",
+          "text": "Batch adsorption experiments were carried out by adding 0.48g ± 0.005g (air-dry weight basis) of biochar to 15 mL plastic centrifuge tubes with 12 mL of solution (1:25 solid/solution ratio) with six concentrations of CdCl2 (0, 12, 25, 50, 100, 200 mg L−1) and 5 mmol L−1 NaCl, following the methods of Bair et al. (2016). Prior to running the adsorption Cd experiments, two sets of samples (no replicates for the concentrations) were used to determine the necessary adjustment to pH 7, using 0.1 or 1 mol L−1 NaOH, or 0.1 or 1 mol L−1 HCl depending on the biochar-solution pH measured after a 24 h reaction time using an end-over-end shaker at 8 rpm. The first set was used to make a gross adjustment of the pH, and the second set was used to make a fine adjustment. The final volume of acid or base added was recorded and used to titrate the third and real batch prior to shaking.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0085",
+          "section": "Biochar-Cd adsorption experiments",
+          "text": "The adsorption batch experiments were conducted in three replicates for each concentration of Cd, after shaking for 24 h at room temperature on an end-over shaker at 8 rpm. The tubes were then centrifuged for 10 min at 8,000 × g, and the supernatant filtered with a Fisher Scientific nylon syringe filter with 0.45 μm pore size. The pH of the extracted solution was measured immediately to verify the target pH, and then the solution was acidified (pH < 2) for preservation using a 10 mol L−1 HCl solution. Cd concentrations were quantified using atomic absorbance spectrometry (AAS) using a graphite furnace (PerkinElmer Analyst 800) with a lamp at 228.8 nm wavelength for Cd. Calibration curves were made by serial dilution of 1000 mg L−1 atomic absorption reference standard solutions (Fisher Scientific) with an identical background solution of 5 mmol L−1 NaCl used in experimental samples.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0090",
+          "section": "Biochar-Cd adsorption experiments",
+          "text": "The biochar-Cd removal percentage (R) and adsorption capacity at equilibrium (qe) were calculated using the following equations:",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p-0015",
+          "section": "Biochar-Cd adsorption experiments",
+          "text": "where C and 0C were the initial and the equilibrium concentrations of Cd in mmol Le−1, V was the solution final volume, and W was the air-dried mass of biochar in kg.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p0095",
+          "section": "Adsorption models",
+          "text": "To investigate the biochar-Cd adsorption mechanism two equilibrium isotherm mathematical models were employed: Langmuir and Freundlich. The Langmuir model, originally derived to describe gas adsorption, assumes that adsorption occurs at specific and identical sites on a homogeneous surface. The adsorbate forms a monolayer until an adsorption maximum is achieved when the surface runs out of sites. The Freundlich model is not theoretically derived and is usually utilized to describe a complex system; it is an empirical equation that accounts for the amount of adsorbate at equilibrium (q) in relation to its concentration in solution (eC) (eEssington 2004). The Freundlich model predicts that the adsorbent does not run out of sites, allowing for infinite surface coverage and no adsorption maximum (Reed and Matsumoto 1993). They can be represented as:",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0100",
+          "section": "Adsorption models",
+          "text": "Where q is the amount of Cd adsorbed at equilibrium (mmol kge−1) or adsorption capacity, C is the equilibrium concentration of Cd found in the solution (mmol/L) and for the Langmuir model eq is the maximum adsorption capacity (mmol Lmax−1), and k (L molL−1) is the adsorption equilibrium constant that measures the intensity of the adsorption. The same parameters are used for the Freundlich model (C and eq) only adding eK (kg LF−1) and 1/n (unitless) that are positive adjustable parameters, not interpreted as having physical meaning, and are related to adsorption capacity and adsorption intensity, respectively. The fitness of each model was verified by comparison of coefficients of determination R2.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0105",
+          "section": "Statistical analysis",
+          "text": "For analyzing the correlation between characterization properties and Cd retention, a factor analysis with dimension reduction (because the sample size is under 30, and thus to obtain more degrees of freedom) by principal components with maximum variance rotation was conducted. After selecting the main components, a linear regression analysis was conducted to correlate variables with Cd retention. Statistical analyses were performed using JMP v.14.0.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0110",
+          "section": "Biochar characterization",
+          "text": "Results from the characterization of biochars are presented in Table 2. The majority of biochars were commercially available and donated from companies, except for sewage sludge biochars that were produced with the intention of maximizing Cd retention. We had special interest in this feedstock because sludge is usually rich in N and S and could be a good alternative for both the managers of the Monterey Wastewater Treatment Plant (MWWTP) where we sampled, and the Salinas Valley, California, USA (a known area with soils enriched in Cd) farmers who would have a local source of biochar.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0115",
+          "section": "Biochar characterization",
+          "text": "The biochars had a wide array of characteristics, which may help to understand the mechanisms of Cd adsorption. Eight biochars were produced by slow pyrolysis, which is characterized by a higher residence time of the biomass inside the reactor (hours or days), while some were produced by fast pyrolysis with a shorter retention time (within minutes), and some for non-pyrolysis methods (i.e., gasification or thermal carbonization by flame). We did not observe a clear relationship between the production method (and residence time inside of the reactor) and biochar properties. Thus, feedstock seems to have played a more important role than production method, as showed by the literature. Gao et al. (2019) showed that rice straw biochars retain more Cd than sewage sludge biochars. Bair et al. (2016) found greater Cd retention with walnut shell biochar at 900 °C, than softwood biochar at 510 °C. Poultry litter biochar (400 °C) retained more Cd than eucalyptus biochar (600 °C) (Lu et al., 2014, 2015), and Sida hermaphrodita biochar adsorbed 13% more Cd than the wheat straw biochar due to greater surface functional groups content (Bogusz et al., 2015).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0120",
+          "section": "Biochar characterization",
+          "text": "The biochars were mostly alkaline, except SWB 650 and SSB 450, which had pH of 6.88 and 6.47, respectively (Table 2). The production temperature alone did not seem to influence biochar pH, as we found that samples ASB 500-1 and SSB 450 had respective pH of 10.52 and 6.47. However, within the same feedstock, the increased production temperature led to an increase in pH from 6.47 to 12.53 for SSB 450 and SSB 700, respectively. When using elevated temperatures there is usually an increase in pH because of the increase in basic cations in the ash, associated with alkaline species, such as carbonates (Houben et al., 2013) and a reduction in acidic functional groups (Yuan et al., 2011).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0125",
+          "section": "Biochar characterization",
+          "text": "In terms of EC, SSB 700 and WSB 900 were moderately saline with EC of 6.86 and 6.02 mS cm−1 respectively, while SWB 800 – i and SWB 500, ASB 500–1 and 2, SSB 450 and WSB 700–60 are slightly saline (EC ranging from 2-4 mS/cm) and the rest are non-saline with EC < 2 mS cm−1 in analogous comparison to soil salinity and crop growth tolerance classification (Tanji and Kielen, 2002). When comparing SSB 450 with SSB 700, the increase in the temperature produced a relatively large increase in EC value from 2.84 to 6.86.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0130",
+          "section": "Biochar characterization",
+          "text": "Even though each biochar was air-dried until the weight stabilized, moisture content varied widely. CSB 600 - m1 had the highest moisture content, probably due to its particle size distribution (Table 1 -SI), with a large portion of the particles <0.5 mm (96.9%). Ash and Volatile Matter (VM) are important parameters for predicting biochar behavior in soil (Deenik et al., 2011; Wan et al., 2014). Previous research has reported a correlation between high ash content (usually rich in potassium, calcium, and carbonate), high EC, and alkaline pH (Domingues et al., 2017; Tang et al., 2013). Our results suggest that the feedstock played a more important role than ash content because SSB 450 had the second highest ash content of 59.69%, a moderate EC and the lowest pH of 6.47. The typically high ash content of sewage sludge biochar may be explained by its high metal content (Paz-Ferreiro et al., 2018) and to soil contamination (usually containing 1–2% dry solids) during production, which increases its mineral content (Hong et al., 2009). The volatile matter (VM) content is related to the level of thermal carbonization of biochars, while the percentage of VM corresponds to the non-carbonized (labile) domain and percent remaining in the carbonized fraction or fixed carbon (Antal and Grønli 2003). These studies have shown a correlation between VM and lower production temperature. Our highest VM contents were from biochar produced at temperatures between 500 and 600 °C, with CSB 600 and its first two modified versions, and SWB 500 and ASB 500–1 having VM contents >28%.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0135",
+          "section": "Biochar characterization",
+          "text": "Most biochars had a C content above 60%, but SSB 450, SSB 700 and CSB 600–m2 had C contents of 23.3, 26 and 51.2, respectively. As expected, sewage sludge biochars had a low C content, ranging from 15 to 40% of total C depending on the pyrolysis temperature, which is consistent with previous work (Agrafioti et al., 2013; Zhao et al., 2014; Pituello et al., 2015; Waqas et al., 2014). CSB 600 – m2 had its C content reduced from its original biochar during the proprietary modification, but had higher VM content. For plant-derived biochars, which are enriched in aromatic C (Wiedemeier et al., 2015), Cd binds better to low charge-highly carbonized biochars by electrostatic attraction with biochar electrons. Additionally, Cd diffusion into pores may be facilitated by an increase in surface area and pore volume (πChen et al., 2012). In these cases, biochar's CEC decreases probably due to the loss of O-containing functional groups (Melo et al., 2013).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0140",
+          "section": "Biochar characterization",
+          "text": "Further, sewage sludge biochars had the highest concentration of N and S, and increased production temperature increased the S content from 3.72 to 6.45% and decreased N content from 3.25 to 1.54% in SSB 450 and SSB 700, respectively. Biochars with S contents higher than the detection limit, but lower than 1%, included CSB 600 and its modified versions and WSB 900. All other biochars had less than 1% N. Sulfur, as a heavier atom, tends to concentrate with increasing production temperatures (Melo et al., 2013). Corroborating this idea, Chen et al. (2019) chemically modified rice husk biochars with abundant amino and disulfide functional groups and noticed a 10-fold increase in Cd retention compared to the unmodified biochar. Different results were presented by Cantrell et al. (2012), Gaskin et al. (2008) and Knudsen et al. (2004), who showed thermal decomposition of inorganic S and volatilization of S-containing volatile organic compounds, which decreased the S content as a result of increasing temperature.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0145",
+          "section": "Biochar characterization",
+          "text": "Biochars with low H/C and O/C were WSB 900 and WSB 700-60 and WSB 700-90. Sewage sludge biochars had the highest O/C, N/C and S/C content, but not a higher CEC. Lower H/C values tend to correlate to a higher aromaticity and lower (N + O + S)/C ratio to a higher polarity (Bourke et al., 2007). In fact, biochars with higher CEC content were WSB 900, SWB 800 – i, CSB 600 m2, WSB 700–60 and WSB 700–90 corresponding to 203.57, 176.65, 167.18, 164.08 and 145.62 cmolc kg−1, respectively. In general, there is a slight correlation between high production temperature and higher CEC (Singh et al., 2010), as with SSB 450 and SSB 700, the CEC decreased from 53.92 and 44.86 cmolc kg−1 as production temperature increased. These sewage sludge biochars had some of the lowest CEC values from the dataset. In contrast, Singh et al. (2010) found that biochars made from manure, paper sludge, and poutry litter had a higher CEC than biochars made from wood and leaves.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0150",
+          "section": "Biochar characterization",
+          "text": "As expected, DOC values generally were correlated with VM content. For example, the highest DOC values came from biochars with highest VM. Exceptions were SSB 450, with a high content of inorganic volatile compounds, and CSB 600 – m1, with a high VM content and a relatively low DOC content.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0155",
+          "section": "Biochar characterization",
+          "text": "No general trend was observed among biochars and total pore area or volume. Biochars with the highest total pore area were SWB 800 – i, WSB 900, WSB 700–60, and WSB 700–90, showing again that feedstock may play a more important role than production temperature in determining porosity. Total pore volume directly correlated with total area, and among the four biochars cited, SWB 800 – i and WSB 700–60 had the highest volume of 0.08 cm3 g−1, followed by the other two, with 0.07 cm3 g−1.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0160",
+          "section": "Biochar characterization",
+          "text": "The FTIR spectra for all biochars are presented in Figure 1 -SI. Some biochars, such as SSB 700, WSB 700–90, WSB 700–60, WSB 900, ASB 500–1 and SWB 800 – i, had a high aromatic content, with very few surface functional groups. Biochars with numerous surface functional groups showed an absorbance peak around 3540 cm−1 attributed to O–H, and the bands 3110-3000 cm−1 (aromatic C–H), 3000-2800 cm−1 (aliphatic C–H), 1765-1700 cm−1 (aromatic carbonyl/carbonyl C=O), 1650-1600 cm−1 (aromatic C=C and/or carboxylate C–O and or conjugated ketone C=O), 1470-1370 cm−1 (aliphatic C–H), 1160-100 (ester, phenol C–O–C, C–OH), 975-700 cm−1 (aromatic C–H). SSB 450 showed a peak in the region of 1190-1127 cm−1 (alcohol, ether, phenol C–O–C, poly O–H) and around 670 attributed to O–H as proposed by Parikh et al. (2014) and Silverstein et al. (2014).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0165",
+          "section": "Cd adsorption isotherms for un-aged biochars",
+          "text": "The results for the sixteen unaged biochar-Cd adsorption isotherms are presented in Figure 1. The y-axis represents the adsorption capacity at equilibrium in mg kg−1 and the x-axis the Cd concentration in solution after reacting for 24 h. Two types of isotherms can be differentiated according Giles et al. (1960). CSB 600, CSB 600 – m2 and ASB 500–2 corresponding to type “L”, which indicates that there is a high affinity for the biochar surface at low concentrations of the adsorbate, but this affinity decreases as coverage increases. All the others biochars presented an isotherm with an “H” shape, which is an extreme version of the L-type and is characterized by a high slope at low concentrations and a plateau for high concentrations (Essington, 2004). To further understand the mechanisms involved in the Cd adsorption by biochars, each isotherm was adjusted with the most common adsorption models: Langmuir and Freundlich models.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0170",
+          "section": "Cd adsorption isotherms for un-aged biochars",
+          "text": "Additionally, three groups of retention can be identified: 1) high retention, with a steep slope and no plateau: SSB 700, SWB 800 – i, CSB 600 – m2, ASB 500–1, CSB 600 – m3, WSB 900 and CSB 600; 2) medium retention, with a lesser slope and no plateau: SSB 450, ASB 500 -2; and 3) lower retention and reaching a plateau: CSB 600 – m1, WSB 500, SWB 500, WSB 700–60, WSB 600–90 and SWB 650. Group 1 was selected for further examination by aging (leaching biochars with H2O2) with the intention of further maximizing polar functional groups and thus maximizing Cd retention.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0175",
+          "section": "Adsorption models",
+          "text": "Langmuir and Freundlich model parameters are presented in Table 3, as well as the percentage of Cd retention for each biochar. The Langmuir model allowed us to estimate the values for the adsorption maxima (Q) and measure of the adsorption intensity (maxK). The Freundlich model allowed us to estimate LK (kg LF−1) and 1/n (unitless) related to adsorption capacity and adsorption intensity, respectively. The Freundlich model stipulates that the adsorption capacity decreases logarithmically as the surface becomes covered by the adsorbate (Echeverría et al., 1998).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0180",
+          "section": "Adsorption models",
+          "text": "Due to the heterogeneous set of biochars we studied, the Qmax results varied from 0.67 to 415.67 mg g−1, but, in general, all biochars sorbed Cd; see Table 3. Both models were able to represent the adsorption phenomenon. In contrast to some literature (e.g., Li et al., 2020), the Freundlich model provided a better fit for the adsorption isotherms than the Langmuir model (higher R2 values). This is probably due to the heterogeneity of the biochar surface because Cd-biochar interaction probably does not occur in a monolayer, or because some of the isotherms did not reach a plateau. We speculate that a retention plateau might have been reached for the high-retention biochars if we had used less biochar (we suggest 0.12 g, rather than 0.48 g).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0185",
+          "section": "Adsorption models",
+          "text": "When analyzing the results of Qmax from the Langmuir model, the biochar adsorption capacity order did not exactly follow the three groups of retention observed from the isotherms: 1) high retention Q > 10 mg gmax−1: SSB 700, SWB 800 – i, CSB 600 – m2, and WSB 900; 2) medium retention Q 10-5 mg gmax−1: SWB 500, ASB 500 - 1, and CSB 600 – m3, ASB 500 -2, and CSB 600; 3) low retention Q 5-0 mg/g: SSB 450, CSB 600 – m1, WSB 500, WSB 700–60, WSB 600–90 and SWB 650. For example, SSB 450 clearly had a steeper isotherm than ASB 500–2, but the former had a Qmax of 4.62 and ASB 500 -2 of 5.84. Or, CSB 600 -m1 would be expected to have a higher Qmax than SWB 500, but the former and latter had Qmax of 2.02 and 8.58, respectively.max",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0190",
+          "section": "Adsorption models",
+          "text": "Additionally, Worch (2012) stated that if 1/n > 1, then the isotherm is considered favorable, that is, the adsorbate has higher affinity for the adsorbent than for the solution. If 1/n = 1 the isotherm is linear and considered type C (Essington, 2004). If 1/n < 1, then the isotherm is considered unfavorable. In this case, we have two groups: 1) favorable isotherms that include SSB 700 and SWB 800 – i; and 2) unfavorable isotherms that include SWB 500, CSB 600 – m2, WSB 900, CSB 600, ASB 500–2, ASB 500–1, WSB 700–60, CSB 600 – m3, SWB 450, WSB 700–90, WSB 500, SWB 650 – m1, SWB 650 and CSB 600 – m1. This means that SSB 700 and SWB 800 – i have a greater affinity for adsorbing Cd, but there is no practical implication of this affinity in regards to someone choosing a biochar to help remediate Cd may be cited, because we have data from desorption experiments (not shown) and biochars with unfavorable adsorption isotherms had similar desorption isotherms as SWB 800-i. When determining retention %, the distribution of biochar's groups coincides with the isotherm groups and it seems to be better explanation of the results. Because of this, we decided to use retention data in the correlations.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0195",
+          "section": "Correlation between Cd retention and biochar properties",
+          "text": "For the analysis of the correlation between biochar properties and Cd retention, we excluded pH, moisture content, and total pore volume from the analysis. The variable pH in water was removed because all biochars-Cd isotherms had solution pH adjusted to 7. Moisture content and total pore volume were excluded because they are independent variables. Moisture content was measured by heating samples at 105 °C and it had a statistical influence on every other property because each property was measured on air-dried biochar. Total pore volume is a variable dependent of total area of pores (TAP). Principal components analysis (PCA) yielded Table 2 -SI and Figure 2 – SI.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0200",
+          "section": "Correlation between Cd retention and biochar properties",
+          "text": "Following PCA, we fit a linear regression model using the four main components from the PCA matrix predicting Cd retention (%). Component 1 is statistically significant (P = 0.014), and the model explains 46.4% of the variance with 11 degrees of freedom (R adjusted, n < 30). Components 2, 3 and 4 showed no statistical significance (P > 0.01).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0205",
+          "section": "Correlation between Cd retention and biochar properties",
+          "text": "The analysis revealed that the properties that played more important roles in Cd retention on component 1 (the component that better explained the model) were directly attributed to ash (0.910), S% (0.904), and N% (0.824), and inversely to C% (−0.911). Similar results were found by Deng et al. (2020), where mineral co-precipitation was foremost for high temperature biochars. Confirming our hypothesis, O% did not play such a significant role as the literature suggests (Zhu et al., 2020). As discussed by Yuan et al. (2020), surface area and pore volume also did not play a significant role as originally expected and reported elsewhere (e.g., Sizmur et al., 2017). These results show that Cd retention is the result of a combination of factors and may be much more complex than what the literature has been suggesting. Wan et al. (2020) suggest measuring electrochemical properties by cutting-edge technologies, such as X-ray diffraction (XRD, crystalline and interlayer spacing), Fourier transform infrared spectrometry (FTIR, functionalities), X-ray photoelectron spectroscopy (XPS), Raman spectroscopy, elemental analyzer (EA, ultimate elemental analysis), scanning electron microscopy (SEM, surface morphological images) coupled with X-ray disperse spectroscopy (EDS, proximate elemental analysis) and transmission electron microscopy (TEM, high-resolution morphology, pore diameter determination, and crystalline spacing) etc., to understand biochar behavior.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0210",
+          "section": "Correlation between Cd retention and biochar properties",
+          "text": "Additionally, the model separated the samples into two groups related to Cd retention. We tried to identify a categorizing property or a combination of properties (e.g., fixed carbon, H/C, N/C, O/C) that would explain this separation, increase R2 and, thus, increase the prediction of retention. However, no clear trend was found with the properties we measured. Other properties might include anion exchange capacity, alkalinity, redox potential, aromaticity, degree of aromatic condensation.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0215",
+          "section": "Correlation between Cd retention and biochar properties",
+          "text": "Finally, Cd retention could be significantly enhanced after N or S surface functionalization. For instance, many authors employed a facile ball-milling method to successfully dope N basic sites on the inert and negatively charged surface of biochar using kinetic energy of moving balls (Kumar et al., 2020c). Another approach could be making biochar with ammonia (NH3) ambiance. NH3 may react with oxygen-containing species of biomass to form N-containing heterocyclic compounds (i.e., kenones, aldehydes, esters, furans) (Wang et al., 2020b).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0220",
+          "section": "Correlation between pyrolysis temperature and Cd retention",
+          "text": "Biochar production temperature has been shown to affect Cd retention. In general, an increase in temperature increases Cd retention for biochars made with the same feedstock. For example, Harvey et al. (2011), Kim et al. (2013), Melo et al. (2013), Cui et al., 2016a, Cui et al., 2016b, Zhou et al. (2018), Liu et al. (2019), and Wang et al. (2019), studied a thermosequence of plant-derived biochars. These papers reported an increase in Cd retention with an increase in production temperature. Increased Cd retention was attributed to (i) an increase in C and decrease in hydrogen (H) and oxygen (O) content, leading to an increase in biochar aromaticity and, consequentially, a decrease in polar functional groups; and (ii) an increase in surface area and pore volume.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0225",
+          "section": "Correlation between pyrolysis temperature and Cd retention",
+          "text": "Biochars made from sewage sludge at 500, 600, 700, 800 and 900 °C also resulted in increased Cd retention with increasing temperature, but it was primarily due to an increased surface area and CEC (Chen et al., 2014). One reason for why CEC played a more important role for these biochars is that sewage sludge biochars can be relatively rich in N (up to 2.8%) and S (up to 2.3%) (Paz-Ferreiro et al., 2018; Waqas et al., 2015). Additionally, Shen et al. (2019) demonstrated that increasing temperature decreased exchangeable Cd fraction immobilized on biochar, which may be representative in sewage sludge biochar.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0230",
+          "section": "Correlation between pyrolysis temperature and Cd retention",
+          "text": "Figure 2 shows the impact of production temperature on un-aged biochars. We present data only for non-modified biochars and excluded CSB 600-m1, -m2 and -m3 and SWB 800 - i. We also found this correlation among biochars made from the same feedstock and production method, e.g., SSB 450 and SSB 700.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0235",
+          "section": "Correlation between pyrolysis temperature and Cd retention",
+          "text": "However, among different feedstocks and different production methods, we found no clear correlation between pyrolysis temperature and Cd retention. This could be explained by a production method issue, wherein the temperature reported by each company may vary from actual production temperatures. The company may report the reactor target temperature or the reactor atmosphere temperature, but not the exact temperature inside the feedstock. Also, the retention time is very important for the feedstock to reach the target temperature. Depending on how the company measured the temperature, the real temperature of the feedstock may be different.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0240",
+          "section": "Correlation between pyrolysis temperature and Cd retention",
+          "text": "For example, biochars ASB 500 - 1 and ASB 500 - 2 had the same feedstock and were made at the same pyrolysis temperature, but by different companies, and they had very different retention rates. In this case, the companies may have reported a pyrolysis temperature taken from different places of the reactor, or the production method plays a more important role than expected. On the other hand, ASB 500–1 and WSB 500 were produced by the same company under the same temperature, and ASB 500–1 had a much higher retention than WSB 500, which would suggest that for the same temperature, almond shell biochars would retain more Cd than walnut shell biochars. The same case can be observed for CSB 600 and SWB 650, two biochars produced by the same company that had a very different retention rate and almost the same production temperature, in this case we conclude that coconut shell biochars retain more Cd than softwood biochars. However, studies with a larger dataset are needed to confirm this conclusion.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0245",
+          "section": "Aging effects",
+          "text": "The Cd-biochar isotherms for the biochars oxidized with H2O2 are shown in Figure 3. Our results indicate that the isotherms were quite similar in terms of shape to their non-aged version, being classified as H-type, except for SSB 700 H2O2, which presented an S-type. The order of retention was: WSB 900 H2O2 > SWB 800 – I H2O2 > ASB 500–1 H2O2 > CSB 600 H2O2 > CSB 600 – m2 H2O2 > SSB 700 H2O2.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0250",
+          "section": "Aging effects",
+          "text": "The oxygenation of the biochar surface was done to maximize Cd retention, following literature recommendations. It was expected that H2O2 would increase CEC due to the addition of acidic oxygen functional groups on the surface of the biochar (Huff and Lee 2016) and thus, increase cation sorption efficiency (Frišták et al., 2015; Zuo et al., 2016). The results however showed that some of the biochars increased their retention, while others did not (Table 4).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0255",
+          "section": "Aging effects",
+          "text": "WSB 900 (one of the most aromatic biochars, see Figure 3 - SI), increased its retention by 10.96%, showing that increasing oxygenated functional groups helps with Cd retention. On the other hand, SSB 700, which is also highly aromatic had its retention reduced by 9.62%. This opposite trend may be the result of a more significant reduction in SSB 700 H2O2 ash content than in WSB 900 (Table 3 - SI), even though O content increased in both.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0260",
+          "section": "Aging effects",
+          "text": "It was expected that H2O2 would dissolve part or all of the biochar labile C domain and remove mineral ash from pores, hence, increasing surface area and abundance of oxygenated functional groups (Sizmur et al., 2017). We observed that, independent of the increase in oxygen content in all biochars (Table 3 - SI), the increase in retention was not significant for the majority of the biochars and even reduced the retention in some. This result suggests that Cd use in soils will be a continuous process, as biochar will need to be reapplied to with time even though it is a highly recalcitrant material.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0265",
+          "section": "Aging effects",
+          "text": "Chemical modifications such leaching with acidic and alkaline solutions mimic this increase in oxygenating surface functional groups (Sizmur et al., 2017). Because modification of biochars with strong acids can be expensive at a large scale and pose environmental concerns because of the disposal of the effluent (Sun et al., 2019), especially among alkali treatments, H2O2 has been proposed as an popular alternative, for being less expensive and a cleaner product and process (Huff and Lee 2016). However, after the process, a washing procedure is necessary to eliminate the agents applied in impregnation, which limits its application to some level (Kumar et al., 2020b). We recommend the use of H2O2 only for conceptual studies, such this one.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0270",
+          "section": "Aging effects",
+          "text": "Finally, in a pot experiment conducted by the same authors of this paper (Alves et al., 2021) where spinach was planted in a Cd-rich soil, the best biochars when considering maximum yield and minimum Cd uptake were WSB 900 and SSB 700 H2O2 both at 5% v/v application rate. Although this result seems promising, similar yields and uptake was obtained by poultry litter compost at 5% v/v application rate. Considering that compost is usually much cheaper than biochar, biochar application in farmland may still be not feasible. In a cost-benefit analysis, published in 2015, where the use of biochar to improve cereals agriculture was investigated, the prospect of using it was not promising, being a poor investment option for farmers (Dickinson et al., 2015). On the other hand, a more recent research showed that the net benefit over a hectare would amount to US$8581, or US$105 per metric ton of biochar applied (Joseph et al., 2020). Our understanding is that the benefit of using biochar is very biochar specific. Additionally, new production methods are being developed to make biochar more economically feasible (A. Kumar et al., 2020a).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0275",
+          "section": "Comparison of adsorption rates with the literature",
+          "text": "Lastly, we compared the adsorption results from the current study with the literature (see Table 5). As it can be noticed, the majority of the biochars used were vegetable derived, much fewer were sludge or manure derived. Additionally, when comparing biochars that were modified with their original ones, it is possible to see that not all modifications are successful in maximizing Cd adsorption, that is the case of CSB 600 (Qmax = 5.5 m g−1) and CSB 600 - m1 (Qmax = 2.0 m g−1) in this study and BC (Qmax = 15.1 m g−1) and PBC (Qmax = 7.0 m g−1) in Zhu et al. (2020). On the other hand, most of the modifications increased Cd adsorption, that is the case of SWB 600 (Qmax = 0.7 m g−1) and SWB 600 – m1 (Qmax = 2.1 m g−1) and CSB 600 (Qmax = 5.5 m g−1) and CSB 600 – m2 (Qmax = 15.4 m g−1) in this study; CK (Qmax = 8.4 m g−1) and C0,75 (Qmax = 81.0 m g−1) in Chen et al. (2019) and others. The biggest increase happened in Zhang et al. (2018) where the unmodified biochar BC0c had a Qmax = 25.0 m g−1 and its Na2HPO4 modified version had a Qmax = 202.6 m g−1. Biggest Qmax were found on PBC (Qmax = 423.0 m g−1) which was a biochar made from algae at 500 °C modified by H3PO4 (Li et al., 2020), on SSB 700 (Qmax = 415.7 m g−1) (this study) and M85 (Qmax = 406.5 m g−1) which was a biochar made from rice husks at 800 °C modified by FeSO4 and NaOH (Yuan et al., 2020) showing that modification with addition of P and S functional groups to biochar's surface may be promising for maximizing Cd removal. Although, the use of unmodified sewage sludge has led to similar adsorption rates and will be more cost-effective and environmentally friendly. Another thing to point out, is that the three best biochars (PBC, SSB 700 and M85) had temperatures of 500, 700 and 800 °C, while biochars with the lowest Qmax also had temperatures ranging from 450 to 700 °C, showing high temperatures do not guarantee Cd retention. Also, 90% of the samples had a Qmax ranging from 0.34 to 93.41 m g−1, showing great variation among biochars.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0280",
+          "section": "Comparison of adsorption rates with the literature",
+          "text": "Finally, comparing biochar with the use of non-pyrolyzed feedstocks, biochar in general had a higher adsorption capacity than active carbon, kaolin, bentonite, diatomite, compost, anaerobic sludge and cellulose pulp waste. Although mango peel waste seems to be a promising adsorption material.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0285",
+          "section": "Conclusions",
+          "text": "This research evaluated the ability of different kinds of biochars to adsorb Cd, and the mechanisms involved, by understanding the role of specific biochar properties in Cd retention. It is known that these properties vary depending on the feedstock and the pyrolysis conditions, but how they vary is not yet clear. Hence, the study of a wide variety of biochars helped us to identify major trends in biochar Cd retention relative to biochar properties. We did not observe a clear relationship between the production method (and retention time) and biochar properties. We observed a slight positive relationship between production temperature and Cd retention, but in general, feedstock type seems to play a much more important role in determining Cd retention.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0290",
+          "section": "Conclusions",
+          "text": "Two types of isotherms were observed for biochar-Cd retention (L and H-type curves), while the retention dynamics occurred at three levels, and with or without plateaus. Both Langmuir and Freundlich models were able to represent the adsorption phenomenon, but Freundlich fit the curves better, probably due to the heterogeneity of the biochar surface, and because some of the isotherms did not reach a plateau. We recommend repetition of these experiments for high retention biochars with a smaller quantity of biochar (0.12 g instead of 0.48 g, for a higher solution to soil ratio).",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0295",
+          "section": "Conclusions",
+          "text": "The biochar properties that played the most important roles in Cd retention were ash, S%, N% and C%. Our hypotheses: (i) that biochars with greater soft base functional group contents (S + N) will bind Cd more effectively than others biochars that have higher O-containing functional groups, and (ii) for biochars poor in S and N functional groups, C content will play a bigger role in Cd retention than surface area and CEC; were confirmed. Our results show that Cd retention occurs by a combination of factors. However, we recommend future studies with an increase of the number of samples and properties analyzed. We also recommend a development of an algorithm to try to understand the combination of these mechanism to be able to predict biochar's behavior. For that, we recommend the use of cutting-edge technology to elucidate Cd-sorption mechanisms.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0300",
+          "section": "Conclusions",
+          "text": "The aging experiments showed that even though the O content increased in all biochars, the increase in retention was not significant for the majority of the biochars and even reduced the retention in some. This result suggests that Cd use in soils will be a continuous process, as biochar will need to be reapplied to with time even though it is a highly recalcitrant material. Data from this study can be used to design biochars with maximized sites for binding with soft acids such as Cd, by providing guidance for manufacturers (e.g., to produce an N- and S- enriched biochar) or to identify a post-production modification that can be used to enhance these functional groups (e.g., chemical treatment). Additionally, considering that sludge solids generated in the European Union, China and the USA are at 10 Mt, 39 Mt and 7.2 Mt, respectively (Kumar et al., 2021), we also hope to stimulate the usage of sewage sludge biochar as a waste management solution.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0305",
+          "section": "Author contribution statement",
+          "text": "Bárbara Samartini Queiroz Alves: Conceived and designed the experiments; Performed the experiments; Analyzed and interpreted the data; Contributed reagents, materials, analysis tools or data; Wrote the paper.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0310",
+          "section": "Author contribution statement",
+          "text": "Luiz Arnaldo Fernandes: Conceived and designed the experiments; Performed the experiments; Analyzed and interpreted the data.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0315",
+          "section": "Author contribution statement",
+          "text": "Randy Southard: Contributed reagents, materials, analysis tools or data; Wrote the paper.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0320",
+          "section": "Funding statement",
+          "text": "This work was supported by Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES agency and the Brazilian federal government with the Science Without Borders Scholarship. Additional funds were provided by a Henry A. Jastro Research Award, an SBG Student Fellowship award, and the biochar company, Cool Planet.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0325",
+          "section": "Data availability statement",
+          "text": "Data included in article/supplementary material/referenced in article.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0330",
+          "section": "Declaration of interests statement",
+          "text": "The authors declare no conflict of interest.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0335",
+          "section": "Additional information",
+          "text": "No additional information is available for this paper.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0345",
+          "section": "Acknowledgements",
+          "text": "We acknowledge Dr. Bryan Jenkins and his team from the UCD Biomass Lab for allowing us to perfect the production of the sewage sludge biochars. We also thank Timothy A. Doane and Danielle Gelardi for lab assistance.",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p0350",
+          "section": "Supplementary data",
+          "text": "The following is the supplementary data related to this article:",
+          "ids_synthetic": false
+        },
+        {
+          "paragraph_id": "p-0067",
+          "section": "Data Availability Statement",
+          "text": "Data included in article/supplementary material/referenced in article.",
+          "ids_synthetic": true
+        }
+      ]
+    },
+    {
+      "source_id": "src-2026-fmicb",
+      "doi": "10.3389/fmicb.2026.1794830",
+      "title": "The impact of microbial colonization on cadmium adsorption by rice husk biochar: microorganism-dependent outcomes in bioretention systems",
+      "paragraph_count": 42,
+      "ids_synthetic": true,
+      "paragraphs": [
+        {
+          "paragraph_id": "p-0001",
+          "section": "Introduction",
+          "text": "Cadmium (Cd) is a non-essential and highly toxic heavy metal that occurs in aquatic ecosystems in multiple forms, including dissolved, sediment-bound, adsorbed, and bioaccumulated fractions (Mahmood et al., 2019). Its presence in aquatic environments can adversely affect water quality and disrupt ecological balance (Kubier et al., 2019; Singh and Agrawal, 2010). Although Cd is naturally released from parent rocks through processes such as volcanic eruptions, wildfires, and marine aerosol emissions (Liu et al., 2015), anthropogenic activities have substantially enhanced its mobilization and accumulation in water bodies (Huaraca-Fernandez et al., 2020). Major anthropogenic sources of Cd contamination include mining operations, metal refining activities, industrial effluents, vehicular emissions, and atmospheric deposition (Fuge, 2013; Kubier et al., 2019).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0002",
+          "section": "Introduction",
+          "text": "This contamination represents a significant risk to agricultural systems, as Cd can be transferred from contaminated water to soils and subsequently bioaccumulate in crops, adversely affecting plant growth, yield, and product quality (Singh and Agrawal, 2010). Common symptoms of Cd toxicity in plants include chlorosis, wilting, growth inhibition, and cellular damage or death (Gill et al., 2013). Moreover, the accumulation of Cd in edible plant tissues represents a serious concern for human health due to its potential carcinogenic effects (Khan et al., 2017; Waalkes, 2000). To mitigate these risks, environmental regulations have been established. In Peru, the Environmental Quality Standard (ECA) for water used in vegetable irrigation (Category 3. D1) sets a maximum permissible Cd concentration of 0.01 mg·L−1 (DS 004-2017-MINAM, 2017), consistent with international guidelines issued by the FAO, WHO, and EPA (Kadeli, 2012; Orosun et al., 2023). However, meeting this regulatory threshold often requires implementing sustainable, effective technological remediation strategies.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0003",
+          "section": "Introduction",
+          "text": "Among available remediation strategies, bioretention or biofiltration has emerged as an efficient, cost-effective, and sustainable approach for the removal of contaminants from water (Chaoua et al., 2019). This process relies on the activity of microorganisms immobilized on a filter medium, which retain or transform pollutants, thereby producing a higher-quality effluent with potential for reuse (De Long and Losordo, 2012; Jahanban-Esfahlan et al., 2020). The efficiency of biofiltration systems is strongly influenced by the stability of the microbial biofilm and the supporting substrate (Chaudhary et al., 2003), as well as by environmental factors such as nutrient input, pH, and oxygen availability (Irga et al., 2017; Wang et al., 2023). A wide range of microorganisms, including fungi, microalgae, and bacteria, are commonly employed due to their high capacity for heavy metal removal (Chang et al., 1997; Jiang et al., 2023). Fungi such as Trichoderma and Aspergillus can detoxify metals through mechanisms including biosorption, intracellular precipitation, and complexation (Dinakarkumar et al., 2024). Microalgae, owing to cell walls enriched with negatively charged functional groups, are capable of adsorbing up to 90% of dissolved metals (Irga et al., 2017). Similarly, bacteria remove metals through surface-associated functional groups, such as –CH, –SO, C=O, N–H, C–N, phosphate, and sulphate groups, that facilitate metal binding and immobilization (Fathollahi et al., 2021; Xu et al., 2020).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0004",
+          "section": "Introduction",
+          "text": "Regarding biofilter substrates, biochar, a carbonaceous material produced through the pyrolysis of organic waste, has attracted considerable attention due to its high adsorption capacity, which is attributed to its porous structure, large specific surface area, and abundance of surface functional groups (Chaoua et al., 2019; Kadeli, 2012). The effectiveness of biochar is governed by multiple interaction mechanisms, including van der Waals forces, hydrogen bonding, electrostatic and hydrophobic interactions, and ion exchange processes, whose relative effectiveness depends on the charge and polarity of the target contaminants (He and Davis, 2011; Janu et al., 2021; Tan et al., 2016). Beyond its well-documented performance in bioretention systems (Premarathna et al., 2023), biochar also serves as an effective support for microbial immobilization, enabling the synergistic integration of physicochemical adsorption and biological processes for enhanced pollutant removal (Li et al., 2022). Nevertheless, a deeper understanding of microorganism–biochar interactions and the environmental and operational conditions governing their stability and performance remains necessary (Wang et al., 2024).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0005",
+          "section": "Introduction",
+          "text": "However, in complex treatment systems such as biofilters, the presence of coexisting ions in solution (e.g., K+, Na+, Ca2+, and H+) can lead to competition for available adsorption sites, thereby substantially reducing the affinity of biochar for specific heavy metals such as Cd2+ (Bolan et al., 2014; Wang et al., 2015). This ionic competition may be further intensified in bioaugmented systems, where nutrients supplied to stimulate microbial growth or metabolites released during microbial activity introduce additional competing ions into the system. Consequently, the immobilization of microorganisms on biochar not only modifies the surface characteristics of the support material but also alters the surrounding ionic environment, potentially interfering with the physicochemical adsorption mechanisms responsible for metal removal.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0006",
+          "section": "Introduction",
+          "text": "Therefore, this study aimed to evaluate the extent to which microbial colonization influences the physical adsorption capacity of cadmium by rice husk–derived biochar within bioretention systems. The central hypothesis was that the microorganism-dependent immobilization of Trichoderma harzianum, Chlorella sp., and Pseudomonas sp. on biochar could either compromise or enhance its abiotic adsorption capacity for Cd. These effects would occur through active site occupation, reduced porosity, and ionic competition, or alternatively through complementary biosorption mechanisms and pH stabilization, thereby reflecting the contrasting roles of different microbial groups. Ultimately, this research seeks to provide empirical evidence on the balance between these competing mechanisms, thereby contributing to the design of optimized and sustainable bioretention systems for the treatment of heavy metal–contaminated water.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0007",
+          "section": "Experimental design",
+          "text": "A two-factor factorial experimental design was employed, comprising (i) bioretention system (M0: biochar; M1: biochar + Chlorella sp.; M2: biochar + Pseudomonas sp.; and M3: biochar + Trichoderma harzianum), and (ii) initial cadmium concentration (C1: 3 mg·L−1; C2: 6 mg·L−1; and C3: 15 mg·L−1). Each treatment was conducted in triplicate, resulting in a total of 36 experimental units. The experimental units consisted of cylindrical vertical-flow biofilter modules constructed from transparent acrylic, with an internal diameter of 10 cm and a height of 40 cm. All modules were installed outdoors and shaded using Raschel mesh at the La Molina Experimental Centre of the National Institute of Agrarian Innovation (CELM–INIA).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0008",
+          "section": "Physicochemical characteristics of the biochar",
+          "text": "Biochar was produced from the pyrolysis of rice husks at 600–700 °C for 50 min using a Top Lit Up Draft oven (Bhadha et al., 2014). A homogeneous mixture was obtained, from which a sample was extracted for characterization at the INIA Soil, Water and Foliar Analysis Laboratory (LABSAF-INIA). The pH and electrical conductivity (EC) were analyzed according to Singh et al. (2017), organic carbon and C/N ratio according to ISO 10694 (1995), total nitrogen according to ISO 13878:1998 (1998), and total metals according to EPA 200.8 (U.S. EPA., 1994).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0009",
+          "section": "Microbial immobilization and preparation of the biofilter medium",
+          "text": "A homogeneous mixture of rice husk biochar (RHB) was used as the support material for the immobilization of three microorganisms of agricultural relevance: Trichoderma harzianum, Pseudomonas sp., and Chlorella sp. While a specific preliminary resistance assay was not conducted as part of this study, the selection of the microbial strains was strictly based on the demonstrated capacity of these taxa to survive and remain functionally active in Cd-contaminated environments (Cayotopa-Torres et al., 2021; Duque-Granda et al., 2019; Elbagory et al., 2021; Xu et al., 2020; Yaghoubian et al., 2019). The microorganisms were produced at the Santa Ana Agrarian Experimental Station of the National Institute of Agrarian Innovation (INIA) following standard cultivation and preservation protocols, with the Trichoderma and Pseudomonas strains previously characterized by Solórzano-Acosta and Quispe (2024). Microbial inoculants were prepared in nutrient broth and incubated at 28 °C for 48 h to achieve a concentration of 1 × 109 CFU·mL−1. Liquid T. harzianum inoculum was applied to biochar at a 1:40 (v/v) ratio with the addition of autoclaved molasses and water (1:2, v/v) and incubated for 20 days, while Pseudomonas sp. was inoculated onto 20 L of biochar using autoclaved molasses (1:40, v/v) and similarly incubated for 20 days prior to system assembly. The Chlorella sp. strain, provided by Biorrefinerías del Perú S. A. C., was scaled up at CELM–INIA to 20 L at a density of 2.78 × 106 cells·mL−1 under a 12:12 h light–dark photoperiod with pneumatic agitation using a Nitrofert Fos nutrient solution (4 g·L−1). The microalgae solution was applied to biochar at a 1:1 (v/v) ratio and maintained outdoors and shaded under Raschel mesh for 30 days with twice-daily manual agitation (8 a.m. and 5 p.m.) and periodic replenishment of the microalgal culture (2 L every 3 days). Changes in pH and EC of the inoculated biochar were monitored as indirect indicators of successful microbial immobilization.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0010",
+          "section": "Characterization of the biofilter medium",
+          "text": "The rice husks (RH) used for biochar production, the resulting RHB, and the different biofilter media (i.e., RHB + T. harzianum, RHB + Pseudomonas sp., and RHB + Chlorella sp.) were analyzed to determine the functional groups present, specific surface area, and cation exchange capacity. These analyses were conducted at the CIQTOBIA Laboratory (Centre for Research in Chemistry, Toxicology and Environmental Biotechnology) of the Universidad Nacional Agraria La Molina, the TecMARA Group Laboratory at the Universidad Nacional de Ingeniería, and the LASPAF Laboratory (Laboratory for the Analysis of Soils, Plants, Water and Fertilizers) of the Universidad Nacional Agraria La Molina.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0011",
+          "section": "Characterization of the biofilter medium",
+          "text": "Functional groups were identified by Fourier Transform Infrared Spectroscopy with Attenuated Total Reflectance (FTIR-ATR) using previously ground and sieved samples (15 μm; ≈1,000 mesh) (Smith, 2011). Spectra were recorded in triplicate with 250 scans per sample to optimize the signal-to-noise ratio (Colthup et al., 2012), in accordance with ISO/IEC 17025:2017 (2017) and standardized analytical protocols (Stuart, 2004). Specific surface area was determined using the Brunauer–Emmett–Teller (BET) method (Brunauer et al., 1938) with a Gemini VII 2390 t analyzer (Micromeritics Instrument Corporation, USA), following prior degassing of 0.0546 g of sample at 150 °C for 4 h, in compliance with ISO 9277:2022 (ISO 9277:2022, 2022). Finally, cation exchange capacity (CEC) was determined using the formaldehyde method on 5 g oven-dried samples, which were saturated with NH₄OAc (1 N) at pH 7.0, washed with ethyl alcohol, and subsequently titrated with formaldehyde (Chapman and Pratt, 1973; Guerrero Lázaro, 2019).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0012",
+          "section": "Preparation of cadmium solutions",
+          "text": "The water used for the preparation of cadmium-enriched solutions was collected from the Rímac River (Lima, Peru) in July 2024 (11°56′39″S, 76°42′06″W), and total metal concentrations were determined in accordance with EPA Method 200.8 (U.S. EPA., 1994; Supplementary Table S1). This approach provided a natural competitive scenario for Cd removal within a complex aqueous matrix, where major cations (Ca: 69.25 mg L−1, Mg: 6.94 mg L−1, Na: 17.10 mg L−1) could compete for adsorption sites, while other trace metals remained at low interference levels. To simulate critical contamination scenarios, assess the resilience of the bioretention media, and enable the detection of statistically significant differences in removal efficiency over short experimental periods (24 h) (Fan et al., 2024), initial Cd concentrations of 3 mg·L−1 (C1), 6 mg·L−1 (C2), and 15 mg·L−1 (C3) were selected. A 24-h assessment period was selected to ensure comparable measurements, consistent with earlier studies that reported quasi-stabilized behavior for various strains (Bazrafshan et al., 2016; Cheng et al., 2017; Kelany et al., 2023; Rocco et al., 2024). The solutions were prepared by dilution of a certified cadmium standard solution preserved in an acidic medium (1,000 ± 10 μg·mL−1; Inorganic Ventures; catalogue no. AACD1; Lot Number: S2-CD705778). The prepared solutions were stored in separate containers until use (Table 1).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0013",
+          "section": "Set-up of the experimental units",
+          "text": "Within each cylindrical module, a layered biofilter configuration was implemented by assembling four layers with different compositions and heights, as proposed by Chand et al. (2021), depicted in Figure 1. The three lower layers consisted of granular material previously washed with potable water and sieved into three particle size ranges (11–16 mm, 6–10 mm, and 3–5 mm), which were manually placed in ascending order. The upper layer consisted of a homogeneous mixture of washed and sieved fine sand (particle diameter < 0.20 mm) and inoculated biochar at a 1:1 (v/v) ratio, as specified for each treatment. Containers holding the cadmium solutions were positioned 1 m above the top of the modules to generate a positive slope and were connected to the system through a network of polyethylene tubing and control valves, allowing solution distribution according to the experimental design. Each module operated with an independent recirculation system driven by a mini-pump (maximum total dynamic height: 0.6 m; maximum flow rate: 200 L·h−1). Following module assembly, recirculation flow rates were measured (0.13 L·h−1), and the hydraulic residence time (HRT) was estimated using NaCl as a conservative tracer, following established tracer methodology (Levenspiel, 1999; Wang et al., 2014). The total treated solution volume per experimental unit was 2.7 L.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0014",
+          "section": "Set-up of the experimental units",
+          "text": "To isolate the effects of inoculation on the biochar-based bioretention medium, no additional vegetation was included in the mesocosms. Consequently, a modified biosand filter configuration was employed, following the design described by Eniola and Sizirici (2023).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0015",
+          "section": "Biofilter operating parameters",
+          "text": "Water samples were collected during module filling and from the effluent 24 h after system operation. Inlet samples were obtained at three time points (start, middle, and end of the filling process). Outlet samples were collected by slowly draining the modules using mini-pumps over approximately 30 min. In situ measurements of pH, electrical conductivity (EC), temperature (T), total dissolved solids (TDS), and dissolved oxygen (DO) were obtained using a multifunctional water-quality meter (Hanna Instruments, model HI98194). Collected water samples were sent to LABSAF-INIA for laboratory analysis to determine total metal concentrations according to EPA Method 200.8 (U.S. EPA., 1994), nitrogen concentration according to ISO 13878:1998, and phosphorus concentration according to EPA Method 200.8 (U.S. EPA., 1994). The Cd removal efficiency ( ) in percentage was calculated for each module as: Reff",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0016",
+          "section": "Biofilter operating parameters",
+          "text": "where 𝐶𝑖 and 𝐶𝑓 are the initial and residual concentrations of the evaluated metal in aqueous solution (mg L−1), respectively.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0017",
+          "section": "Statistical analysis",
+          "text": "Differences among treatments were evaluated using a two-way analysis of variance (ANOVA) (α = 0.05) applied to biofilter performance variables. Model assumptions were verified using the Shapiro–Wilk test for normality and Levene’s test for homoscedasticity, implemented with the stats package in R version 4.3.0 (Kartikeya, 2019). For variables showing significant differences, mean comparisons were conducted using the Honest Significant Difference (HSD) test (α = 0.05) via the HSD.test function in the agricolae package for R 4.3.0 (de Mendiburu, 2023). Variables that did not meet the assumptions of normality or homogeneity of variance were analyzed using Aligned Rank Transform ANOVA (ART-ANOVA) and the corresponding contrast tests (ART-C) (Elkin et al., 2021), performed with the ARTool package in R 4.3.0 (Kay et al., 2014).",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0018",
+          "section": "Characteristics of bioretention systems",
+          "text": "Analysis of the FTIR spectra indicated that treatment M1 exhibited the lowest transmittance across the characteristic absorption bands (Figure 2). In the region around 3,251 cm−1, associated with O–H and N–H functional groups, M1 showed a transmittance of 35.04%. This trend was also observed at 1633 cm−1 (C=O vibrations), 1,039 cm−1 (Si–O–Si and C–O–C bonds), and 667 cm−1 (Si–O vibrations), where M1 consistently displayed lower transmittance values than treatments M0, M2, and M3. Although differences among the biochar treatments (M0, M1, M2, and M3) were subtle, the transformation from the raw material (RH) to biochar (RHB; M1) was clearly evident.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0019",
+          "section": "Characteristics of bioretention systems",
+          "text": "Biochar production substantially increased the specific surface area, resulting in a balanced distribution between micropores (54% of the total surface area) and mesopores (46%), as shown in Table 2. Microbial inoculation reduced the specific surface area, with a more pronounced effect on microporosity. Consequently, mesopores accounted for approximately 61% of the total surface area in M1 and nearly the entire specific surface area in M2 and M3. The conversion of rice husks into biochar also reduced the cation exchange capacity (CEC) (Table 3), with the non-inoculated biochar (M0; 12.00 cmolc·kg−1) exhibiting the highest CEC among the inoculated biochar treatments.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0020",
+          "section": "Cadmium removal efficiency",
+          "text": "A significant interaction between the two evaluated factors was observed for cadmium (Cd) concentrations in the mesocosm effluents (Table 4). In contrast, Cd removal efficiency (%) was significantly affected only by the main effect of the bioretention system (M). Treatments M0 and M1 achieved mean removal efficiencies exceeding 90%, whereas M2 and M3 achieved approximately 80%. Effluent Cd concentrations from M2 and M3 were directly proportional to the initial Cd concentration (Figure 3). In contrast, M1 showed relatively constant effluent Cd levels, while M0 exhibited an increase in Cd concentration from C3 onward.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0021",
+          "section": "Physicochemical characteristics of the water",
+          "text": "After the immobilization period, the biochar–microorganism mixtures exhibited the following pH and EC values: M1, 8.71 and 1,809 μS·cm−1; M2, 6.97 and 3,650 μS·cm−1; and M3, 7.74 and 5,830 μS·cm−1. The hydraulic residence time (HRT) was estimated at 10.3 h. The initial solutions showed the following pH, EC, and dissolved oxygen (DO) values: C1, 6.57, 644.5 μS·cm−1, and 3.35 mg·L−1; C2, 6.07, 669 μS·cm−1, and 3.77 mg·L−1; and C3, 2.66, 1205.5 μS·cm−1, and 4.46 mg·L−1. Nitrogen, phosphorus, and potassium (N/P/K) concentrations were 0.021/0.36/4.14 mg·L−1 for C1, 0.01/0.35/4.46 mg·L−1 for C2, and 0.01/0.37/4.46 mg·L−1 for C3.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0022",
+          "section": "Physicochemical characteristics of the water",
+          "text": "The electrical conductivity (EC) of the effluent from M0 was proportional to the initial cadmium concentration (C), as shown in Table 5. The EC values observed for M1 were consistently lower than those of M2 and M3. Higher initial C levels were associated with lower effluent pH, with a marked tendency toward acidic conditions in effluents from M2 and M3. Across all treatments, M1 exhibited the highest dissolved oxygen (DO) concentrations, exceeding the inlet values. In contrast, M0 consistently showed the lowest DO levels, which remained below the inlet concentrations.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0023",
+          "section": "Nutrient consumption",
+          "text": "No significant differences in nitrogen (N) concentrations were observed among the effluents from treatments M1, M2, and M3 (Table 6). Phosphorus (P) concentrations were significantly affected only by the main effect of the bioretention system (M), with values for M1 markedly higher than those for M2 and M3 (M1 ≫ M2 ≈ M3). Regarding potassium (K), the lowest concentrations were associated with the main effects of C2 and M1, which differed significantly from the remaining treatment levels.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0024",
+          "section": "Nutrient consumption",
+          "text": "The highest Cd removal efficiencies were observed in effluents with higher pH, DO, and P concentrations, along with lower EC, TDS, and K levels. Notably, pH was negatively correlated with EC and K, and positively correlated with P. In addition, higher DO concentrations were positively associated with increased P levels.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0025",
+          "section": "Discussion",
+          "text": "Rice husk biochar (RHB) enabled efficient microbial colonization, thereby modifying its physicochemical properties for bioretention applications. Consistent with previous studies (Ippolito et al., 2020; Wang et al., 2018; Wei et al., 2019), our results indicate that the thermal conditions employed during RHB production promoted an increase in specific surface area, particularly microporosity, and the formation of aromatic carbonaceous structures (Liu et al., 2010; Wei et al., 2017). These characteristics are known to enhance the availability of potential adsorption sites for heavy metals (Ahmedna et al., 2004; Beesley et al., 2010; Ghorbani et al., 2019; Qiu et al., 2021; Suksabye et al., 2016; Weber and Quicker, 2018). However, BET analysis revealed a pronounced reduction in porosity for inoculated biochar (M1, M2, and M3) compared with the non-inoculated biochar (M0), indicating successful and extensive microbial colonization that occluded the biochar’s pore structure. This structural change implies that the internal active sites of the biochar, which would typically facilitate physical adsorption, ion exchange and surface complexation (Li et al., 2017), were masked by the microbial biofilm. Similarly, the decrease in specific surface area relative to M0, the lower FTIR transmittance observed in inoculated treatments, and the reduction in cation exchange capacity (CEC) collectively suggest the formation of a biomolecular layer coating on the biochar surface in treatments M1, M2, and M3. This biological interface would alter the surface properties of the biochar, shifting the predominant removal drivers from the mechanisms within the micropore network toward surface-mediated processes on pore occluded network in inoculated treatments. Consequently, the Cd removal observed in the inoculated systems would be attributed to a reactive interface based on the metabolic and biosorptive activity of the biofilm, and to the intrinsic capacity of surface complexation and ion exchange of the biochar, thus maintaining high removal efficiencies. Nevertheless, to quantify the individual contribution of each pathway (i.e., complex interplay of ion exchange, surface complexation with microbial functional groups, and microenvironment-induced precipitation), high-resolution spectroscopic techniques (e.g., X-ray Photoelectron Spectroscopy (XPS) or elemental tracking – CHN) would be required (F. Zhang et al., 2025). Therefore, our attribution of these effects relies on the observed correlation between the loss of physical porosity and the maintenance of removal efficiency, suggesting that biological biosorption compensates for the loss of available physical adsorption sites. Accordingly, the lower dissolved oxygen concentrations observed in M0 may be attributed to favorable conditions for the naturally occurring aerobic microorganisms in the aqueous medium. Recirculation-induced oxygenation of the medium likely enhanced their heterotrophic respiration, resulting in increased DO consumption (Long et al., 2024). In contrast, in systems inoculated with microorganisms, these communities occupied the available niches and became the primary consumers of DO.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0026",
+          "section": "Discussion",
+          "text": "The immobilization of Chlorella sp. microalgae on biochar resulted in the most stable and complementary system among the evaluated treatments. This superior performance can be attributed to the combined action of three complementary mechanisms. First, passive biosorption was mediated by carboxyl (–COOH) and phosphate (–PO₄) functional groups present in the microalgal cell wall (Monteiro et al., 2011; Muñoz et al., 2006). The presence of these groups is supported by the FTIR bands at 1633 cm−1, corresponding to C=O vibrations of carboxylates and amides, and at 1039 cm−1, associated with C–O–C and P–O bonds, which exhibited the lowest transmittance in treatment M1. Second, continuous photosynthetic activity contributed to system stability by releasing molecular oxygen (Kazbar et al., 2019), increasing DO concentrations to >4.5 mg·L−1, and by stabilizing the pH within a near-neutral range (7.7–7.9). These conditions favored the precipitation of Cd as carbonate and hydroxide species while preserving the functionality of biosorptive groups (Wang et al., 2022). Third, the moderate release of extracellular polymeric substances (EPS) provided additional binding sites for Cd2+ ions (Shen et al., 2017) without fully obstructing the biochar pore network, thereby preserving approximately 47% of the original microporosity. This partial preservation of pores likely exerted a buffering effect, reducing microalgal cell lysis under acidic conditions. In contrast to the bacterial and fungal systems, this combination of physicochemical and biological processes enabled M1 to maintain high Cd removal efficiency (99.22 ± 1.06% at 15 mg·L−1), even when the purely physical adsorption capacity of pristine biochar (M0) began to exhibit signs of saturation. The detected N, P, and K concentrations are attributed to residual inputs from the immobilization nutrient solution. Moreover, the near-neutral pH enhanced the solubility of phosphorus species (Cho et al., 2011), maintaining their bioavailability while limiting irreversible adsorption. The ability of M1 to neutralize the initial acidity of treatment C3 highlights a proactive buffering capacity driven by the resilience of the bio-composite offering a key advantage for treating real-world fluctuating effluents.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0027",
+          "section": "Discussion",
+          "text": "Inoculation with Pseudomonas (M2) and Trichoderma (M3) decreased the CEC of the biofilter system. Although these treatments maintained a higher density of negative surface charges than M1, they reduced the availability of exchangeable sites. The observed reduction in porosity, together with higher CEC values relative to M1, suggests that a substantial proportion of the negative charges originated from the inoculated and proliferated biomass rather than from accessible biochar surfaces. The presence of Pseudomonas (M2) induced pronounced acidification of the medium (pH ≈ 5.7), likely due to the production and release of organic acids such as gluconic acid or 2-ketogluconate. This response is a well-documented mechanism employed by Pseudomonas spp. under metal stress to solubilise and chelate metal ions (Ayangbenro and Babalola, 2017). However, the resulting decrease in pH likely led to protonation of biochar adsorption sites (e.g., –COO− to –COOH), thereby reducing their affinity for Cd2+; indeed, protonation of carboxylic and phenolic groups under acidic conditions is known to diminish metal binding capacity on biochar surfaces (Huang et al., 2024). Furthermore, the use of molasses as a carbon substrate introduced a substantial load of residual K+ ions (Mordenti et al., 2021), which may have competed with Cd2+ for available cation exchange sites, although direct evidence of such competition requires further experimental confirmation. This competitive effect is supported by the strong inverse correlation observed between effluent K+ concentrations and Cd removal efficiency (Figure 4). At the cellular level, Pseudomonas cell walls, rich in lipopolysaccharides containing phosphate and carboxyl functional groups, can initially adsorb Cd2+ ions (Oh et al., 2009). However, bacterial cell wall sulfhydryl sites exhibit high affinity for Cd but comprise only 5–10% of total binding sites and saturate rapidly under high metal loading (Fein et al., 2019). Nevertheless, the adsorption capacity of this biological system appears to have been rapidly saturated, thereby limiting its performance at higher Cd concentrations.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0028",
+          "section": "Discussion",
+          "text": "In turn, the extensive hyphal colonization of Trichoderma harzianum on biochar (M3) promoted rapid initial surface adsorption, taking advantage of the high density of functional groups (amino, carboxyl, and phosphate) present in its chitin- and glucan-rich cell wall. However, the observed proportional relationship between Cd removal and initial concentration suggests that this mechanism was rapidly saturated. This limitation may be attributed to the fact that intracellular uptake (bioaccumulation) relies on membrane transport systems, such as ZNT or ZIP proteins, which have limited transport capacities and whose expression or activity may have been constrained under the experimental conditions (Cacciola et al., 2015). Subsequent Cd2+ chelation by polyphosphates within vacuoles and intracellular compartmentalization are metabolically demanding and comparatively slow processes, which likely explains the lower removal efficiency observed within the short experimental duration (24 h). Moreover, although the filamentous morphology of T. harzianum provides a large contact surface, it may also form a physical barrier that limits access to the biochar’s internal pore structure, as evidenced by the pronounced reduction in specific surface area. Notably, while T. harzianum can produce metal-chelating metabolites like harzianic acid and adsorb Cd in their cell walls (Tommaso et al., 2021), these mechanisms are also subject to saturation and may not enhance overall Cd removal beyond biochar’s physical adsorption.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0029",
+          "section": "Discussion",
+          "text": "While our study focused primarily on Cd removal efficiency and surface adsorption mechanisms, complementary biotransformation pathways and EPS-mediated processes may have also contributed to the observed outcomes, particularly in M1 and M2. Among the genera identified in our sequencing data, Pseudomonas (specifically P. stutzeri and P. aeruginosa) is widely recognized for producing alginate and other extracellular polymeric substances (EPS) containing carboxyl and phosphate groups that effectively chelate Cd2+ (Balíková et al., 2022). Furthermore, certain Pseudomonas strains possess enzymatic reduction systems (e.g., sulfate reductases) that can precipitate Cd as cadmium sulfide (CdS), representing an active biotransformation pathway beyond passive biosorption. For Trichoderma harzianum (M3), the production of harzianic acid and other metal-chelating metabolites has been documented (Tommaso et al., 2021), although its effectiveness under our experimental conditions appeared limited.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0030",
+          "section": "Discussion",
+          "text": "In the Chlorella sp. system (M1), we propose that Cd-EPS complex formation, followed by subsequent precipitation as carbonate (favored by the near-neutral to alkaline pH generated by photosynthetic activity, 7.7–7.9), represents an active detoxification pathway (Lourembam et al., 2024). This mechanism likely operated alongside passive biosorption, contributing to the enhanced stability and high removal efficiency observed in M1 at elevated Cd concentrations. Conversely, in M2 (Pseudomonas sp.), the pronounced acidification of the medium (pH ≈ 5.7) suggests the production of organic acids such as glucuronic acid, which can solubilize Cd (Qian et al., 2022). However, this may have a paradoxical effect by mobilizing Cd2+ rather than immobilizing it, potentially explaining the reduced removal efficiency observed in M2 compared to M0 and M1. These observations highlight that microbial colonization can lead to either immobilization or mobilization of Cd depending on the specific metabolic traits of the inoculated microorganism. Future studies integrating metabolomic, proteomic, or transcriptomic analyses would be necessary to fully disentangle the relative contributions of surface adsorption versus active biotransformation pathways in microorganism-biochar composites.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0031",
+          "section": "Discussion",
+          "text": "Several limitations were identified that constrained a comprehensive understanding of the effects of microbial inoculation on the bioremediation capacity of biochar in Cd-contaminated aqueous environments. The absence of evaluations at multiple time points limited the assessment of temporal changes in the adsorption and removal capacities of the biofilter media. Future studies incorporating extended and multiple sampling intervals would enable the determination of saturation dynamics and breakthrough times for each treatment. That assessment would allow life-time estimations, especially for field-scaling processes. Even though the use of natural river water enriched would represent a first step into the field-scaling related to the natural multielement competition, complementary studies must be performed to evaluate biochar regeneration options. Chemical regeneration experiences have been reported for heavy metals treatment showing progressive reduction in biochar’s adsorption capacity but within functional levels for practical applications (Alsawy et al., 2022). Complementary, the biochar reinoculation will be necessary to replace microbial communities and preserve the equilibrium between biofilm development and adsorption capacity of the system (Detman-Ignatowska et al., 2026). In that sense, recent studies reported the combined use of biochar within constructed wetlands as an alternative to enhance the treatment of heavy-metal contaminated water. Although better heavy metal remediation rates and enhancement in microbial dynamics have been reported (Ding et al., 2025; Feng et al., 2022, 2024; Zhang et al., 2024); clogging risk and proliferation of undesirable microbial communities are potential tradeoffs (Yu et al., 2023). Thus, the pre-inoculation of beneficial microbiota onto the biochar would prevent part of these potential tradeoffs but must be accompanied by adequate management protocols in which future studies should focus.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0032",
+          "section": "Discussion",
+          "text": "On the other hand, the absence of microorganism-only treatments limited the assessment of true synergistic interaction versus the individual contribution of biochar and microorganisms. The observed performance could alternatively be explained by the additive effect of physical adsorption by biochar and biosorption by Chlorella sp. Thus, future studies incorporating individual components as controls are required to elucidate each microorganism’s specific contributions and their metal detoxification mechanisms. Additional microscopic evidence (e.g., SEM) and high-resolution spectroscopic techniques (e.g., XPS, CHN) would provide a more comprehensive validation and enhance the differentiation of metal detoxification mechanisms of each treatment. Furthermore, evaluations using water collected from contaminated environments are required. The presence of complex mixtures of highly loaded heavy metals would allow investigation of synergistic and antagonistic interactions among co-occurring contaminants, thereby improving the environmental relevance of the findings. From a microbiological perspective, the viable microbial biomass immobilized on biochar was not quantified before or after Cd exposure. Such measurements would have enabled correlations between cell viability and removal efficiency. Moreover, specific microbial exudates produced under metal stress, such as organic acids, siderophores, and EPS, were not characterized, despite their critical role in metal detoxification mechanisms. Future research should therefore integrate microbiological and analytical techniques, including colony-forming unit (CFU) quantification, scanning electron microscopy (SEM) to visualize spatial colonization, and exometabolomic analyses using liquid chromatography–mass spectrometry (LC–MS), to comprehensively elucidate interactions at the biochar–microorganism–contaminant interface. In addition, while the lack of pH standardization reflects operational reality, we acknowledge that it introduces complex interactions regarding Cd speciation and surface charge. Future mechanistic studies should incorporate high-resolution monitoring of H+ flux and Cd2+ activity to further decouple the synergistic effects of pH and metal concentration.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0033",
+          "section": "Discussion",
+          "text": "Taken together, our findings demonstrate that microbial colonization does not uniformly compromise the Cd adsorption capacity of rice husk biochar. Instead, the outcome is strongly microorganism dependent. The immobilization of microorganisms on biochar constitutes a trade-off, in which part of the intrinsic physical adsorption capacity of biochar may be reduced in exchange for the incorporation of biologically mediated remediation processes through microorganisms. The overall effectiveness of the resulting composite material is therefore governed by the balance between these abiotic and biotic mechanisms. For water remediation scenarios involving Cd concentrations below 6 mg·L−1, biofiltration using pristine rice husk biochar (M0) proved to be the most effective approach. In contrast, at higher Cd concentrations, inoculation with Chlorella sp. microalgae (M1) enabled a more favorable complementarity between biochar adsorption and biological removal processes, surpassing pristine biochar in stability and effectiveness under high Cd loading. From an applied perspective, system scale-up using readily available fertilizers as nutrient sources represents a technically feasible and economically sustainable option without compromising the heavy metal adsorption capacity of the biochar. On the other hand, the use of bacterial (M2) and fungal (M3) inoculants would require the incorporation of complementary post-colonization treatments (e.g., washing, pH adjustment) to mitigate potential ionic competition and restore the physicochemical adsorption capacity of the biochar (Ding et al., 2021; Bahuguna et al., 2025). In this context, the use of molasses as a low-cost promoter of microbial growth and biofilm formation on biochar offers a promising strategy for scaling up such systems, consistent with circular economy principles and the revalorization of agro-industrial by-products. Furthermore, our results demonstrate the biofilters potential as robust pre-treatment units capable of significantly reducing the primary chemical load before subsequent polishing stages.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0034",
+          "section": "Funding Statement",
+          "text": "The author(s) declared that financial support was received for this work and/or its publication. The research was funded by the Instituto Nacional de Innovación Agraria, within the framework of the project: “Mejoramiento de los servicios de investigación y transferencia tecnológica en el manejo y recuperación de suelos agrícolas degradados y aguas para riego en la pequeña y mediana agricultura en los departamentos de Lima, Áncash, San Martín, Cajamarca, Lambayeque, Junín, Ayacucho, Arequipa, Puno y Ucayali” CUI 2487112.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0035",
+          "section": "Data availability statement",
+          "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0036",
+          "section": "Author contributions",
+          "text": "CC-Z: Writing – original draft, Investigation, Formal analysis. MKA-J: Investigation, Writing – original draft. RF-M: Methodology, Investigation, Conceptualization, Writing – review & editing, Formal analysis, Writing – original draft. EC-R: Writing – original draft. SG: Supervision, Writing – review & editing. RS-A: Writing – review & editing, Methodology, Conceptualization, Supervision.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0037",
+          "section": "Conflict of interest",
+          "text": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0038",
+          "section": "Generative AI statement",
+          "text": "The author(s) declared that Generative AI was not used in the creation of this manuscript.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0039",
+          "section": "Generative AI statement",
+          "text": "Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0040",
+          "section": "Publisher’s note",
+          "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0041",
+          "section": "Supplementary material",
+          "text": "The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fmicb.2026.1794830/full#supplementary-material",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0042",
+          "section": "Data Availability Statement",
+          "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author.",
+          "ids_synthetic": true
+        }
+      ]
+    }
+  ],
+  "note": "Body paragraphs only; front matter (title/authors/abstract) is in corpus-manifest.json."
+}

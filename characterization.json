@@ -1,0 +1,174 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "corpus paragraphs carried into the graph input",
+      "metric": "exact_match",
+      "actual_value": 109,
+      "reference_value": 109,
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "67 paragraphs from the Heliyon paper + 42 from the Frontiers paper; every paragraph is addressable by its JATS id (or a synthetic id flagged ids_synthetic)."
+    },
+    {
+      "target": "edges resolving to a verbatim quote",
+      "metric": "exact_match",
+      "actual_value": 56,
+      "reference_value": 56,
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "54 edges carry a body quote; 2 authored_by edges locate to corpus-manifest.json and are marked locator_kind=manifest instead of inventing a sentence."
+    },
+    {
+      "target": "pH of SSB 450 as recorded from p0120",
+      "metric": "exact_match",
+      "actual_value": 6.47,
+      "reference_value": 6.47,
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "Quote: 'The biochars were mostly alkaline, except SWB 650 and SSB 450, which had pH of 6.88 and 6.47, respectively (Table 2).' The value is stored with the qualifier 'SSB 450' and the unit 'pH'."
+    },
+    {
+      "target": "Cd removal efficiency lower bound (M0-M1)",
+      "metric": "exact_match",
+      "actual_value": {
+        "comparator": ">",
+        "value": 90.0,
+        "unit": "%"
+      },
+      "reference_value": "exceeding 90%",
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "Recorded as a bound (literal.comparator='>', quantity='lower_bound_efficiency'), not as a point estimate of 90%."
+    },
+    {
+      "target": "audit outcome",
+      "metric": "exact_match",
+      "actual_value": {
+        "checks": 25,
+        "errors": 0,
+        "warnings": 0
+      },
+      "reference_value": {
+        "checks": 25,
+        "errors": 0,
+        "warnings": 0
+      },
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "25 checks = 18 error-level + 7 warning-level."
+    },
+    {
+      "target": "queries answered with evidence",
+      "metric": "exact_match",
+      "actual_value": 6,
+      "reference_value": 6,
+      "score": 1.0,
+      "tolerance": 0,
+      "evidence_artifact": "ex-result",
+      "explanation": "All six templates execute against the graph and return a subgraph plus evidence; each also records at least one undetermined item."
+    }
+  ],
+  "envelope": [
+    {
+      "param": "papers per case",
+      "min": 1,
+      "max": 10,
+      "unit": "papers",
+      "tested": true
+    },
+    {
+      "param": "paragraphs per case",
+      "min": 5,
+      "max": 109,
+      "unit": "paragraphs",
+      "tested": true
+    },
+    {
+      "param": "corpus characters",
+      "min": 1800,
+      "max": 85486,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "edge quote length",
+      "min": 40,
+      "max": 420,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "node quote length",
+      "min": 40,
+      "max": 900,
+      "unit": "characters",
+      "tested": true
+    },
+    {
+      "param": "runtime",
+      "min": 1,
+      "max": 3,
+      "unit": "seconds",
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "no patches.json (unattended run)",
+      "symptom": "auto mode builds 31 nodes / 44 edges instead of 51 / 56: comparisons, contradictions and anything the lexicon cannot type are refused",
+      "evidence_artifact": "ex-result",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "corpus supplied without corpus-manifest.json",
+      "symptom": "no DOI/title/author metadata; authored_by edges fall back to the byline sentence or are omitted, and intake raises one warning per missing field",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "paragraphs whose inline formulas were linearised",
+      "symptom": "numeric candidates from those paragraphs are skipped (FORMULA_LINEARISED_NUMERIC); the paragraph is still usable for non-numeric relations",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "condition": "two papers report the same metric under different conditions",
+      "symptom": "q2 returns comparable_across_papers=false with a reason instead of a ranking; the values stay on separate instance nodes",
+      "evidence_artifact": "ex-result"
+    },
+    {
+      "condition": "a paper is a scan without a text layer",
+      "symptom": "intake exits 3 with status=unusable and writes no graph, rather than emitting an empty result",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "review_mode",
+      "range": "auto..reviewed",
+      "outcome_metric": "edges",
+      "outcome_range": "44..56"
+    },
+    {
+      "param": "review_mode",
+      "range": "auto..reviewed",
+      "outcome_metric": "nodes",
+      "outcome_range": "31..51"
+    },
+    {
+      "param": "corpus_paragraphs",
+      "range": "5..109",
+      "outcome_metric": "nodes",
+      "outcome_range": "9..51"
+    },
+    {
+      "param": "max_quote_chars",
+      "range": "300..420",
+      "outcome_metric": "EVIDENCE_UNBOUND count",
+      "outcome_range": "0 at both ends on the demo corpus"
+    }
+  ]
+}

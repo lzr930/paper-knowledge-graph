@@ -1,0 +1,81 @@
+{
+  "case_id": "mini-kg-01",
+  "documents": [
+    {
+      "source_id": "src-mini-a",
+      "doi": "10.0000/mini.a",
+      "title": "Cadmium retention by sewage sludge biochar in batch isotherms",
+      "paragraph_count": 5,
+      "paragraphs": [
+        {
+          "paragraph_id": "p-0001",
+          "section": "Introduction",
+          "text": "Cadmium (Cd) is a toxic heavy metal that accumulates in soils and crops.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0002",
+          "section": "Methods",
+          "text": "Sewage sludge biochar was produced by slow pyrolysis at 600 °C and characterized before the sorption experiments.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0003",
+          "section": "Methods",
+          "text": "Batch adsorption experiments were carried out with 0.5 g of biochar in 25 mL of Cd solution at pH 6.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0004",
+          "section": "Results",
+          "text": "The Langmuir isotherm was fitted to the retention data, and the maximum adsorption capacity was 18.4 mg g-1.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0005",
+          "section": "Results",
+          "text": "The cation exchange capacity of the biochar was 45.2 cmolc kg-1, and Cd retention reached 92% at the highest loading.",
+          "ids_synthetic": true
+        }
+      ]
+    },
+    {
+      "source_id": "src-mini-b",
+      "doi": "10.0000/mini.b",
+      "title": "Pseudomonas colonization reduces cadmium removal by rice husk biochar in columns",
+      "paragraph_count": 5,
+      "paragraphs": [
+        {
+          "paragraph_id": "p-0001",
+          "section": "Introduction",
+          "text": "Microbial colonization of biochar is common in biofilters used for water treatment.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0002",
+          "section": "Methods",
+          "text": "Rice husk biochar was pyrolysed at 650 °C and inoculated with Pseudomonas sp. for 20 days.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0003",
+          "section": "Methods",
+          "text": "Column experiments were run with an initial cadmium concentration of 5 mg L-1.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0004",
+          "section": "Results",
+          "text": "Cd removal efficiency was 78% in the inoculated columns and 94% in the unmodified biochar columns.",
+          "ids_synthetic": true
+        },
+        {
+          "paragraph_id": "p-0005",
+          "section": "Results",
+          "text": "The pH of the inoculated medium fell to 6.1, and microbial colonization reduced the available surface area.",
+          "ids_synthetic": true
+        }
+      ]
+    }
+  ]
+}

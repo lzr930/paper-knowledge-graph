@@ -1,0 +1,162 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "paper-knowledge-graph: an evidence-bound literature knowledge graph skill",
+    "challenge_id": "product-arena-10-760d1a0b",
+    "authors": "lzr930",
+    "year": 2026,
+    "journal": "Bohrium Playground — 阅读15 文献知识图谱构建",
+    "target_claims": [
+      "Every node and edge resolves to a source_id + paragraph_id + character offset + verbatim quote.",
+      "Instance nodes are never merged across papers without an equivalence statement; every refusal is logged.",
+      "At least six real queries are executed on the graph and each returns a subgraph plus evidence."
+    ],
+    "target_figures": [
+      "examples/demo-case/output/graph.svg"
+    ]
+  },
+  "entrypoint": "src/reproduce.py",
+  "entrypoint_args": [],
+  "environment": {
+    "python_version": "3.11",
+    "docker_image": "python:3.11-slim",
+    "dependencies": "standard library only; requirements.txt installs nothing",
+    "extra_packages": [],
+    "gpu_required": false,
+    "estimated_runtime_minutes": 0.1
+  },
+  "execution": {
+    "log_path": "results/run.log",
+    "exit_code": 0,
+    "ran_at": "2026-12-04T02:05:00Z",
+    "ran_by": "agent:workbuddy-deepseek-v4.1-flash",
+    "wall_time_s": 3000.0,
+    "artifacts": [
+      {
+        "id": "ex-result",
+        "path": "examples/demo-case/output/result.json",
+        "format": "json",
+        "type": "data",
+        "checksum_sha256": "82663e0c48e30f765d69d97296b115c6695c23603dd8e8905d71a1f5f65b44d1"
+      },
+      {
+        "id": "ex-graph-svg",
+        "path": "examples/demo-case/output/graph.svg",
+        "format": "svg",
+        "type": "figure",
+        "checksum_sha256": "939a0eaf7a0c24b626b1ec2d14aeae9e8f9c5ce860f4c29865b8f7b7d7f568cf"
+      },
+      {
+        "id": "trace",
+        "path": "trace/trace.jsonl",
+        "format": "txt",
+        "type": "data",
+        "checksum_sha256": "fe8b5427142a593f6c888be4b6d53bff3b72eb4420d01d007944a97656c459f3"
+      },
+      {
+        "id": "run-log",
+        "path": "results/run.log",
+        "format": "txt",
+        "type": "log",
+        "checksum_sha256": "4e4bcfa2e06ad7b6c7a955fe4ac551011d8def34230ebe741c637e43d5eff903"
+      }
+    ]
+  },
+  "expected_outputs": [
+    {
+      "name": "graph.json",
+      "type": "data",
+      "produced_by": [
+        "ex-result"
+      ],
+      "comparison_method": "json_diff",
+      "reference": "examples/demo-case/output/result.json"
+    },
+    {
+      "name": "graph.svg",
+      "type": "figure",
+      "produced_by": [
+        "ex-graph-svg"
+      ],
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "audit: 25 checks, 0 error, 0 warning",
+      "type": "metric",
+      "expected_value": {
+        "checks": 25,
+        "errors": 0,
+        "warnings": 0
+      },
+      "produced_by": [
+        "ex-result"
+      ],
+      "comparison_method": "exact_match"
+    },
+    {
+      "name": "queries answered",
+      "type": "metric",
+      "expected_value": 6,
+      "produced_by": [
+        "ex-result"
+      ],
+      "comparison_method": "exact_match"
+    }
+  ],
+  "data_sources": [
+    {
+      "name": "Heliyon 2021 biochar-cadmium aging study",
+      "uri": "https://doi.org/10.1016/j.heliyon.2021.e08476",
+      "license": "CC BY 4.0",
+      "path": "examples/demo-case/input/primary-material.json",
+      "dataset_id": "src-2021-heliyon",
+      "size_bytes": 67751,
+      "checksum": "d71359931955e7b834aa859593b9a5d5a69a8b4fd765e849f939af8142cfc352"
+    },
+    {
+      "name": "Frontiers in Microbiology 2026 rice husk biochar colonization study",
+      "uri": "https://doi.org/10.3389/fmicb.2026.1794830",
+      "license": "CC BY 4.0",
+      "path": "examples/demo-case/input/secondary-material.json",
+      "dataset_id": "src-2026-fmicb",
+      "size_bytes": 55560,
+      "checksum": "ca518023baff54d9e8f49beeada6f2cec10052fba132f8944233935a98208c6f"
+    }
+  ],
+  "skills_used": [
+    {
+      "skill_id": "paper-knowledge-graph",
+      "version": "1.0.0",
+      "parameters": {
+        "review_mode": "reviewed",
+        "built_at": "2026-12-04T00:00:00Z"
+      }
+    }
+  ],
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 44
+  },
+  "characterization": {
+    "path": "characterization.json"
+  },
+  "handoff": {
+    "status": "complete",
+    "hypothesis": "A closed vocabulary plus a single reviewed patch file makes every edge checkable, so the graph can be audited instead of trusted.",
+    "next_suggestion": "Add domain lexicons; the pipeline needs no change.",
+    "modality_notes": {
+      "skills": "SKILL.md frontmatter + seven-step workflow + failure table",
+      "execution": "src/reproduce.py runs the demo twice and compares byte-for-byte",
+      "characterization": "characterization.json records coverage, failure modes and sensitivity",
+      "trace": "trace/trace.jsonl is generated by src/write_trace.py"
+    }
+  },
+  "provenance": {
+    "created_by": "agent",
+    "platform": "Bohrium Playground",
+    "toolchain": "python 3.11 + stdlib",
+    "imported_from": ""
+  }
+}

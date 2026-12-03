@@ -1,0 +1,651 @@
+{
+  "source_id": "src-2026-fmicb",
+  "doi": "10.3389/fmicb.2026.1794830",
+  "title": "The impact of microbial colonization on cadmium adsorption by rice husk biochar: microorganism-dependent outcomes in bioretention systems",
+  "authors": [
+    "Curi-Zavala Carlos",
+    "Arroyo-Julca Michell K",
+    "Flores-Marquez Ricardo",
+    "Calero-Rios Emilee",
+    "García Sady",
+    "Solórzano-Acosta Richard"
+  ],
+  "year": 2026,
+  "journal": "Frontiers in Microbiology",
+  "license": "This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_file": "PMC13265493.xml",
+  "ids_synthetic": true,
+  "sections": [
+    {
+      "title": "Introduction",
+      "path": [
+        "Introduction"
+      ]
+    },
+    {
+      "title": "Materials and methods",
+      "path": [
+        "Materials and methods"
+      ]
+    },
+    {
+      "title": "Experimental design",
+      "path": [
+        "Materials and methods",
+        "Experimental design"
+      ]
+    },
+    {
+      "title": "Physicochemical characteristics of the biochar",
+      "path": [
+        "Materials and methods",
+        "Physicochemical characteristics of the biochar"
+      ]
+    },
+    {
+      "title": "Microbial immobilization and preparation of the biofilter medium",
+      "path": [
+        "Materials and methods",
+        "Microbial immobilization and preparation of the biofilter medium"
+      ]
+    },
+    {
+      "title": "Characterization of the biofilter medium",
+      "path": [
+        "Materials and methods",
+        "Characterization of the biofilter medium"
+      ]
+    },
+    {
+      "title": "Preparation of cadmium solutions",
+      "path": [
+        "Materials and methods",
+        "Preparation of cadmium solutions"
+      ]
+    },
+    {
+      "title": "Set-up of the experimental units",
+      "path": [
+        "Materials and methods",
+        "Set-up of the experimental units"
+      ]
+    },
+    {
+      "title": "Biofilter operating parameters",
+      "path": [
+        "Materials and methods",
+        "Biofilter operating parameters"
+      ]
+    },
+    {
+      "title": "Statistical analysis",
+      "path": [
+        "Materials and methods",
+        "Statistical analysis"
+      ]
+    },
+    {
+      "title": "Results",
+      "path": [
+        "Results"
+      ]
+    },
+    {
+      "title": "Characteristics of bioretention systems",
+      "path": [
+        "Results",
+        "Characteristics of bioretention systems"
+      ]
+    },
+    {
+      "title": "Cadmium removal efficiency",
+      "path": [
+        "Results",
+        "Cadmium removal efficiency"
+      ]
+    },
+    {
+      "title": "Physicochemical characteristics of the water",
+      "path": [
+        "Results",
+        "Physicochemical characteristics of the water"
+      ]
+    },
+    {
+      "title": "Nutrient consumption",
+      "path": [
+        "Results",
+        "Nutrient consumption"
+      ]
+    },
+    {
+      "title": "Discussion",
+      "path": [
+        "Discussion"
+      ]
+    },
+    {
+      "title": "Funding Statement",
+      "path": [
+        "Funding Statement"
+      ]
+    },
+    {
+      "title": "Footnotes",
+      "path": [
+        "Footnotes"
+      ]
+    },
+    {
+      "title": "Data availability statement",
+      "path": [
+        "Data availability statement"
+      ]
+    },
+    {
+      "title": "Author contributions",
+      "path": [
+        "Author contributions"
+      ]
+    },
+    {
+      "title": "Conflict of interest",
+      "path": [
+        "Conflict of interest"
+      ]
+    },
+    {
+      "title": "Generative AI statement",
+      "path": [
+        "Generative AI statement"
+      ]
+    },
+    {
+      "title": "Publisher’s note",
+      "path": [
+        "Publisher’s note"
+      ]
+    },
+    {
+      "title": "Supplementary material",
+      "path": [
+        "Supplementary material"
+      ]
+    },
+    {
+      "title": "References",
+      "path": [
+        "References"
+      ]
+    },
+    {
+      "title": "Untitled section",
+      "path": [
+        "References",
+        "Untitled section"
+      ]
+    },
+    {
+      "title": "Associated Data",
+      "path": [
+        "Associated Data"
+      ]
+    },
+    {
+      "title": "Supplementary Materials",
+      "path": [
+        "Associated Data",
+        "Supplementary Materials"
+      ]
+    },
+    {
+      "title": "Data Availability Statement",
+      "path": [
+        "Associated Data",
+        "Data Availability Statement"
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "paragraph_id": "p-0001",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 1,
+      "text": "Cadmium (Cd) is a non-essential and highly toxic heavy metal that occurs in aquatic ecosystems in multiple forms, including dissolved, sediment-bound, adsorbed, and bioaccumulated fractions (Mahmood et al., 2019). Its presence in aquatic environments can adversely affect water quality and disrupt ecological balance (Kubier et al., 2019; Singh and Agrawal, 2010). Although Cd is naturally released from parent rocks through processes such as volcanic eruptions, wildfires, and marine aerosol emissions (Liu et al., 2015), anthropogenic activities have substantially enhanced its mobilization and accumulation in water bodies (Huaraca-Fernandez et al., 2020). Major anthropogenic sources of Cd contamination include mining operations, metal refining activities, industrial effluents, vehicular emissions, and atmospheric deposition (Fuge, 2013; Kubier et al., 2019)."
+    },
+    {
+      "paragraph_id": "p-0002",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 2,
+      "text": "This contamination represents a significant risk to agricultural systems, as Cd can be transferred from contaminated water to soils and subsequently bioaccumulate in crops, adversely affecting plant growth, yield, and product quality (Singh and Agrawal, 2010). Common symptoms of Cd toxicity in plants include chlorosis, wilting, growth inhibition, and cellular damage or death (Gill et al., 2013). Moreover, the accumulation of Cd in edible plant tissues represents a serious concern for human health due to its potential carcinogenic effects (Khan et al., 2017; Waalkes, 2000). To mitigate these risks, environmental regulations have been established. In Peru, the Environmental Quality Standard (ECA) for water used in vegetable irrigation (Category 3. D1) sets a maximum permissible Cd concentration of 0.01 mg·L−1 (DS 004-2017-MINAM, 2017), consistent with international guidelines issued by the FAO, WHO, and EPA (Kadeli, 2012; Orosun et al., 2023). However, meeting this regulatory threshold often requires implementing sustainable, effective technological remediation strategies."
+    },
+    {
+      "paragraph_id": "p-0003",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 3,
+      "text": "Among available remediation strategies, bioretention or biofiltration has emerged as an efficient, cost-effective, and sustainable approach for the removal of contaminants from water (Chaoua et al., 2019). This process relies on the activity of microorganisms immobilized on a filter medium, which retain or transform pollutants, thereby producing a higher-quality effluent with potential for reuse (De Long and Losordo, 2012; Jahanban-Esfahlan et al., 2020). The efficiency of biofiltration systems is strongly influenced by the stability of the microbial biofilm and the supporting substrate (Chaudhary et al., 2003), as well as by environmental factors such as nutrient input, pH, and oxygen availability (Irga et al., 2017; Wang et al., 2023). A wide range of microorganisms, including fungi, microalgae, and bacteria, are commonly employed due to their high capacity for heavy metal removal (Chang et al., 1997; Jiang et al., 2023). Fungi such as Trichoderma and Aspergillus can detoxify metals through mechanisms including biosorption, intracellular precipitation, and complexation (Dinakarkumar et al., 2024). Microalgae, owing to cell walls enriched with negatively charged functional groups, are capable of adsorbing up to 90% of dissolved metals (Irga et al., 2017). Similarly, bacteria remove metals through surface-associated functional groups, such as –CH, –SO, C=O, N–H, C–N, phosphate, and sulphate groups, that facilitate metal binding and immobilization (Fathollahi et al., 2021; Xu et al., 2020)."
+    },
+    {
+      "paragraph_id": "p-0004",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 4,
+      "text": "Regarding biofilter substrates, biochar, a carbonaceous material produced through the pyrolysis of organic waste, has attracted considerable attention due to its high adsorption capacity, which is attributed to its porous structure, large specific surface area, and abundance of surface functional groups (Chaoua et al., 2019; Kadeli, 2012). The effectiveness of biochar is governed by multiple interaction mechanisms, including van der Waals forces, hydrogen bonding, electrostatic and hydrophobic interactions, and ion exchange processes, whose relative effectiveness depends on the charge and polarity of the target contaminants (He and Davis, 2011; Janu et al., 2021; Tan et al., 2016). Beyond its well-documented performance in bioretention systems (Premarathna et al., 2023), biochar also serves as an effective support for microbial immobilization, enabling the synergistic integration of physicochemical adsorption and biological processes for enhanced pollutant removal (Li et al., 2022). Nevertheless, a deeper understanding of microorganism–biochar interactions and the environmental and operational conditions governing their stability and performance remains necessary (Wang et al., 2024)."
+    },
+    {
+      "paragraph_id": "p-0005",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 5,
+      "text": "However, in complex treatment systems such as biofilters, the presence of coexisting ions in solution (e.g., K+, Na+, Ca2+, and H+) can lead to competition for available adsorption sites, thereby substantially reducing the affinity of biochar for specific heavy metals such as Cd2+ (Bolan et al., 2014; Wang et al., 2015). This ionic competition may be further intensified in bioaugmented systems, where nutrients supplied to stimulate microbial growth or metabolites released during microbial activity introduce additional competing ions into the system. Consequently, the immobilization of microorganisms on biochar not only modifies the surface characteristics of the support material but also alters the surrounding ionic environment, potentially interfering with the physicochemical adsorption mechanisms responsible for metal removal."
+    },
+    {
+      "paragraph_id": "p-0006",
+      "source_paragraph_id": null,
+      "section": "Introduction",
+      "section_path": [
+        "Introduction"
+      ],
+      "order": 6,
+      "text": "Therefore, this study aimed to evaluate the extent to which microbial colonization influences the physical adsorption capacity of cadmium by rice husk–derived biochar within bioretention systems. The central hypothesis was that the microorganism-dependent immobilization of Trichoderma harzianum, Chlorella sp., and Pseudomonas sp. on biochar could either compromise or enhance its abiotic adsorption capacity for Cd. These effects would occur through active site occupation, reduced porosity, and ionic competition, or alternatively through complementary biosorption mechanisms and pH stabilization, thereby reflecting the contrasting roles of different microbial groups. Ultimately, this research seeks to provide empirical evidence on the balance between these competing mechanisms, thereby contributing to the design of optimized and sustainable bioretention systems for the treatment of heavy metal–contaminated water."
+    },
+    {
+      "paragraph_id": "p-0007",
+      "source_paragraph_id": null,
+      "section": "Experimental design",
+      "section_path": [
+        "Materials and methods",
+        "Experimental design"
+      ],
+      "order": 7,
+      "text": "A two-factor factorial experimental design was employed, comprising (i) bioretention system (M0: biochar; M1: biochar + Chlorella sp.; M2: biochar + Pseudomonas sp.; and M3: biochar + Trichoderma harzianum), and (ii) initial cadmium concentration (C1: 3 mg·L−1; C2: 6 mg·L−1; and C3: 15 mg·L−1). Each treatment was conducted in triplicate, resulting in a total of 36 experimental units. The experimental units consisted of cylindrical vertical-flow biofilter modules constructed from transparent acrylic, with an internal diameter of 10 cm and a height of 40 cm. All modules were installed outdoors and shaded using Raschel mesh at the La Molina Experimental Centre of the National Institute of Agrarian Innovation (CELM–INIA)."
+    },
+    {
+      "paragraph_id": "p-0008",
+      "source_paragraph_id": null,
+      "section": "Physicochemical characteristics of the biochar",
+      "section_path": [
+        "Materials and methods",
+        "Physicochemical characteristics of the biochar"
+      ],
+      "order": 8,
+      "text": "Biochar was produced from the pyrolysis of rice husks at 600–700 °C for 50 min using a Top Lit Up Draft oven (Bhadha et al., 2014). A homogeneous mixture was obtained, from which a sample was extracted for characterization at the INIA Soil, Water and Foliar Analysis Laboratory (LABSAF-INIA). The pH and electrical conductivity (EC) were analyzed according to Singh et al. (2017), organic carbon and C/N ratio according to ISO 10694 (1995), total nitrogen according to ISO 13878:1998 (1998), and total metals according to EPA 200.8 (U.S. EPA., 1994)."
+    },
+    {
+      "paragraph_id": "p-0009",
+      "source_paragraph_id": null,
+      "section": "Microbial immobilization and preparation of the biofilter medium",
+      "section_path": [
+        "Materials and methods",
+        "Microbial immobilization and preparation of the biofilter medium"
+      ],
+      "order": 9,
+      "text": "A homogeneous mixture of rice husk biochar (RHB) was used as the support material for the immobilization of three microorganisms of agricultural relevance: Trichoderma harzianum, Pseudomonas sp., and Chlorella sp. While a specific preliminary resistance assay was not conducted as part of this study, the selection of the microbial strains was strictly based on the demonstrated capacity of these taxa to survive and remain functionally active in Cd-contaminated environments (Cayotopa-Torres et al., 2021; Duque-Granda et al., 2019; Elbagory et al., 2021; Xu et al., 2020; Yaghoubian et al., 2019). The microorganisms were produced at the Santa Ana Agrarian Experimental Station of the National Institute of Agrarian Innovation (INIA) following standard cultivation and preservation protocols, with the Trichoderma and Pseudomonas strains previously characterized by Solórzano-Acosta and Quispe (2024). Microbial inoculants were prepared in nutrient broth and incubated at 28 °C for 48 h to achieve a concentration of 1 × 109 CFU·mL−1. Liquid T. harzianum inoculum was applied to biochar at a 1:40 (v/v) ratio with the addition of autoclaved molasses and water (1:2, v/v) and incubated for 20 days, while Pseudomonas sp. was inoculated onto 20 L of biochar using autoclaved molasses (1:40, v/v) and similarly incubated for 20 days prior to system assembly. The Chlorella sp. strain, provided by Biorrefinerías del Perú S. A. C., was scaled up at CELM–INIA to 20 L at a density of 2.78 × 106 cells·mL−1 under a 12:12 h light–dark photoperiod with pneumatic agitation using a Nitrofert Fos nutrient solution (4 g·L−1). The microalgae solution was applied to biochar at a 1:1 (v/v) ratio and maintained outdoors and shaded under Raschel mesh for 30 days with twice-daily manual agitation (8 a.m. and 5 p.m.) and periodic replenishment of the microalgal culture (2 L every 3 days). Changes in pH and EC of the inoculated biochar were monitored as indirect indicators of successful microbial immobilization."
+    },
+    {
+      "paragraph_id": "p-0010",
+      "source_paragraph_id": null,
+      "section": "Characterization of the biofilter medium",
+      "section_path": [
+        "Materials and methods",
+        "Characterization of the biofilter medium"
+      ],
+      "order": 10,
+      "text": "The rice husks (RH) used for biochar production, the resulting RHB, and the different biofilter media (i.e., RHB + T. harzianum, RHB + Pseudomonas sp., and RHB + Chlorella sp.) were analyzed to determine the functional groups present, specific surface area, and cation exchange capacity. These analyses were conducted at the CIQTOBIA Laboratory (Centre for Research in Chemistry, Toxicology and Environmental Biotechnology) of the Universidad Nacional Agraria La Molina, the TecMARA Group Laboratory at the Universidad Nacional de Ingeniería, and the LASPAF Laboratory (Laboratory for the Analysis of Soils, Plants, Water and Fertilizers) of the Universidad Nacional Agraria La Molina."
+    },
+    {
+      "paragraph_id": "p-0011",
+      "source_paragraph_id": null,
+      "section": "Characterization of the biofilter medium",
+      "section_path": [
+        "Materials and methods",
+        "Characterization of the biofilter medium"
+      ],
+      "order": 11,
+      "text": "Functional groups were identified by Fourier Transform Infrared Spectroscopy with Attenuated Total Reflectance (FTIR-ATR) using previously ground and sieved samples (15 μm; ≈1,000 mesh) (Smith, 2011). Spectra were recorded in triplicate with 250 scans per sample to optimize the signal-to-noise ratio (Colthup et al., 2012), in accordance with ISO/IEC 17025:2017 (2017) and standardized analytical protocols (Stuart, 2004). Specific surface area was determined using the Brunauer–Emmett–Teller (BET) method (Brunauer et al., 1938) with a Gemini VII 2390 t analyzer (Micromeritics Instrument Corporation, USA), following prior degassing of 0.0546 g of sample at 150 °C for 4 h, in compliance with ISO 9277:2022 (ISO 9277:2022, 2022). Finally, cation exchange capacity (CEC) was determined using the formaldehyde method on 5 g oven-dried samples, which were saturated with NH₄OAc (1 N) at pH 7.0, washed with ethyl alcohol, and subsequently titrated with formaldehyde (Chapman and Pratt, 1973; Guerrero Lázaro, 2019)."
+    },
+    {
+      "paragraph_id": "p-0012",
+      "source_paragraph_id": null,
+      "section": "Preparation of cadmium solutions",
+      "section_path": [
+        "Materials and methods",
+        "Preparation of cadmium solutions"
+      ],
+      "order": 12,
+      "text": "The water used for the preparation of cadmium-enriched solutions was collected from the Rímac River (Lima, Peru) in July 2024 (11°56′39″S, 76°42′06″W), and total metal concentrations were determined in accordance with EPA Method 200.8 (U.S. EPA., 1994; Supplementary Table S1). This approach provided a natural competitive scenario for Cd removal within a complex aqueous matrix, where major cations (Ca: 69.25 mg L−1, Mg: 6.94 mg L−1, Na: 17.10 mg L−1) could compete for adsorption sites, while other trace metals remained at low interference levels. To simulate critical contamination scenarios, assess the resilience of the bioretention media, and enable the detection of statistically significant differences in removal efficiency over short experimental periods (24 h) (Fan et al., 2024), initial Cd concentrations of 3 mg·L−1 (C1), 6 mg·L−1 (C2), and 15 mg·L−1 (C3) were selected. A 24-h assessment period was selected to ensure comparable measurements, consistent with earlier studies that reported quasi-stabilized behavior for various strains (Bazrafshan et al., 2016; Cheng et al., 2017; Kelany et al., 2023; Rocco et al., 2024). The solutions were prepared by dilution of a certified cadmium standard solution preserved in an acidic medium (1,000 ± 10 μg·mL−1; Inorganic Ventures; catalogue no. AACD1; Lot Number: S2-CD705778). The prepared solutions were stored in separate containers until use (Table 1)."
+    },
+    {
+      "paragraph_id": "p-0013",
+      "source_paragraph_id": null,
+      "section": "Set-up of the experimental units",
+      "section_path": [
+        "Materials and methods",
+        "Set-up of the experimental units"
+      ],
+      "order": 13,
+      "text": "Within each cylindrical module, a layered biofilter configuration was implemented by assembling four layers with different compositions and heights, as proposed by Chand et al. (2021), depicted in Figure 1. The three lower layers consisted of granular material previously washed with potable water and sieved into three particle size ranges (11–16 mm, 6–10 mm, and 3–5 mm), which were manually placed in ascending order. The upper layer consisted of a homogeneous mixture of washed and sieved fine sand (particle diameter < 0.20 mm) and inoculated biochar at a 1:1 (v/v) ratio, as specified for each treatment. Containers holding the cadmium solutions were positioned 1 m above the top of the modules to generate a positive slope and were connected to the system through a network of polyethylene tubing and control valves, allowing solution distribution according to the experimental design. Each module operated with an independent recirculation system driven by a mini-pump (maximum total dynamic height: 0.6 m; maximum flow rate: 200 L·h−1). Following module assembly, recirculation flow rates were measured (0.13 L·h−1), and the hydraulic residence time (HRT) was estimated using NaCl as a conservative tracer, following established tracer methodology (Levenspiel, 1999; Wang et al., 2014). The total treated solution volume per experimental unit was 2.7 L."
+    },
+    {
+      "paragraph_id": "p-0014",
+      "source_paragraph_id": null,
+      "section": "Set-up of the experimental units",
+      "section_path": [
+        "Materials and methods",
+        "Set-up of the experimental units"
+      ],
+      "order": 14,
+      "text": "To isolate the effects of inoculation on the biochar-based bioretention medium, no additional vegetation was included in the mesocosms. Consequently, a modified biosand filter configuration was employed, following the design described by Eniola and Sizirici (2023)."
+    },
+    {
+      "paragraph_id": "p-0015",
+      "source_paragraph_id": null,
+      "section": "Biofilter operating parameters",
+      "section_path": [
+        "Materials and methods",
+        "Biofilter operating parameters"
+      ],
+      "order": 15,
+      "text": "Water samples were collected during module filling and from the effluent 24 h after system operation. Inlet samples were obtained at three time points (start, middle, and end of the filling process). Outlet samples were collected by slowly draining the modules using mini-pumps over approximately 30 min. In situ measurements of pH, electrical conductivity (EC), temperature (T), total dissolved solids (TDS), and dissolved oxygen (DO) were obtained using a multifunctional water-quality meter (Hanna Instruments, model HI98194). Collected water samples were sent to LABSAF-INIA for laboratory analysis to determine total metal concentrations according to EPA Method 200.8 (U.S. EPA., 1994), nitrogen concentration according to ISO 13878:1998, and phosphorus concentration according to EPA Method 200.8 (U.S. EPA., 1994). The Cd removal efficiency ( ) in percentage was calculated for each module as: Reff"
+    },
+    {
+      "paragraph_id": "p-0016",
+      "source_paragraph_id": null,
+      "section": "Biofilter operating parameters",
+      "section_path": [
+        "Materials and methods",
+        "Biofilter operating parameters"
+      ],
+      "order": 16,
+      "text": "where 𝐶𝑖 and 𝐶𝑓 are the initial and residual concentrations of the evaluated metal in aqueous solution (mg L−1), respectively."
+    },
+    {
+      "paragraph_id": "p-0017",
+      "source_paragraph_id": null,
+      "section": "Statistical analysis",
+      "section_path": [
+        "Materials and methods",
+        "Statistical analysis"
+      ],
+      "order": 17,
+      "text": "Differences among treatments were evaluated using a two-way analysis of variance (ANOVA) (α = 0.05) applied to biofilter performance variables. Model assumptions were verified using the Shapiro–Wilk test for normality and Levene’s test for homoscedasticity, implemented with the stats package in R version 4.3.0 (Kartikeya, 2019). For variables showing significant differences, mean comparisons were conducted using the Honest Significant Difference (HSD) test (α = 0.05) via the HSD.test function in the agricolae package for R 4.3.0 (de Mendiburu, 2023). Variables that did not meet the assumptions of normality or homogeneity of variance were analyzed using Aligned Rank Transform ANOVA (ART-ANOVA) and the corresponding contrast tests (ART-C) (Elkin et al., 2021), performed with the ARTool package in R 4.3.0 (Kay et al., 2014)."
+    },
+    {
+      "paragraph_id": "p-0018",
+      "source_paragraph_id": null,
+      "section": "Characteristics of bioretention systems",
+      "section_path": [
+        "Results",
+        "Characteristics of bioretention systems"
+      ],
+      "order": 18,
+      "text": "Analysis of the FTIR spectra indicated that treatment M1 exhibited the lowest transmittance across the characteristic absorption bands (Figure 2). In the region around 3,251 cm−1, associated with O–H and N–H functional groups, M1 showed a transmittance of 35.04%. This trend was also observed at 1633 cm−1 (C=O vibrations), 1,039 cm−1 (Si–O–Si and C–O–C bonds), and 667 cm−1 (Si–O vibrations), where M1 consistently displayed lower transmittance values than treatments M0, M2, and M3. Although differences among the biochar treatments (M0, M1, M2, and M3) were subtle, the transformation from the raw material (RH) to biochar (RHB; M1) was clearly evident."
+    },
+    {
+      "paragraph_id": "p-0019",
+      "source_paragraph_id": null,
+      "section": "Characteristics of bioretention systems",
+      "section_path": [
+        "Results",
+        "Characteristics of bioretention systems"
+      ],
+      "order": 19,
+      "text": "Biochar production substantially increased the specific surface area, resulting in a balanced distribution between micropores (54% of the total surface area) and mesopores (46%), as shown in Table 2. Microbial inoculation reduced the specific surface area, with a more pronounced effect on microporosity. Consequently, mesopores accounted for approximately 61% of the total surface area in M1 and nearly the entire specific surface area in M2 and M3. The conversion of rice husks into biochar also reduced the cation exchange capacity (CEC) (Table 3), with the non-inoculated biochar (M0; 12.00 cmolc·kg−1) exhibiting the highest CEC among the inoculated biochar treatments."
+    },
+    {
+      "paragraph_id": "p-0020",
+      "source_paragraph_id": null,
+      "section": "Cadmium removal efficiency",
+      "section_path": [
+        "Results",
+        "Cadmium removal efficiency"
+      ],
+      "order": 20,
+      "text": "A significant interaction between the two evaluated factors was observed for cadmium (Cd) concentrations in the mesocosm effluents (Table 4). In contrast, Cd removal efficiency (%) was significantly affected only by the main effect of the bioretention system (M). Treatments M0 and M1 achieved mean removal efficiencies exceeding 90%, whereas M2 and M3 achieved approximately 80%. Effluent Cd concentrations from M2 and M3 were directly proportional to the initial Cd concentration (Figure 3). In contrast, M1 showed relatively constant effluent Cd levels, while M0 exhibited an increase in Cd concentration from C3 onward."
+    },
+    {
+      "paragraph_id": "p-0021",
+      "source_paragraph_id": null,
+      "section": "Physicochemical characteristics of the water",
+      "section_path": [
+        "Results",
+        "Physicochemical characteristics of the water"
+      ],
+      "order": 21,
+      "text": "After the immobilization period, the biochar–microorganism mixtures exhibited the following pH and EC values: M1, 8.71 and 1,809 μS·cm−1; M2, 6.97 and 3,650 μS·cm−1; and M3, 7.74 and 5,830 μS·cm−1. The hydraulic residence time (HRT) was estimated at 10.3 h. The initial solutions showed the following pH, EC, and dissolved oxygen (DO) values: C1, 6.57, 644.5 μS·cm−1, and 3.35 mg·L−1; C2, 6.07, 669 μS·cm−1, and 3.77 mg·L−1; and C3, 2.66, 1205.5 μS·cm−1, and 4.46 mg·L−1. Nitrogen, phosphorus, and potassium (N/P/K) concentrations were 0.021/0.36/4.14 mg·L−1 for C1, 0.01/0.35/4.46 mg·L−1 for C2, and 0.01/0.37/4.46 mg·L−1 for C3."
+    },
+    {
+      "paragraph_id": "p-0022",
+      "source_paragraph_id": null,
+      "section": "Physicochemical characteristics of the water",
+      "section_path": [
+        "Results",
+        "Physicochemical characteristics of the water"
+      ],
+      "order": 22,
+      "text": "The electrical conductivity (EC) of the effluent from M0 was proportional to the initial cadmium concentration (C), as shown in Table 5. The EC values observed for M1 were consistently lower than those of M2 and M3. Higher initial C levels were associated with lower effluent pH, with a marked tendency toward acidic conditions in effluents from M2 and M3. Across all treatments, M1 exhibited the highest dissolved oxygen (DO) concentrations, exceeding the inlet values. In contrast, M0 consistently showed the lowest DO levels, which remained below the inlet concentrations."
+    },
+    {
+      "paragraph_id": "p-0023",
+      "source_paragraph_id": null,
+      "section": "Nutrient consumption",
+      "section_path": [
+        "Results",
+        "Nutrient consumption"
+      ],
+      "order": 23,
+      "text": "No significant differences in nitrogen (N) concentrations were observed among the effluents from treatments M1, M2, and M3 (Table 6). Phosphorus (P) concentrations were significantly affected only by the main effect of the bioretention system (M), with values for M1 markedly higher than those for M2 and M3 (M1 ≫ M2 ≈ M3). Regarding potassium (K), the lowest concentrations were associated with the main effects of C2 and M1, which differed significantly from the remaining treatment levels."
+    },
+    {
+      "paragraph_id": "p-0024",
+      "source_paragraph_id": null,
+      "section": "Nutrient consumption",
+      "section_path": [
+        "Results",
+        "Nutrient consumption"
+      ],
+      "order": 24,
+      "text": "The highest Cd removal efficiencies were observed in effluents with higher pH, DO, and P concentrations, along with lower EC, TDS, and K levels. Notably, pH was negatively correlated with EC and K, and positively correlated with P. In addition, higher DO concentrations were positively associated with increased P levels."
+    },
+    {
+      "paragraph_id": "p-0025",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 25,
+      "text": "Rice husk biochar (RHB) enabled efficient microbial colonization, thereby modifying its physicochemical properties for bioretention applications. Consistent with previous studies (Ippolito et al., 2020; Wang et al., 2018; Wei et al., 2019), our results indicate that the thermal conditions employed during RHB production promoted an increase in specific surface area, particularly microporosity, and the formation of aromatic carbonaceous structures (Liu et al., 2010; Wei et al., 2017). These characteristics are known to enhance the availability of potential adsorption sites for heavy metals (Ahmedna et al., 2004; Beesley et al., 2010; Ghorbani et al., 2019; Qiu et al., 2021; Suksabye et al., 2016; Weber and Quicker, 2018). However, BET analysis revealed a pronounced reduction in porosity for inoculated biochar (M1, M2, and M3) compared with the non-inoculated biochar (M0), indicating successful and extensive microbial colonization that occluded the biochar’s pore structure. This structural change implies that the internal active sites of the biochar, which would typically facilitate physical adsorption, ion exchange and surface complexation (Li et al., 2017), were masked by the microbial biofilm. Similarly, the decrease in specific surface area relative to M0, the lower FTIR transmittance observed in inoculated treatments, and the reduction in cation exchange capacity (CEC) collectively suggest the formation of a biomolecular layer coating on the biochar surface in treatments M1, M2, and M3. This biological interface would alter the surface properties of the biochar, shifting the predominant removal drivers from the mechanisms within the micropore network toward surface-mediated processes on pore occluded network in inoculated treatments. Consequently, the Cd removal observed in the inoculated systems would be attributed to a reactive interface based on the metabolic and biosorptive activity of the biofilm, and to the intrinsic capacity of surface complexation and ion exchange of the biochar, thus maintaining high removal efficiencies. Nevertheless, to quantify the individual contribution of each pathway (i.e., complex interplay of ion exchange, surface complexation with microbial functional groups, and microenvironment-induced precipitation), high-resolution spectroscopic techniques (e.g., X-ray Photoelectron Spectroscopy (XPS) or elemental tracking – CHN) would be required (F. Zhang et al., 2025). Therefore, our attribution of these effects relies on the observed correlation between the loss of physical porosity and the maintenance of removal efficiency, suggesting that biological biosorption compensates for the loss of available physical adsorption sites. Accordingly, the lower dissolved oxygen concentrations observed in M0 may be attributed to favorable conditions for the naturally occurring aerobic microorganisms in the aqueous medium. Recirculation-induced oxygenation of the medium likely enhanced their heterotrophic respiration, resulting in increased DO consumption (Long et al., 2024). In contrast, in systems inoculated with microorganisms, these communities occupied the available niches and became the primary consumers of DO."
+    },
+    {
+      "paragraph_id": "p-0026",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 26,
+      "text": "The immobilization of Chlorella sp. microalgae on biochar resulted in the most stable and complementary system among the evaluated treatments. This superior performance can be attributed to the combined action of three complementary mechanisms. First, passive biosorption was mediated by carboxyl (–COOH) and phosphate (–PO₄) functional groups present in the microalgal cell wall (Monteiro et al., 2011; Muñoz et al., 2006). The presence of these groups is supported by the FTIR bands at 1633 cm−1, corresponding to C=O vibrations of carboxylates and amides, and at 1039 cm−1, associated with C–O–C and P–O bonds, which exhibited the lowest transmittance in treatment M1. Second, continuous photosynthetic activity contributed to system stability by releasing molecular oxygen (Kazbar et al., 2019), increasing DO concentrations to >4.5 mg·L−1, and by stabilizing the pH within a near-neutral range (7.7–7.9). These conditions favored the precipitation of Cd as carbonate and hydroxide species while preserving the functionality of biosorptive groups (Wang et al., 2022). Third, the moderate release of extracellular polymeric substances (EPS) provided additional binding sites for Cd2+ ions (Shen et al., 2017) without fully obstructing the biochar pore network, thereby preserving approximately 47% of the original microporosity. This partial preservation of pores likely exerted a buffering effect, reducing microalgal cell lysis under acidic conditions. In contrast to the bacterial and fungal systems, this combination of physicochemical and biological processes enabled M1 to maintain high Cd removal efficiency (99.22 ± 1.06% at 15 mg·L−1), even when the purely physical adsorption capacity of pristine biochar (M0) began to exhibit signs of saturation. The detected N, P, and K concentrations are attributed to residual inputs from the immobilization nutrient solution. Moreover, the near-neutral pH enhanced the solubility of phosphorus species (Cho et al., 2011), maintaining their bioavailability while limiting irreversible adsorption. The ability of M1 to neutralize the initial acidity of treatment C3 highlights a proactive buffering capacity driven by the resilience of the bio-composite offering a key advantage for treating real-world fluctuating effluents."
+    },
+    {
+      "paragraph_id": "p-0027",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 27,
+      "text": "Inoculation with Pseudomonas (M2) and Trichoderma (M3) decreased the CEC of the biofilter system. Although these treatments maintained a higher density of negative surface charges than M1, they reduced the availability of exchangeable sites. The observed reduction in porosity, together with higher CEC values relative to M1, suggests that a substantial proportion of the negative charges originated from the inoculated and proliferated biomass rather than from accessible biochar surfaces. The presence of Pseudomonas (M2) induced pronounced acidification of the medium (pH ≈ 5.7), likely due to the production and release of organic acids such as gluconic acid or 2-ketogluconate. This response is a well-documented mechanism employed by Pseudomonas spp. under metal stress to solubilise and chelate metal ions (Ayangbenro and Babalola, 2017). However, the resulting decrease in pH likely led to protonation of biochar adsorption sites (e.g., –COO− to –COOH), thereby reducing their affinity for Cd2+; indeed, protonation of carboxylic and phenolic groups under acidic conditions is known to diminish metal binding capacity on biochar surfaces (Huang et al., 2024). Furthermore, the use of molasses as a carbon substrate introduced a substantial load of residual K+ ions (Mordenti et al., 2021), which may have competed with Cd2+ for available cation exchange sites, although direct evidence of such competition requires further experimental confirmation. This competitive effect is supported by the strong inverse correlation observed between effluent K+ concentrations and Cd removal efficiency (Figure 4). At the cellular level, Pseudomonas cell walls, rich in lipopolysaccharides containing phosphate and carboxyl functional groups, can initially adsorb Cd2+ ions (Oh et al., 2009). However, bacterial cell wall sulfhydryl sites exhibit high affinity for Cd but comprise only 5–10% of total binding sites and saturate rapidly under high metal loading (Fein et al., 2019). Nevertheless, the adsorption capacity of this biological system appears to have been rapidly saturated, thereby limiting its performance at higher Cd concentrations."
+    },
+    {
+      "paragraph_id": "p-0028",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 28,
+      "text": "In turn, the extensive hyphal colonization of Trichoderma harzianum on biochar (M3) promoted rapid initial surface adsorption, taking advantage of the high density of functional groups (amino, carboxyl, and phosphate) present in its chitin- and glucan-rich cell wall. However, the observed proportional relationship between Cd removal and initial concentration suggests that this mechanism was rapidly saturated. This limitation may be attributed to the fact that intracellular uptake (bioaccumulation) relies on membrane transport systems, such as ZNT or ZIP proteins, which have limited transport capacities and whose expression or activity may have been constrained under the experimental conditions (Cacciola et al., 2015). Subsequent Cd2+ chelation by polyphosphates within vacuoles and intracellular compartmentalization are metabolically demanding and comparatively slow processes, which likely explains the lower removal efficiency observed within the short experimental duration (24 h). Moreover, although the filamentous morphology of T. harzianum provides a large contact surface, it may also form a physical barrier that limits access to the biochar’s internal pore structure, as evidenced by the pronounced reduction in specific surface area. Notably, while T. harzianum can produce metal-chelating metabolites like harzianic acid and adsorb Cd in their cell walls (Tommaso et al., 2021), these mechanisms are also subject to saturation and may not enhance overall Cd removal beyond biochar’s physical adsorption."
+    },
+    {
+      "paragraph_id": "p-0029",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 29,
+      "text": "While our study focused primarily on Cd removal efficiency and surface adsorption mechanisms, complementary biotransformation pathways and EPS-mediated processes may have also contributed to the observed outcomes, particularly in M1 and M2. Among the genera identified in our sequencing data, Pseudomonas (specifically P. stutzeri and P. aeruginosa) is widely recognized for producing alginate and other extracellular polymeric substances (EPS) containing carboxyl and phosphate groups that effectively chelate Cd2+ (Balíková et al., 2022). Furthermore, certain Pseudomonas strains possess enzymatic reduction systems (e.g., sulfate reductases) that can precipitate Cd as cadmium sulfide (CdS), representing an active biotransformation pathway beyond passive biosorption. For Trichoderma harzianum (M3), the production of harzianic acid and other metal-chelating metabolites has been documented (Tommaso et al., 2021), although its effectiveness under our experimental conditions appeared limited."
+    },
+    {
+      "paragraph_id": "p-0030",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 30,
+      "text": "In the Chlorella sp. system (M1), we propose that Cd-EPS complex formation, followed by subsequent precipitation as carbonate (favored by the near-neutral to alkaline pH generated by photosynthetic activity, 7.7–7.9), represents an active detoxification pathway (Lourembam et al., 2024). This mechanism likely operated alongside passive biosorption, contributing to the enhanced stability and high removal efficiency observed in M1 at elevated Cd concentrations. Conversely, in M2 (Pseudomonas sp.), the pronounced acidification of the medium (pH ≈ 5.7) suggests the production of organic acids such as glucuronic acid, which can solubilize Cd (Qian et al., 2022). However, this may have a paradoxical effect by mobilizing Cd2+ rather than immobilizing it, potentially explaining the reduced removal efficiency observed in M2 compared to M0 and M1. These observations highlight that microbial colonization can lead to either immobilization or mobilization of Cd depending on the specific metabolic traits of the inoculated microorganism. Future studies integrating metabolomic, proteomic, or transcriptomic analyses would be necessary to fully disentangle the relative contributions of surface adsorption versus active biotransformation pathways in microorganism-biochar composites."
+    },
+    {
+      "paragraph_id": "p-0031",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 31,
+      "text": "Several limitations were identified that constrained a comprehensive understanding of the effects of microbial inoculation on the bioremediation capacity of biochar in Cd-contaminated aqueous environments. The absence of evaluations at multiple time points limited the assessment of temporal changes in the adsorption and removal capacities of the biofilter media. Future studies incorporating extended and multiple sampling intervals would enable the determination of saturation dynamics and breakthrough times for each treatment. That assessment would allow life-time estimations, especially for field-scaling processes. Even though the use of natural river water enriched would represent a first step into the field-scaling related to the natural multielement competition, complementary studies must be performed to evaluate biochar regeneration options. Chemical regeneration experiences have been reported for heavy metals treatment showing progressive reduction in biochar’s adsorption capacity but within functional levels for practical applications (Alsawy et al., 2022). Complementary, the biochar reinoculation will be necessary to replace microbial communities and preserve the equilibrium between biofilm development and adsorption capacity of the system (Detman-Ignatowska et al., 2026). In that sense, recent studies reported the combined use of biochar within constructed wetlands as an alternative to enhance the treatment of heavy-metal contaminated water. Although better heavy metal remediation rates and enhancement in microbial dynamics have been reported (Ding et al., 2025; Feng et al., 2022, 2024; Zhang et al., 2024); clogging risk and proliferation of undesirable microbial communities are potential tradeoffs (Yu et al., 2023). Thus, the pre-inoculation of beneficial microbiota onto the biochar would prevent part of these potential tradeoffs but must be accompanied by adequate management protocols in which future studies should focus."
+    },
+    {
+      "paragraph_id": "p-0032",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 32,
+      "text": "On the other hand, the absence of microorganism-only treatments limited the assessment of true synergistic interaction versus the individual contribution of biochar and microorganisms. The observed performance could alternatively be explained by the additive effect of physical adsorption by biochar and biosorption by Chlorella sp. Thus, future studies incorporating individual components as controls are required to elucidate each microorganism’s specific contributions and their metal detoxification mechanisms. Additional microscopic evidence (e.g., SEM) and high-resolution spectroscopic techniques (e.g., XPS, CHN) would provide a more comprehensive validation and enhance the differentiation of metal detoxification mechanisms of each treatment. Furthermore, evaluations using water collected from contaminated environments are required. The presence of complex mixtures of highly loaded heavy metals would allow investigation of synergistic and antagonistic interactions among co-occurring contaminants, thereby improving the environmental relevance of the findings. From a microbiological perspective, the viable microbial biomass immobilized on biochar was not quantified before or after Cd exposure. Such measurements would have enabled correlations between cell viability and removal efficiency. Moreover, specific microbial exudates produced under metal stress, such as organic acids, siderophores, and EPS, were not characterized, despite their critical role in metal detoxification mechanisms. Future research should therefore integrate microbiological and analytical techniques, including colony-forming unit (CFU) quantification, scanning electron microscopy (SEM) to visualize spatial colonization, and exometabolomic analyses using liquid chromatography–mass spectrometry (LC–MS), to comprehensively elucidate interactions at the biochar–microorganism–contaminant interface. In addition, while the lack of pH standardization reflects operational reality, we acknowledge that it introduces complex interactions regarding Cd speciation and surface charge. Future mechanistic studies should incorporate high-resolution monitoring of H+ flux and Cd2+ activity to further decouple the synergistic effects of pH and metal concentration."
+    },
+    {
+      "paragraph_id": "p-0033",
+      "source_paragraph_id": null,
+      "section": "Discussion",
+      "section_path": [
+        "Discussion"
+      ],
+      "order": 33,
+      "text": "Taken together, our findings demonstrate that microbial colonization does not uniformly compromise the Cd adsorption capacity of rice husk biochar. Instead, the outcome is strongly microorganism dependent. The immobilization of microorganisms on biochar constitutes a trade-off, in which part of the intrinsic physical adsorption capacity of biochar may be reduced in exchange for the incorporation of biologically mediated remediation processes through microorganisms. The overall effectiveness of the resulting composite material is therefore governed by the balance between these abiotic and biotic mechanisms. For water remediation scenarios involving Cd concentrations below 6 mg·L−1, biofiltration using pristine rice husk biochar (M0) proved to be the most effective approach. In contrast, at higher Cd concentrations, inoculation with Chlorella sp. microalgae (M1) enabled a more favorable complementarity between biochar adsorption and biological removal processes, surpassing pristine biochar in stability and effectiveness under high Cd loading. From an applied perspective, system scale-up using readily available fertilizers as nutrient sources represents a technically feasible and economically sustainable option without compromising the heavy metal adsorption capacity of the biochar. On the other hand, the use of bacterial (M2) and fungal (M3) inoculants would require the incorporation of complementary post-colonization treatments (e.g., washing, pH adjustment) to mitigate potential ionic competition and restore the physicochemical adsorption capacity of the biochar (Ding et al., 2021; Bahuguna et al., 2025). In this context, the use of molasses as a low-cost promoter of microbial growth and biofilm formation on biochar offers a promising strategy for scaling up such systems, consistent with circular economy principles and the revalorization of agro-industrial by-products. Furthermore, our results demonstrate the biofilters potential as robust pre-treatment units capable of significantly reducing the primary chemical load before subsequent polishing stages."
+    },
+    {
+      "paragraph_id": "p-0034",
+      "source_paragraph_id": null,
+      "section": "Funding Statement",
+      "section_path": [
+        "Funding Statement"
+      ],
+      "order": 34,
+      "text": "The author(s) declared that financial support was received for this work and/or its publication. The research was funded by the Instituto Nacional de Innovación Agraria, within the framework of the project: “Mejoramiento de los servicios de investigación y transferencia tecnológica en el manejo y recuperación de suelos agrícolas degradados y aguas para riego en la pequeña y mediana agricultura en los departamentos de Lima, Áncash, San Martín, Cajamarca, Lambayeque, Junín, Ayacucho, Arequipa, Puno y Ucayali” CUI 2487112."
+    },
+    {
+      "paragraph_id": "p-0035",
+      "source_paragraph_id": null,
+      "section": "Data availability statement",
+      "section_path": [
+        "Data availability statement"
+      ],
+      "order": 35,
+      "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author."
+    },
+    {
+      "paragraph_id": "p-0036",
+      "source_paragraph_id": null,
+      "section": "Author contributions",
+      "section_path": [
+        "Author contributions"
+      ],
+      "order": 36,
+      "text": "CC-Z: Writing – original draft, Investigation, Formal analysis. MKA-J: Investigation, Writing – original draft. RF-M: Methodology, Investigation, Conceptualization, Writing – review & editing, Formal analysis, Writing – original draft. EC-R: Writing – original draft. SG: Supervision, Writing – review & editing. RS-A: Writing – review & editing, Methodology, Conceptualization, Supervision."
+    },
+    {
+      "paragraph_id": "p-0037",
+      "source_paragraph_id": null,
+      "section": "Conflict of interest",
+      "section_path": [
+        "Conflict of interest"
+      ],
+      "order": 37,
+      "text": "The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+    },
+    {
+      "paragraph_id": "p-0038",
+      "source_paragraph_id": null,
+      "section": "Generative AI statement",
+      "section_path": [
+        "Generative AI statement"
+      ],
+      "order": 38,
+      "text": "The author(s) declared that Generative AI was not used in the creation of this manuscript."
+    },
+    {
+      "paragraph_id": "p-0039",
+      "source_paragraph_id": null,
+      "section": "Generative AI statement",
+      "section_path": [
+        "Generative AI statement"
+      ],
+      "order": 39,
+      "text": "Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us."
+    },
+    {
+      "paragraph_id": "p-0040",
+      "source_paragraph_id": null,
+      "section": "Publisher’s note",
+      "section_path": [
+        "Publisher’s note"
+      ],
+      "order": 40,
+      "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+    },
+    {
+      "paragraph_id": "p-0041",
+      "source_paragraph_id": null,
+      "section": "Supplementary material",
+      "section_path": [
+        "Supplementary material"
+      ],
+      "order": 41,
+      "text": "The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fmicb.2026.1794830/full#supplementary-material"
+    },
+    {
+      "paragraph_id": "p-0042",
+      "source_paragraph_id": null,
+      "section": "Data Availability Statement",
+      "section_path": [
+        "Associated Data",
+        "Data Availability Statement"
+      ],
+      "order": 42,
+      "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author."
+    }
+  ]
+}

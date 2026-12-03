@@ -1,0 +1,112 @@
+{
+  "version": "1.0.0",
+  "note": "Entity types are deliberately few. Every node must be one of these; an object that does not fit is not invented as a new type, it is left out and recorded in uncertainty.",
+  "types": [
+    {
+      "id": "author",
+      "label": "研究者",
+      "definition": "A person credited on one of the corpus papers.",
+      "source_of_truth": "corpus-manifest.json",
+      "evidence_policy": "manifest_only",
+      "examples": [
+        "Bárbara Samartini Queiroz Alves",
+        "Carlos Curi-Zavala"
+      ]
+    },
+    {
+      "id": "material",
+      "label": "材料",
+      "definition": "A physical substance that is studied, produced or applied: biochar, sewage sludge, rice husk, soil.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "rice husk biochar",
+        "sewage sludge biochar",
+        "biochar"
+      ]
+    },
+    {
+      "id": "method",
+      "label": "方法",
+      "definition": "A procedure used to produce, characterise or measure something.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "Langmuir isotherm",
+        "FTIR-ATR",
+        "batch adsorption"
+      ]
+    },
+    {
+      "id": "task",
+      "label": "任务",
+      "definition": "The scientific objective or experiment type the paper pursues.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "Cd adsorption isotherm",
+        "bioretention"
+      ]
+    },
+    {
+      "id": "metric",
+      "label": "指标",
+      "definition": "A measurable quantity: removal efficiency, adsorption capacity, CEC, pH, surface area.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "Cd removal efficiency (%)",
+        "cation exchange capacity"
+      ]
+    },
+    {
+      "id": "condition",
+      "label": "条件",
+      "definition": "An experimental setting that scopes a measurement: pH, dose, temperature, concentration, duration.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "pH 7",
+        "600-700 °C",
+        "3 mg L-1"
+      ]
+    },
+    {
+      "id": "organism",
+      "label": "生物",
+      "definition": "A named microorganism or plant used in the study.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "Trichoderma harzianum",
+        "Chlorella sp.",
+        "Pseudomonas sp."
+      ]
+    },
+    {
+      "id": "conclusion",
+      "label": "结论",
+      "definition": "A claim the authors assert, as opposed to a measurement they report.",
+      "source_of_truth": "body paragraphs",
+      "evidence_policy": "verbatim_quote_required",
+      "examples": [
+        "microbial colonisation does not uniformly compromise Cd adsorption"
+      ]
+    },
+    {
+      "id": "paper",
+      "label": "论文",
+      "definition": "One corpus paper as a provenance anchor.",
+      "source_of_truth": "corpus-manifest.json",
+      "evidence_policy": "manifest_only",
+      "examples": [
+        "10.1016/j.heliyon.2021.e08476"
+      ]
+    }
+  ],
+  "scope": {
+    "class": "A generic kind named by a common noun (biochar, cadmium, CEC). Mergeable across papers when the label and type agree.",
+    "instance": "A specific object in one paper (this study's rice husk biochar, the 16-biochar set). Not mergeable across papers without an explicit equivalence statement.",
+    "rule": "Every instance must carry instance_of an edge to a class node; a class node never carries a measured value."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "mini-kg-01",
+  "papers": [
+    {
+      "source_id": "src-mini-a",
+      "doi": "10.0000/mini.a",
+      "title": "Cadmium retention by sewage sludge biochar in batch isotherms",
+      "authors": [
+        "Ana Lima",
+        "Bo Chen"
+      ],
+      "year": 2024,
+      "journal": "Fixture Journal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "mini-a.txt",
+      "sha256": "9deaffb10a29e6f6c87f22f7a80396f3f8669fff1e373afbf6b086ca4676a305",
+      "role": "primary"
+    },
+    {
+      "source_id": "src-mini-b",
+      "doi": "10.0000/mini.b",
+      "title": "Pseudomonas colonization reduces cadmium removal by rice husk biochar in columns",
+      "authors": [
+        "Cara Diaz"
+      ],
+      "year": 2025,
+      "journal": "Fixture Journal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "mini-b.txt",
+      "sha256": "7d51834bff03bea8ad161d6116fe63deb6eb5136163118eb4d672ec83d49b843",
+      "role": "secondary"
+    }
+  ]
+}

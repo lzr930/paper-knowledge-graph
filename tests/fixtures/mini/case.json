@@ -1,0 +1,16 @@
+{
+  "case_id": "mini-kg-01",
+  "task": "Build one evidence-bound graph over the two papers.",
+  "output_contract": [
+    "graph",
+    "queries",
+    "evidence",
+    "merge_log",
+    "conflicts",
+    "uncertainty"
+  ],
+  "inputs": {
+    "corpus_manifest": "corpus-manifest.json",
+    "material_index": "material.json"
+  }
+}

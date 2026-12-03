@@ -1,0 +1,13 @@
+# paper-knowledge-graph runs on the Python standard library only.
+#
+# Sentence splitting, minimal-span search, content-addressed ids, GraphML/SVG
+# export, the six queries and the 25 audits are implemented in scripts/*.py with
+# no third-party imports. `pip install -r requirements.txt` therefore installs
+# nothing, and that is deliberate: a reviewer can run `python3 src/reproduce.py`
+# in a bare python:3.11-slim image, offline, and get the same graph.
+#
+# Optional, only if a case ever arrives as a PDF with a real text layer:
+#   pdftotext (poppler-utils) or pypdf>=3.9 to pre-extract text before intake.py.
+# Neither is a dependency of this skill, and no PDF is used by the demo case or
+# the regression suite. If no text extractor is available, intake.py exits 3 with
+# an explicit message instead of quietly producing a thin graph.

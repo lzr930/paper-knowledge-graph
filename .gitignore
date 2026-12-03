@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.dbg/
+.scratch/
+.scratch-input/
+.work*/
+.out*/
+results/skill_manifest.json

@@ -1,0 +1,114 @@
+# environment/resources.yaml
+#
+# Entry point declared by the challenge: "Resource entry point:
+# environment/resources.yaml. Bundled files are relative to that directory;
+# declared preinstalled runtime paths describe the pinned image."
+#
+# Paths below starting with ../ are relative to this file (i.e. inside the skill
+# root). Paths starting with / describe the pinned container image.
+
+version: 1
+skill: paper-knowledge-graph
+skill_version: 1.0.0
+challenge: product-arena-10-760d1a0b
+
+runtime:
+  language: python
+  python_version: ">=3.9"
+  pinned_image: python:3.11-slim
+  preinstalled:
+    - path: /usr/local/bin/python3
+      note: interpreter used by every script; nothing is compiled or downloaded
+    - path: /bin/sh
+      note: only needed if a caller wraps the pipeline in a shell
+  third_party_packages: []
+  network: false
+  gpu: false
+  disk: "writes only under /app/work and /app/output"
+  wall_clock: "~3 s for two papers / 109 paragraphs on one CPU core"
+
+entrypoint:
+  command: ["python", "scripts/run_all.py", "--input", "/input", "--work", "/app/work", "--out", "/app/output"]
+  optional_flags:
+    "--patches": "reviewed work/patches.json; without it the skill runs auto_patches.py"
+    "--built-at": "pin the clock so two runs are byte-identical (default: now)"
+  exit_codes:
+    "0": "success or partial — /app/output/result.json says which, and why"
+    "1": "an error-level audit check or a build error fired; the graph is still written"
+    "3": "input unusable (no text at all); no graph is fabricated"
+
+bundled:
+  # relative to this file
+  - path: ../SKILL.md
+    role: agent entry point (frontmatter: name, description)
+  - path: ../scripts/run_all.py
+    role: one-command pipeline driver
+  - path: ../scripts/intake.py
+    role: input shape detection -> work/corpus.json (+ assumptions, warnings)
+  - path: ../scripts/extract.py
+    role: lexicon / numeric / method candidates, accepted=false
+  - path: ../scripts/auto_patches.py
+    role: fallback reviewer (explicit cues only, no inference from co-mention)
+  - path: ../scripts/build_graph.py
+    role: validate patches -> graph.json, drop and report bad edges
+  - path: ../scripts/query.py
+    role: six graph queries with subgraph + evidence
+  - path: ../scripts/export.py
+    role: graphml / svg / csv / markdown
+  - path: ../scripts/audit.py
+    role: 25 checks (18 error, 7 warning)
+  - path: ../scripts/assemble.py
+    role: result.json + uncertainty.json + SHA256SUMS
+  - path: ../scripts/baseline.py
+    role: naive co-occurrence baseline on the same corpus (for comparison only)
+  - path: ../scripts/kglib.py
+    role: shared text / hash / span / locator helpers
+  - path: ../scripts/selfcheck.py
+    role: 42-check regression suite
+  - path: ../src/reproduce.py
+    role: package gate (inventory, budget, syntax, regression, determinism)
+  - path: ../src/write_trace.py
+    role: regenerate trace/trace.jsonl from the recorded steps
+  - path: ../assets/entity-types.json
+    role: 9 entity types and the class/instance rule
+  - path: ../assets/relation-types.json
+    role: 15 predicates with domain, range and definition
+  - path: ../assets/lexicon.json
+    role: seed lexicon (surfaces + aliases); extend freely, no code change needed
+  - path: ../assets/merge-rules.json
+    role: 6 merge rules (3 allow, 3 block) and what each logs
+  - path: ../assets/query-templates.json
+    role: the six query definitions
+  - path: ../references/workflow.md
+    role: the seven steps, their inputs/outputs and failure codes
+  - path: ../references/vocabulary.md
+    role: the closed vocabulary, in prose
+  - path: ../references/evidence-and-merge.md
+    role: evidence binding, merge policy, conflict handling, audit list
+  - path: ../examples/demo-case/input
+    role: worked example built from two CC BY papers (109 paragraphs)
+  - path: ../examples/demo-case/tools/jats_to_case.py
+    role: Europe PMC JATS -> case input converter (provenance of the example)
+  - path: ../tests/fixtures/mini
+    role: 5-paragraph synthetic fixture used by the regression suite
+
+limits:
+  text_files: 50
+  file_bytes: 512000
+  total_bytes: 2097152
+  note: "checked by src/reproduce.py on every run; the package is currently 47 text files"
+
+data_sources:
+  - name: "Heliyon 2021 — Biochar-cadmium retention and its effects after aging with H2O2"
+    doi: 10.1016/j.heliyon.2021.e08476
+    license: CC BY 4.0
+    origin: "Europe PMC JATS full text"
+    used_in: examples/demo-case
+  - name: "Frontiers in Microbiology 2026 — Microbial colonization and cadmium adsorption by rice husk biochar"
+    doi: 10.3389/fmicb.2026.1794830
+    license: CC BY 4.0
+    origin: "Europe PMC JATS full text"
+    used_in: examples/demo-case
+  - name: "Platform-supplied cases"
+    license: "as supplied by the organiser"
+    used_in: "/input at evaluation time — not bundled, not pre-answered"

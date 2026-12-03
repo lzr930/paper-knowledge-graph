@@ -1,0 +1,18 @@
+{
+  "case_id": "demo-kg-01",
+  "task": "Build one evidence-bound literature knowledge graph over the two papers, run at least three real queries, and record alias merge decisions and non-mergeable conflicts.",
+  "output_contract": [
+    "graph",
+    "queries",
+    "evidence",
+    "merge_log",
+    "conflicts",
+    "uncertainty"
+  ],
+  "inputs": {
+    "corpus_manifest": "corpus-manifest.json",
+    "material_index": "material.json",
+    "primary_material": "primary-material.json",
+    "secondary_material": "secondary-material.json"
+  }
+}

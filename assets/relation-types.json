@@ -1,0 +1,263 @@
+{
+  "version": "1.0.0",
+  "note": "Closed vocabulary. An extractor that cannot place a relation in this list must drop the candidate and report it, never invent a predicate. direction is the sign of the subject->object effect where one exists; symmetric predicates are marked.",
+  "predicates": [
+    {
+      "id": "uses",
+      "label": "使用",
+      "domain": [
+        "task",
+        "material",
+        "method"
+      ],
+      "range": [
+        "method",
+        "material"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject applies the object as a procedure or input."
+    },
+    {
+      "id": "measured_by",
+      "label": "测量自",
+      "domain": [
+        "metric",
+        "task"
+      ],
+      "range": [
+        "method"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The metric's value is obtained with the object method."
+    },
+    {
+      "id": "reports_value",
+      "label": "报告数值",
+      "domain": [
+        "metric",
+        "material",
+        "conclusion"
+      ],
+      "range": [
+        "literal"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject is reported with a numeric value and unit; the object is a literal, never another paper's number."
+    },
+    {
+      "id": "applied_to",
+      "label": "施加于",
+      "domain": [
+        "material",
+        "method",
+        "organism"
+      ],
+      "range": [
+        "material",
+        "organism",
+        "condition"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject is applied to, inoculated onto, or tested against the object."
+    },
+    {
+      "id": "higher_than",
+      "label": "高于",
+      "domain": [
+        "metric",
+        "material"
+      ],
+      "range": [
+        "metric",
+        "material"
+      ],
+      "direction": "positive",
+      "symmetric": false,
+      "causal": false,
+      "definition": "Subject value exceeds object value under the recorded conditions. Both sides must come from the same paper and the same experiment."
+    },
+    {
+      "id": "lower_than",
+      "label": "低于",
+      "domain": [
+        "metric",
+        "material"
+      ],
+      "range": [
+        "metric",
+        "material"
+      ],
+      "direction": "negative",
+      "symmetric": false,
+      "causal": false,
+      "definition": "Subject value falls below object value under the recorded conditions. Same-paper, same-experiment constraint as higher_than."
+    },
+    {
+      "id": "supports",
+      "label": "支持",
+      "domain": [
+        "conclusion",
+        "metric",
+        "task",
+        "material",
+        "method"
+      ],
+      "range": [
+        "conclusion"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject is offered by the authors as evidence for the object claim."
+    },
+    {
+      "id": "contradicts",
+      "label": "矛盾",
+      "domain": [
+        "conclusion",
+        "metric"
+      ],
+      "range": [
+        "conclusion"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject and object cannot both hold as stated. Requires the same proposition under the same conditions; otherwise use tension_with."
+    },
+    {
+      "id": "tension_with",
+      "label": "存在张力",
+      "domain": [
+        "conclusion",
+        "metric"
+      ],
+      "range": [
+        "conclusion",
+        "metric"
+      ],
+      "direction": "none",
+      "symmetric": true,
+      "causal": false,
+      "definition": "Two claims pull in different directions but are not a refutation: different materials, scales, or conditions. Kept visible, never averaged away."
+    },
+    {
+      "id": "instance_of",
+      "label": "实例属于",
+      "domain": [
+        "material",
+        "method",
+        "metric",
+        "organism"
+      ],
+      "range": [
+        "material",
+        "method",
+        "metric",
+        "organism"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "An instance node belongs to a class node. This is the only bridge that may cross papers without an equivalence claim."
+    },
+    {
+      "id": "part_of",
+      "label": "组成部分",
+      "domain": [
+        "material",
+        "method",
+        "conclusion"
+      ],
+      "range": [
+        "material",
+        "method",
+        "conclusion"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "Mereological containment stated or directly implied by the sentence."
+    },
+    {
+      "id": "authored_by",
+      "label": "作者",
+      "domain": [
+        "paper"
+      ],
+      "range": [
+        "author"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "Reserved for paper-level provenance: paper node to author node, sourced from the manifest rather than the body."
+    },
+    {
+      "id": "affects",
+      "label": "影响",
+      "domain": [
+        "method",
+        "material",
+        "condition",
+        "task",
+        "organism",
+        "metric"
+      ],
+      "range": [
+        "metric",
+        "conclusion",
+        "task"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": true,
+      "definition": "The subject changes the object. Requires an explicit causal or association cue in the quote; polarity separates the authors' own data from a literature report."
+    },
+    {
+      "id": "no_effect_on",
+      "label": "无显著影响",
+      "domain": [
+        "method",
+        "material",
+        "condition",
+        "task",
+        "organism",
+        "metric"
+      ],
+      "range": [
+        "metric",
+        "conclusion",
+        "task"
+      ],
+      "direction": "none",
+      "symmetric": false,
+      "causal": true,
+      "definition": "The authors state that the subject did not significantly change the object. Kept as its own predicate so a null result is never silently dropped or turned into a positive claim."
+    },
+    {
+      "id": "characterises",
+      "label": "表征",
+      "domain": [
+        "method"
+      ],
+      "range": [
+        "material",
+        "metric",
+        "task"
+      ],
+      "direction": "forward",
+      "symmetric": false,
+      "causal": false,
+      "definition": "The subject method is used to characterise the object; no causal claim is made."
+    }
+  ]
+}

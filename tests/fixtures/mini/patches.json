@@ -1,0 +1,330 @@
+{
+  "reviewed_by": "fixture",
+  "policy_note": "Small regression fixture; synthetic text, real structure.",
+  "nodes": [
+    {
+      "key": "biochar",
+      "label": "biochar",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "biochars"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0002",
+          "anchors": [
+            "Sewage sludge biochar was produced"
+          ]
+        },
+        {
+          "source_id": "src-mini-b",
+          "paragraph_id": "p-0001",
+          "anchors": [
+            "Microbial colonization of biochar"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cadmium",
+      "label": "cadmium",
+      "type": "material",
+      "scope": "class",
+      "aliases": [
+        "Cd"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0001",
+          "anchors": [
+            "Cadmium (Cd) is a toxic heavy metal"
+          ]
+        },
+        {
+          "source_id": "src-mini-b",
+          "paragraph_id": "p-0003",
+          "anchors": [
+            "initial cadmium concentration"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sewage_sludge_biochar",
+      "label": "sewage sludge biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0002",
+          "anchors": [
+            "Sewage sludge biochar was produced"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rice_husk_biochar",
+      "label": "rice husk biochar",
+      "type": "material",
+      "scope": "instance",
+      "aliases": [],
+      "instance_of": "biochar",
+      "evidence": [
+        {
+          "source_id": "src-mini-b",
+          "paragraph_id": "p-0002",
+          "anchors": [
+            "Rice husk biochar was pyrolysed"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_retention",
+      "label": "Cd retention (%)",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "Cd retention"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0005",
+          "anchors": [
+            "Cd retention reached 92%"
+          ]
+        }
+      ],
+      "instance_of": "cd_removal_performance"
+    },
+    {
+      "key": "cd_removal_eff",
+      "label": "Cd removal efficiency (%)",
+      "type": "metric",
+      "scope": "instance",
+      "aliases": [
+        "Cd removal efficiency"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-b",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "Cd removal efficiency was 78%"
+          ]
+        }
+      ],
+      "instance_of": "cd_removal_performance"
+    },
+    {
+      "key": "langmuir",
+      "label": "Langmuir isotherm",
+      "type": "method",
+      "scope": "class",
+      "aliases": [
+        "Langmuir"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "The Langmuir isotherm was fitted"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_adsorption",
+      "label": "Cd adsorption",
+      "type": "task",
+      "scope": "class",
+      "aliases": [
+        "adsorption"
+      ],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0003",
+          "anchors": [
+            "Batch adsorption experiments were carried out"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cd_removal_performance",
+      "label": "Cd removal performance",
+      "type": "metric",
+      "scope": "class",
+      "aliases": [],
+      "evidence": [
+        {
+          "source_id": "src-mini-a",
+          "paragraph_id": "p-0005",
+          "anchors": [
+            "Cd retention reached 92%"
+          ]
+        },
+        {
+          "source_id": "src-mini-b",
+          "paragraph_id": "p-0004",
+          "anchors": [
+            "Cd removal efficiency was 78%"
+          ]
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "key": "e1",
+      "subject": "sewage_sludge_biochar",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-mini-a",
+      "paragraph_id": "p-0002",
+      "anchors": [
+        "Sewage sludge biochar was produced"
+      ]
+    },
+    {
+      "key": "e2",
+      "subject": "rice_husk_biochar",
+      "predicate": "instance_of",
+      "object": "biochar",
+      "source_id": "src-mini-b",
+      "paragraph_id": "p-0002",
+      "anchors": [
+        "Rice husk biochar was pyrolysed"
+      ]
+    },
+    {
+      "key": "e3",
+      "subject": "cd_retention",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 92,
+        "unit": "%",
+        "raw": "92%",
+        "quantity": "retention"
+      },
+      "source_id": "src-mini-a",
+      "paragraph_id": "p-0005",
+      "anchors": [
+        "92%"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "at the highest loading"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment"
+    },
+    {
+      "key": "e4",
+      "subject": "cd_removal_eff",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 78,
+        "unit": "%",
+        "raw": "78%",
+        "quantity": "efficiency"
+      },
+      "source_id": "src-mini-b",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "78%"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "inoculated columns"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment",
+      "conflict_group": "cf-mini"
+    },
+    {
+      "key": "e5",
+      "subject": "cd_removal_eff",
+      "predicate": "reports_value",
+      "literal": {
+        "value": 94,
+        "unit": "%",
+        "raw": "94%",
+        "quantity": "efficiency"
+      },
+      "source_id": "src-mini-b",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "94%"
+      ],
+      "qualifiers": [
+        {
+          "type": "condition",
+          "text": "unmodified biochar columns"
+        }
+      ],
+      "polarity": "asserted",
+      "evidence_strength": "direct_experiment",
+      "conflict_group": "cf-mini"
+    },
+    {
+      "key": "e6",
+      "subject": "cd_retention",
+      "predicate": "measured_by",
+      "object": "langmuir",
+      "source_id": "src-mini-a",
+      "paragraph_id": "p-0004",
+      "anchors": [
+        "The Langmuir isotherm was fitted"
+      ]
+    },
+    {
+      "key": "e7",
+      "subject": "cd_adsorption",
+      "predicate": "uses",
+      "object": "cadmium",
+      "source_id": "src-mini-a",
+      "paragraph_id": "p-0003",
+      "anchors": [
+        "Batch adsorption experiments were carried out",
+        "Cd solution"
+      ]
+    }
+  ],
+  "merges": [],
+  "merge_candidates": [
+    {
+      "a": "sewage_sludge_biochar",
+      "b": "rice_husk_biochar",
+      "decision": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "basis": "Different feedstocks and different papers; a shared class is not a shared sample."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "cf-mini",
+      "type": "non_comparable_measurements",
+      "handling": "keep_separate",
+      "edges": [
+        "e4",
+        "e5"
+      ],
+      "reason": "Two treatments in one column experiment; the values are not a cross-paper ranking."
+    }
+  ]
+}

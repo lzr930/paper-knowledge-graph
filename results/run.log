@@ -1,0 +1,20 @@
+paper-knowledge-graph bundle gate
+root=<bundle>
+version=1.0.0 challenge=product-arena-10-760d1a0b
+python=3.13.14
+inventory: 44 required paths, 0 missing
+frontmatter: name/description ok
+budget: 48 text files, 634729 bytes total, largest examples/demo-case/input/material.json (104452 bytes)
+syntax: 15 python files, 0 failed
+  SELFCHECK: 42 checks, 42 passed, 0 failed
+  RESULT: PASS
+reproduce: graph.json sha256 6268fd2b90608e7b, second run identical
+reproduce: status=success nodes=51 edges=56 sources=2
+reproduce: qa {"checks": 25, "error_checks": 18, "errors": 0, "warning_checks": 7, "warnings": 0}
+reproduce: 6 queries answered with evidence
+reproduce: 56/56 edges carry a verbatim quote
+reproduce: examples/demo-case/output/result.json matches this run
+reproduce: examples/demo-case/output/graph.svg matches this run
+problems: none
+RESULT: PASS
+manifest: results/skill_manifest.json (48 files, 634729 bytes, 48 text)

@@ -1,0 +1,42 @@
+{
+  "case_id": "demo-kg-01",
+  "papers": [
+    {
+      "source_id": "src-2021-heliyon",
+      "doi": "10.1016/j.heliyon.2021.e08476",
+      "title": "Biochar-cadmium retention and its effects after aging with Hydrogen Peroxide (H2O2)",
+      "authors": [
+        "Alves Bárbara Samartini Queiroz",
+        "Fernandes Luiz Arnaldo",
+        "Southard Randal J"
+      ],
+      "year": 2021,
+      "journal": "Heliyon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "PMC8649738.xml",
+      "sha256": "fc921c4ca019e1a44323e4ec1862e79c6e84db38ee8099f0939b9c647d79231d",
+      "role": "primary"
+    },
+    {
+      "source_id": "src-2026-fmicb",
+      "doi": "10.3389/fmicb.2026.1794830",
+      "title": "The impact of microbial colonization on cadmium adsorption by rice husk biochar: microorganism-dependent outcomes in bioretention systems",
+      "authors": [
+        "Curi-Zavala Carlos",
+        "Arroyo-Julca Michell K",
+        "Flores-Marquez Ricardo",
+        "Calero-Rios Emilee",
+        "García Sady",
+        "Solórzano-Acosta Richard"
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Microbiology",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "PMC13265493.xml",
+      "sha256": "eabbb8a2f39c810cc233ffc5b7a6210364a6f3ecdd8f41f221291a907aec5fb5",
+      "role": "secondary"
+    }
+  ]
+}

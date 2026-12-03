@@ -1,0 +1,392 @@
+{
+  "case_id": "demo-kg-01",
+  "status": "success",
+  "skill": {
+    "name": "paper-knowledge-graph",
+    "version": "1.0.0",
+    "schema": "result-v1"
+  },
+  "contract": {
+    "graph": {
+      "path": "graph.json",
+      "description": "the node and edge table with evidence",
+      "nodes": 51,
+      "edges": 56,
+      "formats": [
+        "graph.json",
+        "graph.graphml",
+        "nodes.csv",
+        "edges.csv",
+        "graph.svg"
+      ]
+    },
+    "queries": {
+      "path": "queries.json",
+      "description": "executed queries with answers and evidence",
+      "executed": 6,
+      "answered": 6,
+      "statuses": {
+        "q1-shared-concepts": "answered",
+        "q2-metric-across-papers": "answered",
+        "q3-conflicts": "answered",
+        "q4-single-source": "answered",
+        "q5-neighbours": "answered",
+        "q6-evidence-for": "answered"
+      }
+    },
+    "evidence": {
+      "path": "evidence.csv",
+      "description": "one row per evidence binding",
+      "rows": 98
+    },
+    "merge_log": {
+      "path": "graph.json#merge_log",
+      "description": "merge and block decisions with basis",
+      "merges": 1,
+      "blocked": 6
+    },
+    "conflicts": {
+      "path": "graph.json#conflicts",
+      "description": "conflicts and how they were handled",
+      "count": 5,
+      "unresolved": 1
+    },
+    "uncertainty": {
+      "path": "uncertainty.json",
+      "description": "unreported, undetermined and out-of-scope items",
+      "items": 14
+    }
+  },
+  "sources": [
+    {
+      "source_id": "src-2021-heliyon",
+      "doi": "10.1016/j.heliyon.2021.e08476",
+      "title": "Biochar-cadmium retention and its effects after aging with Hydrogen Peroxide (H2O2)",
+      "year": 2021,
+      "authors": [
+        "Alves Bárbara Samartini Queiroz",
+        "Fernandes Luiz Arnaldo",
+        "Southard Randal J"
+      ],
+      "license": "CC BY 4.0",
+      "locator_kind": "mixed",
+      "paragraphs": 67
+    },
+    {
+      "source_id": "src-2026-fmicb",
+      "doi": "10.3389/fmicb.2026.1794830",
+      "title": "The impact of microbial colonization on cadmium adsorption by rice husk biochar: microorganism-dependent outcomes in bioretention systems",
+      "year": 2026,
+      "authors": [
+        "Curi-Zavala Carlos",
+        "Arroyo-Julca Michell K",
+        "Flores-Marquez Ricardo",
+        "Calero-Rios Emilee",
+        "García Sady",
+        "Solórzano-Acosta Richard"
+      ],
+      "license": "CC BY 4.0",
+      "locator_kind": "synthetic_paragraph_id",
+      "paragraphs": 42
+    }
+  ],
+  "graph": {
+    "graph_id": "kg-f5573668e3484ed8",
+    "schema": "graph-v1",
+    "counts": {
+      "nodes": 51,
+      "edges": 56,
+      "nodes_by_type": {
+        "author": 9,
+        "conclusion": 6,
+        "condition": 1,
+        "material": 7,
+        "method": 8,
+        "metric": 11,
+        "organism": 4,
+        "paper": 2,
+        "task": 3
+      },
+      "edges_by_predicate": {
+        "affects": 4,
+        "applied_to": 5,
+        "authored_by": 9,
+        "characterises": 1,
+        "instance_of": 14,
+        "measured_by": 2,
+        "no_effect_on": 1,
+        "reports_value": 9,
+        "supports": 5,
+        "tension_with": 1,
+        "uses": 5
+      },
+      "classes": 20,
+      "instances": 31,
+      "sources": 2,
+      "merged_keys": 1,
+      "blocked_merges": 6,
+      "conflicts": 5
+    },
+    "files": [
+      "graph.json",
+      "graph.graphml",
+      "nodes.csv",
+      "edges.csv",
+      "graph.svg"
+    ]
+  },
+  "queries": {
+    "counts": {
+      "executed": 6,
+      "answered": 6,
+      "partially_answered": 0,
+      "unanswerable": 0
+    },
+    "items": [
+      {
+        "id": "q1-shared-concepts",
+        "question": "两篇论文共同涉及哪些概念类节点？各自的实例节点是什么？",
+        "status": "answered",
+        "evidence_rows": 21
+      },
+      {
+        "id": "q2-metric-across-papers",
+        "question": "Cd 去除/滞留这一指标，两篇论文各自报告了什么数值与条件，可以横向比较吗？",
+        "status": "answered",
+        "evidence_rows": 4
+      },
+      {
+        "id": "q3-conflicts",
+        "question": "图谱里哪些关系或结论彼此冲突？各自如何处置？",
+        "status": "answered",
+        "evidence_rows": 11
+      },
+      {
+        "id": "q4-single-source",
+        "question": "哪些实体或关系只出现在一篇论文中，因此不支持跨篇合并？",
+        "status": "answered",
+        "evidence_rows": 0
+      },
+      {
+        "id": "q5-neighbours",
+        "question": "以 biochar 为中心，一跳邻域有哪些节点和边，证据是什么？",
+        "status": "answered",
+        "evidence_rows": 7
+      },
+      {
+        "id": "q6-evidence-for",
+        "question": "给定一条边，能否回到原文段落与字符偏移？",
+        "status": "answered",
+        "evidence_rows": 1
+      }
+    ]
+  },
+  "build": {
+    "status": "ok",
+    "errors": 0,
+    "messages": []
+  },
+  "qa": {
+    "status": "pass",
+    "checks": 25,
+    "errors": 0,
+    "warnings": 0,
+    "report": "qa-report.json"
+  },
+  "merge_log": [
+    {
+      "action": "merge",
+      "rule": "explicit_patch_merge",
+      "kept": "langmuir_isotherm",
+      "absorbed": "langmuir_model",
+      "basis": "One sentence names the two equilibrium models; 'Langmuir model' is the shorthand used later for the same object.",
+      "sources": [
+        "src-2021-heliyon"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "candidate_a": "rice_husk_biochar",
+      "candidate_b": "sewage_sludge_biochar",
+      "basis": "Both are biochars, but different feedstocks, different production runs and different papers. A shared class is not a shared sample.",
+      "sources": [
+        "src-2021-heliyon",
+        "src-2026-fmicb"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "never_merge_group",
+      "candidate_a": "cd_retention",
+      "candidate_b": "cd_removal_eff",
+      "basis": "Batch-isotherm retention versus mesocosm effluent removal efficiency: different systems, so the percentages are not the same quantity.",
+      "sources": [
+        "src-2021-heliyon",
+        "src-2026-fmicb"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "never_merge_group",
+      "candidate_a": "langmuir_isotherm",
+      "candidate_b": "freundlich_isotherm",
+      "basis": "Two competing isotherm models fitted to the same data; one is not an alias of the other.",
+      "sources": [
+        "src-2021-heliyon"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "never_merge_group",
+      "candidate_a": "pseudomonas",
+      "candidate_b": "trichoderma",
+      "basis": "Different taxa. Co-inoculation in the same experiment does not make them one organism.",
+      "sources": [
+        "src-2026-fmicb"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "candidate_a": "cec_A",
+      "candidate_b": "cec_B",
+      "basis": "CEC of the 16-biochar set versus CEC of the biofilter medium; same metric class, different measured objects.",
+      "sources": [
+        "src-2021-heliyon",
+        "src-2026-fmicb"
+      ]
+    },
+    {
+      "action": "block",
+      "rule": "instance_requires_equivalence_statement",
+      "candidate_a": "ph_A",
+      "candidate_b": "ph_B",
+      "basis": "same label at instance scope, but no sentence states that the two objects are identical",
+      "sources": [
+        "src-2021-heliyon",
+        "src-2026-fmicb"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "cf-temperature",
+      "type": "scope_resolved_apparent_conflict",
+      "handling": "resolved_by_scope",
+      "resolved": true,
+      "unresolved": false,
+      "edges": [
+        "edge_ccb033a01dfc",
+        "edge_83de452c227a"
+      ]
+    },
+    {
+      "id": "cf-surface-area",
+      "type": "cross_paper_tension",
+      "handling": "unresolved_keep_both",
+      "resolved": false,
+      "unresolved": true,
+      "edges": [
+        "edge_1bccacdfefc8",
+        "edge_c084e07b5fc6"
+      ]
+    },
+    {
+      "id": "cf-aging-direction",
+      "type": "within_paper_direction_split",
+      "handling": "resolved_by_scope",
+      "resolved": true,
+      "unresolved": false,
+      "edges": [
+        "edge_f63e54d16503",
+        "edge_b68e0040c230"
+      ]
+    },
+    {
+      "id": "conflict-metric-770717f1a4a6-d18eae",
+      "type": "non_comparable_measurements",
+      "handling": "keep_separate",
+      "resolved": true,
+      "unresolved": false,
+      "edges": [
+        "edge_a4e568019520",
+        "edge_df366df0894e",
+        "edge_37fc31852367"
+      ]
+    },
+    {
+      "id": "conflict-metric-7c248f875546-bbf3f1",
+      "type": "non_comparable_measurements",
+      "handling": "keep_separate",
+      "resolved": true,
+      "unresolved": false,
+      "edges": [
+        "edge_f63e54d16503",
+        "edge_b68e0040c230",
+        "edge_ab1e14580fc5",
+        "edge_af82531e9fc2"
+      ]
+    }
+  ],
+  "uncertainty": {
+    "path": "uncertainty.json",
+    "undetermined_items": 10,
+    "known_limits": [
+      "Recall is bounded by the reviewed patch set: 56 edges from 92 extracted candidates. An absent relation may be missing coverage, not absence in the paper.",
+      "Paragraph ids are document-order ids assigned at intake; they are not PDF pages and not JATS anchors unless the source provided one.",
+      "Inline formulas were linearised upstream; paragraphs flagged with inline_markup_risk are never used as numeric evidence.",
+      "Cross-paper class sharing is a statement about vocabulary, not about shared samples, datasets or conditions."
+    ]
+  },
+  "change_log": [
+    {
+      "step": "intake",
+      "what": "read 2 papers / 109 paragraphs, assigned ids where the source had none"
+    },
+    {
+      "step": "extract",
+      "what": "proposed 92 entity and 26 measurement candidates"
+    },
+    {
+      "step": "build",
+      "what": "accepted 51 nodes / 56 edges after vocabulary, locator and quote checks"
+    },
+    {
+      "step": "merge",
+      "what": "1 merges applied, 6 candidates blocked with a reason"
+    },
+    {
+      "step": "query",
+      "what": "6 queries executed, 6 answered"
+    },
+    {
+      "step": "audit",
+      "what": "25 checks, 0 errors, 0 warnings"
+    }
+  ],
+  "pipeline": [
+    "intake",
+    "extract",
+    "review",
+    "build",
+    "query",
+    "export",
+    "audit"
+  ],
+  "outputs": [
+    "edges.csv",
+    "evidence.csv",
+    "graph.graphml",
+    "graph.json",
+    "graph.md",
+    "graph.svg",
+    "nodes.csv",
+    "qa-report.json",
+    "queries.json",
+    "result.json",
+    "uncertainty.json"
+  ],
+  "built_at": "2026-12-04T00:00:00Z",
+  "review_mode": "reviewed"
+}

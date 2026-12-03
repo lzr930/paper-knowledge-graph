@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="570" viewBox="0 0 1320 570" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#222">demo-kg-01 — 51 nodes / 56 edges</text>
+<text x="30" y="48" font-size="11" fill="#666">paper 1</text>
+<text x="575" y="48" font-size="11" fill="#666">shared classes</text>
+<text x="1120" y="48" font-size="11" fill="#666">paper 2</text>
+<path d="M 1320 339 C 1420 339, 475 279, 575 279" fill="none" stroke="#2f6fb0" stroke-width="1.4" opacity="0.55"/>
+<path d="M 775 309 C 875 309, 475 369, 575 369" fill="none" stroke="#2f6fb0" stroke-width="1.4" opacity="0.55"/>
+<path d="M 1320 429 C 1420 429, 475 369, 575 369" fill="none" stroke="#2f6fb0" stroke-width="1.4" opacity="0.55"/>
+<path d="M 230 159 C 330 159, -70 459, 30 459" fill="none" stroke="#2f6fb0" stroke-width="1.4" opacity="0.55"/>
+<path d="M 230 399 C 330 399, 475 99, 575 99" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 775 99 C 875 99, -70 219, 30 219" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 1320 339 C 1420 339, 1020 129, 1120 129" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 1320 369 C 1420 369, 1020 129, 1120 129" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 1320 279 C 1420 279, 1020 129, 1120 129" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 775 159 C 875 159, 475 339, 575 339" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 1320 279 C 1420 279, 1020 309, 1120 309" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 189 C 1420 189, 475 249, 575 249" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 249 C 330 249, 475 99, 575 99" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 249 C 1420 249, 475 279, 575 279" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 189 C 330 189, 475 99, 575 99" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 279 C 330 279, 475 99, 575 99" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 399 C 330 399, -70 309, 30 309" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 489 C 330 489, 475 219, 575 219" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 519 C 330 519, 475 279, 575 279" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 129 C 1420 129, 475 99, 575 99" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 339 C 1420 339, 1020 309, 1120 309" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 219 C 1420 219, 475 219, 575 219" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 1320 369 C 1420 369, 1020 309, 1120 309" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 230 459 C 330 459, 475 249, 575 249" fill="none" stroke="#9a9a9a" stroke-width="1.0" stroke-dasharray="4 3" opacity="0.55"/>
+<path d="M 775 219 C 875 219, 1020 159, 1120 159" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 775 369 C 875 369, -70 339, 30 339" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 230 159 C 330 159, -70 459, 30 459" fill="none" stroke="#8a7b2f" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.55"/>
+<path d="M 1320 429 C 1420 429, 1020 99, 1120 99" fill="none" stroke="#4a7a4a" stroke-width="1.2" opacity="0.55"/>
+<path d="M 775 309 C 875 309, 1020 69, 1120 69" fill="none" stroke="#4a7a4a" stroke-width="1.2" opacity="0.55"/>
+<path d="M 230 459 C 330 459, -70 69, 30 69" fill="none" stroke="#4a7a4a" stroke-width="1.2" opacity="0.55"/>
+<path d="M 230 459 C 330 459, -70 99, 30 99" fill="none" stroke="#4a7a4a" stroke-width="1.2" opacity="0.55"/>
+<path d="M 230 459 C 330 459, -70 129, 30 129" fill="none" stroke="#4a7a4a" stroke-width="1.2" opacity="0.55"/>
+<path d="M 1320 69 C 1420 69, 475 69, 575 69" fill="none" stroke="#b03a5b" stroke-width="2.0" stroke-dasharray="6 4" opacity="0.55"/>
+<path d="M 230 339 C 330 339, -70 369, 30 369" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 775 99 C 875 99, 475 189, 575 189" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 230 339 C 330 339, -70 429, 30 429" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 775 369 C 875 369, 475 129, 575 129" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<path d="M 1320 399 C 1420 399, 1020 129, 1120 129" fill="none" stroke="#6a6a9a" stroke-width="1.1" opacity="0.55"/>
+<rect x="1120" y="90" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="1125" y="102" font-size="9.5" fill="#222">microbial colonization does not unif…</text>
+<text x="1290" y="102" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="575" y="60" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="580" y="72" font-size="9.5" fill="#222">surface area and pore volume did not…</text>
+<text x="745" y="72" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="30" y="60" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="35" y="72" font-size="9.5" fill="#222">ash, S and N dominate Cd retention</text>
+<text x="200" y="72" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="30" y="120" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="35" y="132" font-size="9.5" fill="#222">H2O2 aging did not uniformly change …</text>
+<text x="200" y="132" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="30" y="90" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="35" y="102" font-size="9.5" fill="#222">feedstock type matters more than pro…</text>
+<text x="200" y="102" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="1120" y="60" width="200" height="18" rx="4" fill="#ffffff" stroke="#b03a5b" stroke-width="1.1"/>
+<text x="1125" y="72" font-size="9.5" fill="#222">adsorption capacity attributed to po…</text>
+<text x="1290" y="72" font-size="7.5" fill="#b03a5b">conc</text>
+<rect x="30" y="150" width="200" height="18" rx="4" fill="#ffffff" stroke="#888888" stroke-width="1.1"/>
+<text x="35" y="162" font-size="9.5" fill="#222">production temperature</text>
+<text x="200" y="162" font-size="7.5" fill="#888888">cond</text>
+<rect x="30" y="210" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="35" y="222" font-size="9.5" fill="#222">soil</text>
+<text x="200" y="222" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="30" y="180" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="35" y="192" font-size="9.5" fill="#222">sewage sludge biochar</text>
+<text x="200" y="192" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="30" y="270" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="35" y="282" font-size="9.5" fill="#222">WSB 900</text>
+<text x="200" y="282" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="575" y="90" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="580" y="102" font-size="9.5" fill="#222">biochar</text>
+<text x="745" y="102" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="30" y="240" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="35" y="252" font-size="9.5" fill="#222">SSB 700</text>
+<text x="200" y="252" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="1120" y="120" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="1125" y="132" font-size="9.5" fill="#222">rice husk biochar</text>
+<text x="1290" y="132" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="575" y="120" width="200" height="18" rx="4" fill="#ffffff" stroke="#c2703f" stroke-width="1.1"/>
+<text x="580" y="132" font-size="9.5" fill="#222">cadmium</text>
+<text x="745" y="132" font-size="7.5" fill="#c2703f">mate</text>
+<rect x="30" y="300" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="35" y="312" font-size="9.5" fill="#222">aging</text>
+<text x="200" y="312" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="30" y="420" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="35" y="432" font-size="9.5" fill="#222">Langmuir isotherm</text>
+<text x="200" y="432" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="30" y="360" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="35" y="372" font-size="9.5" fill="#222">Freundlich isotherm</text>
+<text x="200" y="372" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="575" y="150" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="580" y="162" font-size="9.5" fill="#222">FTIR-ATR</text>
+<text x="745" y="162" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="30" y="330" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="35" y="342" font-size="9.5" fill="#222">batch adsorption</text>
+<text x="200" y="342" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="575" y="180" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="580" y="192" font-size="9.5" fill="#222">pyrolysis</text>
+<text x="745" y="192" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="1120" y="150" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="1125" y="162" font-size="9.5" fill="#222">formaldehyde method</text>
+<text x="1290" y="162" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="30" y="390" width="200" height="18" rx="4" fill="#ffffff" stroke="#3f6fc2" stroke-width="1.1"/>
+<text x="35" y="402" font-size="9.5" fill="#222">H2O2 aging</text>
+<text x="200" y="402" font-size="7.5" fill="#3f6fc2">meth</text>
+<rect x="30" y="510" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="35" y="522" font-size="9.5" fill="#222">pH</text>
+<text x="200" y="522" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="1120" y="180" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="1125" y="192" font-size="9.5" fill="#222">Cd removal efficiency (%)</text>
+<text x="1290" y="192" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="575" y="330" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="580" y="342" font-size="9.5" fill="#222">surface functional groups</text>
+<text x="745" y="342" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="575" y="270" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="580" y="282" font-size="9.5" fill="#222">pH</text>
+<text x="745" y="282" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="575" y="240" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="580" y="252" font-size="9.5" fill="#222">Cd removal performance</text>
+<text x="745" y="252" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="575" y="300" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="580" y="312" font-size="9.5" fill="#222">specific surface area</text>
+<text x="745" y="312" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="575" y="210" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="580" y="222" font-size="9.5" fill="#222">cation exchange capacity</text>
+<text x="745" y="222" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="30" y="450" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="35" y="462" font-size="9.5" fill="#222">Cd retention (%)</text>
+<text x="200" y="462" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="1120" y="210" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="1125" y="222" font-size="9.5" fill="#222">CEC of the biofilter system</text>
+<text x="1290" y="222" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="1120" y="240" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="1125" y="252" font-size="9.5" fill="#222">pH</text>
+<text x="1290" y="252" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="30" y="480" width="200" height="18" rx="4" fill="#ffffff" stroke="#2f8f6b" stroke-width="1.1"/>
+<text x="35" y="492" font-size="9.5" fill="#222">CEC content</text>
+<text x="200" y="492" font-size="7.5" fill="#2f8f6b">metr</text>
+<rect x="1120" y="330" width="200" height="18" rx="4" fill="#ffffff" stroke="#8a7b2f" stroke-width="1.1"/>
+<text x="1125" y="342" font-size="9.5" fill="#222">Pseudomonas sp.</text>
+<text x="1290" y="342" font-size="7.5" fill="#8a7b2f">orga</text>
+<rect x="1120" y="360" width="200" height="18" rx="4" fill="#ffffff" stroke="#8a7b2f" stroke-width="1.1"/>
+<text x="1125" y="372" font-size="9.5" fill="#222">Trichoderma harzianum</text>
+<text x="1290" y="372" font-size="7.5" fill="#8a7b2f">orga</text>
+<rect x="1120" y="300" width="200" height="18" rx="4" fill="#ffffff" stroke="#8a7b2f" stroke-width="1.1"/>
+<text x="1125" y="312" font-size="9.5" fill="#222">microorganism</text>
+<text x="1290" y="312" font-size="7.5" fill="#8a7b2f">orga</text>
+<rect x="1120" y="270" width="200" height="18" rx="4" fill="#ffffff" stroke="#8a7b2f" stroke-width="1.1"/>
+<text x="1125" y="282" font-size="9.5" fill="#222">Chlorella sp.</text>
+<text x="1290" y="282" font-size="7.5" fill="#8a7b2f">orga</text>
+<rect x="1120" y="390" width="200" height="18" rx="4" fill="#ffffff" stroke="#7a4fc2" stroke-width="1.1"/>
+<text x="1125" y="402" font-size="9.5" fill="#222">bioretention</text>
+<text x="1290" y="402" font-size="7.5" fill="#7a4fc2">task</text>
+<rect x="575" y="360" width="200" height="18" rx="4" fill="#ffffff" stroke="#7a4fc2" stroke-width="1.1"/>
+<text x="580" y="372" font-size="9.5" fill="#222">Cd adsorption</text>
+<text x="745" y="372" font-size="7.5" fill="#7a4fc2">task</text>
+<rect x="1120" y="420" width="200" height="18" rx="4" fill="#ffffff" stroke="#7a4fc2" stroke-width="1.1"/>
+<text x="1125" y="432" font-size="9.5" fill="#222">microbial colonization</text>
+<text x="1290" y="432" font-size="7.5" fill="#7a4fc2">task</text>
+</svg>
