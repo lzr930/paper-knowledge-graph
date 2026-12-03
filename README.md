@@ -173,7 +173,7 @@ schemas/                     ARM manifest / characterization / trace 三个 sche
 examples/demo-case/input    真实两篇论文的输入（case/material/primary/secondary/manifest/patches）
 examples/demo-case/output   示例输出（result.json + graph.svg，由脚本生成并逐字节比对）
 examples/demo-case/tools    Europe PMC JATS → case 输入（语料来源可复核）
-tests/fixtures/mini/        5 段合成小语料，审计 0 错 0 警
+tests/fixtures/mini/        两篇 5 段合成语料（14 节点 / 12 边），审计 0 错 0 警
 src/reproduce.py            包级体检（完整性 / 资源预算 ≤50 文件 / 语法 / 回归 / 两次运行一致）
 src/write_trace.py          生成 trace/trace.jsonl
 arm_manifest.json           ARM v1.1 清单：入口、依赖、产物、来源、执行证据
@@ -181,7 +181,7 @@ characterization.json       覆盖范围、失效条件、敏感度
 environment/resources.yaml  平台资源入口
 ```
 
-当前包共 **48 个 UTF-8 文本文件、633 KB**（上限 50 / 2 MB，单文件最大 104 KB），无符号链接、无二进制依赖。`src/reproduce.py` 每次运行都会重新数一遍。
+当前包共 **48 个 UTF-8 文本文件、约 620 KB**（上限 50 / 2 MB，单文件最大 104 KB），无符号链接、无二进制依赖。`src/reproduce.py` 每次运行都会重新数一遍。
 
 ## 语料来源与许可
 
@@ -203,4 +203,6 @@ environment/resources.yaml  平台资源入口
 
 ## 许可
 
-代码 MIT。示例语料按各论文的 CC BY 4.0 使用，仅用于演示抽取与证据绑定。
+代码与文档以 MIT 许可发布：任何人可自由使用、修改、再分发，保留版权与许可声明即可，作者不承担担保责任。
+
+示例语料按各论文的 CC BY 4.0 使用（署名见 `examples/demo-case/input/corpus-manifest.json`），仅用于演示抽取与证据绑定，不构成对原文结论的再主张。
