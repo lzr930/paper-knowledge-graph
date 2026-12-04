@@ -122,17 +122,17 @@
       "condition": "no patches.json (unattended run)",
       "symptom": "auto mode builds 31 nodes / 44 edges instead of 51 / 56: comparisons, contradictions and anything the lexicon cannot type are refused",
       "evidence_artifact": "ex-result",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     },
     {
       "condition": "corpus supplied without corpus-manifest.json",
       "symptom": "no DOI/title/author metadata; authored_by edges fall back to the byline sentence or are omitted, and intake raises one warning per missing field",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     },
     {
       "condition": "paragraphs whose inline formulas were linearised",
       "symptom": "numeric candidates from those paragraphs are skipped (FORMULA_LINEARISED_NUMERIC); the paragraph is still usable for non-numeric relations",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     },
     {
       "condition": "two papers report the same metric under different conditions",
@@ -142,7 +142,7 @@
     {
       "condition": "a paper is a scan without a text layer",
       "symptom": "intake exits 3 with status=unusable and writes no graph, rather than emitting an empty result",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     }
   ],
   "sensitivity": [

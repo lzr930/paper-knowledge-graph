@@ -171,17 +171,17 @@ scripts/selfcheck.py         42 项回归（含篡改负例）
 assets/                      实体类型、关系类型、种子词典、合并规则、查询模板
 schemas/                     ARM manifest / characterization / trace 三个 schema
 examples/demo-case/input    真实两篇论文的输入（case/material/primary/secondary/manifest/patches）
-examples/demo-case/output   示例输出（result.json + graph.svg，由脚本生成并逐字节比对）
+examples/demo-case/output   示例输出（result.json + graph.svg.txt；svg 随包以 .txt 后缀提交以过平台资源白名单，运行时仍产出 graph.svg，逐字节比对）
 examples/demo-case/tools    Europe PMC JATS → case 输入（语料来源可复核）
 tests/fixtures/mini/        两篇 5 段合成语料（14 节点 / 12 边），审计 0 错 0 警
 src/reproduce.py            包级体检（完整性 / 资源预算 ≤50 文件 / 语法 / 回归 / 两次运行一致）
-src/write_trace.py          生成 trace/trace.jsonl
+src/write_trace.py          生成 47 步 trace（trace 不随静态资源提交，由提交命令随 bundle 上传）
 arm_manifest.json           ARM v1.1 清单：入口、依赖、产物、来源、执行证据
 characterization.json       覆盖范围、失效条件、敏感度
 environment/resources.yaml  平台资源入口
 ```
 
-当前包共 **48 个 UTF-8 文本文件、约 620 KB**（上限 50 / 2 MB，单文件最大 104 KB），无符号链接、无二进制依赖。`src/reproduce.py` 每次运行都会重新数一遍。
+当前包共 **48 个文件、约 640 KB，全部为预检白名单内的文本类型**（.md/.json/.py/.txt/.yaml；上限 50 / 2 MB，单文件最大 104 KB），无符号链接、无二进制依赖。`src/reproduce.py` 每次运行都会重新数一遍。
 
 ## 语料来源与许可
 

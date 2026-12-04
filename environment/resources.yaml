@@ -68,7 +68,7 @@ bundled:
   - path: ../src/reproduce.py
     role: package gate (inventory, budget, syntax, regression, determinism)
   - path: ../src/write_trace.py
-    role: regenerate trace/trace.jsonl from the recorded steps
+    role: regenerate the 47-step trace from the recorded steps (trace ships outside the static resource set)
   - path: ../assets/entity-types.json
     role: 9 entity types and the class/instance rule
   - path: ../assets/relation-types.json

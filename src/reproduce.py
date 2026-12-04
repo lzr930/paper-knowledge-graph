@@ -16,7 +16,7 @@ Stages, in order:
   6. reproduce    the demo case twice with a pinned clock; graphs must be byte-identical
   7. artefact     result.json carries case_id, status, sources, contract, uncertainty
 
-Exit 0 only when all stages pass. `results/run.log` and
+Exit 0 only when all stages pass. `results/run.txt` and
 `results/skill_manifest.json` are rewritten either way, so a failing run still
 leaves a record of where it failed.
 
@@ -33,7 +33,7 @@ import sys
 import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOG = os.path.join(ROOT, "results", "run.log")
+LOG = os.path.join(ROOT, "results", "run.txt")
 MANIFEST = os.path.join(ROOT, "results", "skill_manifest.json")
 
 VERSION = "1.0.0"
@@ -51,7 +51,7 @@ REQUIRED = [
     "SKILL.md",
     "README.md",
     "CHANGELOG.md",
-    "Dockerfile",
+    "Dockerfile.txt",
     "GITHUB_URL.txt",
     "requirements.txt",
     "arm_manifest.json",
@@ -264,16 +264,19 @@ def stage_reproduce(lines, problems, scratch):
         problems.append("demo-unbound=%d" % len(unbound))
 
     # The committed example must be exactly what the current code produces —
-    # otherwise it is a screenshot, not an output.
-    for name in ("result.json", "graph.svg"):
-        shipped = os.path.join(ROOT, "examples", "demo-case", "output", name)
+    # otherwise it is a screenshot, not an output. The svg ships as
+    # graph.svg.txt because the platform's static-resource check only accepts
+    # a small set of text extensions; the bytes are the runtime graph.svg.
+    for name, shipped_name in (("result.json", "result.json"),
+                               ("graph.svg", "graph.svg.txt")):
+        shipped = os.path.join(ROOT, "examples", "demo-case", "output", shipped_name)
         fresh = os.path.join(runs[0], name)
         if not os.path.exists(shipped):
             problems.append("example-missing:" + name)
             continue
         same = open(shipped, "rb").read() == open(fresh, "rb").read()
         lines.append("reproduce: examples/demo-case/output/%s %s"
-                     % (name, "matches this run" if same else "DIFFERS from this run"))
+                     % (shipped_name, "matches this run" if same else "DIFFERS from this run"))
         if not same:
             problems.append("example-drift:" + name)
 

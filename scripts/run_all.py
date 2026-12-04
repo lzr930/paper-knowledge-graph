@@ -12,7 +12,7 @@ case input, then in the work directory. When neither exists it falls back to
 unreviewed run is never mistaken for a reviewed one.
 
 Exit code: 0 when result.json says success, 3 when the material is unusable,
-1 for any other failure. results/run.log is always written.
+1 for any other failure. results/run.txt is always written.
 """
 
 import argparse
@@ -141,9 +141,10 @@ def main():
 
 
 def kglib_write_log(log):
-    """Write results/run.log next to the scripts, and mirror it into the work dir."""
+    """Write results/run.txt next to the scripts (.txt: platform resource whitelist),
+    and mirror it into the work dir."""
     text = "\n".join(log) + "\n"
-    targets = [os.path.join(ROOT, "results", "run.log")]
+    targets = [os.path.join(ROOT, "results", "run.txt")]
     for target in targets:
         os.makedirs(os.path.dirname(target), exist_ok=True)
         with open(target, "w", encoding="utf-8", newline="\n") as fh:

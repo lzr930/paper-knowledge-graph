@@ -185,8 +185,8 @@ ROWS = [
      {"artifact_id": "ex-result", "artifact_path": "examples/demo-case/output/result.json"}),
     ("artifact", None, 0, "examples/demo-case/output/graph.svg", "双栏图：20 个类、31 个实例、56 条边",
      {"artifact_id": "ex-graph-svg", "artifact_path": "examples/demo-case/output/graph.svg"}),
-    ("artifact", None, 0, "results/run.log", "包级体检的完整输出",
-     {"artifact_id": "run-log", "artifact_path": "results/run.log"}),
+    ("artifact", None, 0, "results/run.txt", "包级体检的完整输出",
+     {"artifact_id": "run-log", "artifact_path": "results/run.txt"}),
 
     ("decision", None, 20, "交付边界：不预置任何案例答案",
      "题面说「不提供图谱答案」，平台会用自己的 3 个案例跑。所以仓库里的 patches.json 只对应示例语料，"

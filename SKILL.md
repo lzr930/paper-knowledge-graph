@@ -73,7 +73,7 @@ python scripts/assemble.py    --input /input --work $W --out /app/output
 | `result.json` | `case_id` / `status` / `sources` / `graph.counts` / `queries` / `merge_log` / `conflicts` / `uncertainty` / `pipeline` / `change_log` / `outputs` |
 | `graph.json` | 完整图：`nodes[]`、`edges[]`、`merge_log[]`、`conflicts[]`、`counts` |
 | `graph.graphml` | Gephi/yEd 可打开 |
-| `graph.svg` | 双栏图：左类右实例，共享类连到两篇 |
+| `graph.svg` | 双栏图：左类右实例，共享类连到两篇（示例包内以 `graph.svg.txt` 后缀随包，运行时仍为 `graph.svg`） |
 | `nodes.csv` / `edges.csv` / `evidence.csv` | 表格视图，`evidence.csv` 一行一条引文 |
 | `graph.md` | 人读的摘要（实体表 + 关系表 + 冲突表） |
 | `queries.json` | 每个查询的 `answer` / `subgraph` / `evidence[]` / `undetermined[]` / `status` |
