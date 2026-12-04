@@ -13,7 +13,8 @@
     ],
     "target_figures": [
       "examples/demo-case/output/graph.svg.txt"
-    ]
+    ],
+    "github_url": "https://github.com/lzr930/paper-knowledge-graph"
   },
   "entrypoint": "scripts/run_all.py",
   "entrypoint_args": [
@@ -158,5 +159,35 @@
     "platform": "Bohrium Playground",
     "toolchain": "python 3.11 + stdlib",
     "imported_from": ""
+  },
+  "qa": {
+    "audit_checks": 25,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "error_checks": 18,
+    "warning_checks": 7,
+    "nodes": 51,
+    "edges": 56,
+    "edges_with_verbatim_quote": "56/56",
+    "queries_executed": 6,
+    "queries_answered": 6,
+    "blocked_merges": 6,
+    "conflicts": 5,
+    "selfcheck": "42/42 checks passed",
+    "reproduce": "RESULT: PASS (demo-case committed output matches a fresh run, byte-identical)"
+  },
+  "evidence_map": {
+    "result": "examples/demo-case/output/result.json",
+    "graph_files": [
+      "graph.json",
+      "graph.graphml",
+      "nodes.csv",
+      "edges.csv",
+      "graph.svg"
+    ],
+    "queries": "result.json.queries.items（每条带 evidence_rows）",
+    "audit": "results/run.txt（qa 25 checks 0 error 0 warning）",
+    "rubric_mapping": "references/quality-rubric.md（官方评分维度逐项对照证据）",
+    "output_contract": "references/output-contract.md"
   }
 }

@@ -1,0 +1,314 @@
+{
+  "skill": "paper-knowledge-graph",
+  "version": "1.0.0",
+  "challenge": "product-arena-10-760d1a0b",
+  "passed": true,
+  "budget": {
+    "text_files": 49,
+    "text_bytes": 649226,
+    "largest": {
+      "path": "examples/demo-case/input/material.json",
+      "bytes": 104452
+    },
+    "symlinks": 0,
+    "all_files": 49,
+    "all_bytes": 649226
+  },
+  "reproduction": {
+    "graph_sha256": "6268fd2b90608e7b15eafddcca56ba20098f1667229d41452a0ef109a2a65c28",
+    "counts": {
+      "nodes": 51,
+      "edges": 56,
+      "nodes_by_type": {
+        "author": 9,
+        "conclusion": 6,
+        "condition": 1,
+        "material": 7,
+        "method": 8,
+        "metric": 11,
+        "organism": 4,
+        "paper": 2,
+        "task": 3
+      },
+      "edges_by_predicate": {
+        "affects": 4,
+        "applied_to": 5,
+        "authored_by": 9,
+        "characterises": 1,
+        "instance_of": 14,
+        "measured_by": 2,
+        "no_effect_on": 1,
+        "reports_value": 9,
+        "supports": 5,
+        "tension_with": 1,
+        "uses": 5
+      },
+      "classes": 20,
+      "instances": 31,
+      "sources": 2,
+      "merged_keys": 1,
+      "blocked_merges": 6,
+      "conflicts": 5
+    },
+    "qa": {
+      "checks": 25,
+      "error_checks": 18,
+      "warning_checks": 7,
+      "errors": 0,
+      "warnings": 0
+    },
+    "queries_answered": 6
+  },
+  "counts": {
+    "files": 49,
+    "bytes": 649226,
+    "text_files": 49
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 4503,
+      "text": true
+    },
+    {
+      "path": "Dockerfile.txt",
+      "bytes": 465,
+      "text": true
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 57,
+      "text": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 11633,
+      "text": true
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 12049,
+      "text": true
+    },
+    {
+      "path": "arm_manifest.json",
+      "bytes": 6398,
+      "text": true
+    },
+    {
+      "path": "characterization.json",
+      "bytes": 5443,
+      "text": true
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 840,
+      "text": true
+    },
+    {
+      "path": "assets/entity-types.json",
+      "bytes": 3776,
+      "text": true
+    },
+    {
+      "path": "assets/lexicon.json",
+      "bytes": 7669,
+      "text": true
+    },
+    {
+      "path": "assets/merge-rules.json",
+      "bytes": 2372,
+      "text": true
+    },
+    {
+      "path": "assets/query-templates.json",
+      "bytes": 2691,
+      "text": true
+    },
+    {
+      "path": "assets/relation-types.json",
+      "bytes": 6666,
+      "text": true
+    },
+    {
+      "path": "environment/resources.yaml",
+      "bytes": 4899,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/case.json",
+      "bytes": 541,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/corpus-manifest.json",
+      "bytes": 1456,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/material.json",
+      "bytes": 104452,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/patches.json",
+      "bytes": 39309,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/primary-material.json",
+      "bytes": 67751,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/input/secondary-material.json",
+      "bytes": 55560,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/output/graph.svg.txt",
+      "bytes": 15035,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/output/result.json",
+      "bytes": 10755,
+      "text": true
+    },
+    {
+      "path": "examples/demo-case/tools/jats_to_case.py",
+      "bytes": 10833,
+      "text": true
+    },
+    {
+      "path": "references/evidence-and-merge.md",
+      "bytes": 9853,
+      "text": true
+    },
+    {
+      "path": "references/output-contract.md",
+      "bytes": 2716,
+      "text": true
+    },
+    {
+      "path": "references/quality-rubric.md",
+      "bytes": 3327,
+      "text": true
+    },
+    {
+      "path": "references/vocabulary.md",
+      "bytes": 7032,
+      "text": true
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 9342,
+      "text": true
+    },
+    {
+      "path": "schemas/arm-manifest-v1.json",
+      "bytes": 10567,
+      "text": true
+    },
+    {
+      "path": "schemas/characterization-v1.json",
+      "bytes": 4328,
+      "text": true
+    },
+    {
+      "path": "schemas/trace-step-v1.json",
+      "bytes": 1654,
+      "text": true
+    },
+    {
+      "path": "scripts/assemble.py",
+      "bytes": 11407,
+      "text": true
+    },
+    {
+      "path": "scripts/audit.py",
+      "bytes": 19002,
+      "text": true
+    },
+    {
+      "path": "scripts/auto_patches.py",
+      "bytes": 20131,
+      "text": true
+    },
+    {
+      "path": "scripts/baseline.py",
+      "bytes": 7286,
+      "text": true
+    },
+    {
+      "path": "scripts/build_graph.py",
+      "bytes": 32253,
+      "text": true
+    },
+    {
+      "path": "scripts/export.py",
+      "bytes": 12377,
+      "text": true
+    },
+    {
+      "path": "scripts/extract.py",
+      "bytes": 11255,
+      "text": true
+    },
+    {
+      "path": "scripts/intake.py",
+      "bytes": 15046,
+      "text": true
+    },
+    {
+      "path": "scripts/kglib.py",
+      "bytes": 11136,
+      "text": true
+    },
+    {
+      "path": "scripts/query.py",
+      "bytes": 16508,
+      "text": true
+    },
+    {
+      "path": "scripts/run_all.py",
+      "bytes": 6868,
+      "text": true
+    },
+    {
+      "path": "scripts/selfcheck.py",
+      "bytes": 19258,
+      "text": true
+    },
+    {
+      "path": "src/reproduce.py",
+      "bytes": 13696,
+      "text": true
+    },
+    {
+      "path": "src/write_trace.py",
+      "bytes": 17176,
+      "text": true
+    },
+    {
+      "path": "tests/fixtures/mini/case.json",
+      "bytes": 323,
+      "text": true
+    },
+    {
+      "path": "tests/fixtures/mini/corpus-manifest.json",
+      "bytes": 1093,
+      "text": true
+    },
+    {
+      "path": "tests/fixtures/mini/material.json",
+      "bytes": 2906,
+      "text": true
+    },
+    {
+      "path": "tests/fixtures/mini/patches.json",
+      "bytes": 7533,
+      "text": true
+    }
+  ]
+}

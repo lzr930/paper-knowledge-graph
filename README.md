@@ -13,6 +13,9 @@
 
 ## 快速开始
 
+> 公开仓库：https://github.com/lzr930/paper-knowledge-graph （与本包同步，评审可直接查看）。
+> 评分维度逐项对照表：`references/quality-rubric.md`；输出契约：`references/output-contract.md`。
+
 无第三方依赖，Python 3.9+，纯标准库，不联网。
 
 ```bash

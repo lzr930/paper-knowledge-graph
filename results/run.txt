@@ -4,7 +4,7 @@ version=1.0.0 challenge=product-arena-10-760d1a0b
 python=3.13.14
 inventory: 44 required paths, 0 missing
 frontmatter: name/description ok
-budget: 48 text files, 641412 bytes total, largest examples/demo-case/input/material.json (104452 bytes)
+budget: 49 text files, 649226 bytes total, largest examples/demo-case/input/material.json (104452 bytes)
 syntax: 15 python files, 0 failed
   SELFCHECK: 42 checks, 42 passed, 0 failed
   RESULT: PASS
@@ -14,7 +14,7 @@ reproduce: qa {"checks": 25, "error_checks": 18, "errors": 0, "warning_checks": 
 reproduce: 6 queries answered with evidence
 reproduce: 56/56 edges carry a verbatim quote
 reproduce: examples/demo-case/output/result.json matches this run
-reproduce: examples/demo-case/output/graph.svg matches this run
+reproduce: examples/demo-case/output/graph.svg.txt matches this run
 problems: none
 RESULT: PASS
-manifest: results/skill_manifest.json (48 files, 641412 bytes, 48 text)
+manifest: results/skill_manifest.json (49 files, 649226 bytes, 49 text)
